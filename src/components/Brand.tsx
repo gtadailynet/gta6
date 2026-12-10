@@ -5,7 +5,9 @@ export function Brand() {
   return (
     <div class="brand">
       <div>
-        <p class="tagline">Grand Theft Auto VI Interactive Map</p>
+        <p class="tagline" style={{ fontSize: "19px", fontWeight: 700, color: "#fff", lineHeight: 1.25 }}>
+          Grand Theft Auto VI Interactive Map
+        </p>
       </div>
       <button class="icon-btn" type="button" aria-label="Hide panel" onClick={() => app.setPanelOpen(false)}>
         ×
