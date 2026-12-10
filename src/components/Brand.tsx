@@ -5,7 +5,7 @@ export function Brand() {
   return (
     <div class="brand">
       <div>
-        <p class="tagline" style={{ fontSize: "19px", fontWeight: 700, color: "#fff", lineHeight: 1.25 }}>
+        <p class="tagline" style={{ "font-size": "17px", "font-weight": 700, color: "#fff", "line-height": 1.25 }}>
           Grand Theft Auto VI Interactive Map
         </p>
       </div>
