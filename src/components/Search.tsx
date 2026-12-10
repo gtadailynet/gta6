@@ -105,7 +105,7 @@ export function Search() {
           aria-controls="results"
           aria-expanded={options().length > 0 ? "true" : "false"}
           aria-activedescendant={options().length ? optionId(Math.min(active(), options().length - 1)) : undefined}
-          placeholder="Search places, districts, cards..."
+          placeholder="Search..."
           autocomplete="off"
           value={query()}
           onInput={(e) => {
