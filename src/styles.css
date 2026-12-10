@@ -1,14 +1,14 @@
 :root {
-  --gulf: #0f1d30; /* panels, matches the night tiles' water */
-  --gulf-glass: rgba(15, 29, 48, 0.86);
-  --deep: #091321;
-  --pink: #ff5fa2; /* deco neon */
-  --teal: #3fe0d0; /* pool tile */
-  --sand: #f2d7a6;
-  --bone: #f5efe6;
-  --haze: #8c9bb5;
-  --line: rgba(245, 239, 230, 0.09);
-  --sunset: linear-gradient(100deg, #ff5fa2 0%, #ff8a5c 45%, #ffc86b 70%, #3fe0d0 100%);
+  --gulf: #14081f; /* panels, deep GTA Daily plum */
+  --gulf-glass: rgba(20, 8, 31, 0.88);
+  --deep: #0b0312;
+  --pink: #ff2a85; /* GTA Daily hot pink */
+  --teal: #00e5ff; /* GTA Daily cyan accent */
+  --sand: #ff69ab;
+  --bone: #f8f2ff;
+  --haze: #a592b8;
+  --line: rgba(255, 42, 133, 0.2);
+  --sunset: linear-gradient(100deg, #ff2a85 0%, #ff69ab 48%, #00e5ff 100%);
   --wide: 125%;
 }
 * {
