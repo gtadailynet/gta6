@@ -134,8 +134,6 @@ test("a location link opens its popup even though it is requested before the map
   );
 });
 
-
-
 test("each location has a static page for search engines, listed in the sitemap", async ({ page, request }) => {
   const sitemap = await (await request.get("./sitemap.xml")).text();
   expect(sitemap).toContain("/l/hidden-package-001/</loc>");
