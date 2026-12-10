@@ -126,7 +126,7 @@ export async function loadData() {
     kindPin,
     shownKinds,
     districts,
-    defaultKinds: shownKinds.filter((k) => k.group !== "Places").map((k) => k.key),
+    defaultKinds: shownKinds.filter((k) => k.group !== "Locations").map((k) => k.key),
     /** Place ids folded into a location (src/merge.ts), so old ?id= links still open it. */
     merged,
   };

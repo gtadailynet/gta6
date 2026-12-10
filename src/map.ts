@@ -574,7 +574,7 @@ export async function createMap(o: MapOptions) {
         </div>
         <div class="pop-links">
           <a class="pop-report" href="${esc(screenshotUrl(it))}" target="_blank" rel="noopener">${it.screenshot ? "Replace screenshot" : "Add a screenshot"}</a>
-          ${c.group === "Places" ? `<a class="pop-report" href="${esc(realWorldUrl(it))}" target="_blank" rel="noopener">${it.real_life ? "Wrong real-world spot?" : "Suggest a real-world spot"}</a>` : ""}
+          ${c.group === "Locations" ? `<a class="pop-report" href="${esc(realWorldUrl(it))}" target="_blank" rel="noopener">${it.real_life ? "Wrong real-world spot?" : "Suggest a real-world spot"}</a>` : ""}
           <a class="pop-report" href="${esc(wrongLocationUrl(it))}" target="_blank" rel="noopener">Report a problem</a>
         </div>
       </div>`;
