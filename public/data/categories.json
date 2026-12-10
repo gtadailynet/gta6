@@ -1,5 +1,5 @@
 {
-  "groups": ["Collectibles", "Activities", "Crime", "Places", "Other"],
+  "groups": ["Locations", "Collectibles", "Activities", "Crime", "Other"],
   "kinds": [
     {
       "key": "flamingo",
@@ -366,7 +366,7 @@
       "name": "Safehouses",
       "colour": "#ffd60a",
       "icon": "🏠",
-      "group": "Places",
+      "group": "Locations",
       "pinnable": false
     },
     {
@@ -374,7 +374,7 @@
       "name": "Shops and services",
       "colour": "#80ed99",
       "icon": "🛍",
-      "group": "Places",
+      "group": "Locations",
       "pinnable": false
     },
     {
@@ -382,7 +382,7 @@
       "name": "Food, bars and clubs",
       "colour": "#ff9f1c",
       "icon": "🍔",
-      "group": "Places",
+      "group": "Locations",
       "pinnable": false
     },
     {
@@ -390,7 +390,7 @@
       "name": "Hotels",
       "colour": "#f15bb5",
       "icon": "🛏",
-      "group": "Places",
+      "group": "Locations",
       "pinnable": false
     },
     {
@@ -398,7 +398,7 @@
       "name": "Transport",
       "colour": "#00bbf9",
       "icon": "🚉",
-      "group": "Places",
+      "group": "Locations",
       "pinnable": false
     },
     {
@@ -406,7 +406,7 @@
       "name": "Police, hospitals and government",
       "colour": "#577590",
       "icon": "🏛",
-      "group": "Places",
+      "group": "Locations",
       "pinnable": false
     },
     {
@@ -414,7 +414,7 @@
       "name": "Leisure and sport",
       "colour": "#9b5de5",
       "icon": "🎡",
-      "group": "Places",
+      "group": "Locations",
       "pinnable": false
     },
     {
@@ -422,7 +422,7 @@
       "name": "Natural features",
       "colour": "#52b788",
       "icon": "🌴",
-      "group": "Places",
+      "group": "Locations",
       "pinnable": false
     },
     {
@@ -430,7 +430,7 @@
       "name": "Buildings and landmarks",
       "colour": "#ced4da",
       "icon": "🏢",
-      "group": "Places",
+      "group": "Locations",
       "pinnable": false
     }
   ]
