@@ -1049,6 +1049,3 @@
     }
   ]
 }
-```[cite: 1]
-
-Drop this into `categories.json` and run `pnpm lint && pnpm format:check && pnpm test`. Let me know if any test checks one of those exact display labels!
