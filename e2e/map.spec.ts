@@ -93,7 +93,7 @@ test("search finds real-world places, districts and categories, and works from t
 
   await q.fill("waink");
   await page.locator("#results [role=group][aria-label=Categories] [role=option]").first().click();
-  await expect(page).toHaveURL(/kinds=[a-z-]+(&|$)/);
+  await expect(page).toHaveURL(/kinds=[a-z0-9_-]+(&|$)/);
   expect(errors).toEqual([]);
 });
 
@@ -143,6 +143,7 @@ test("each location has a static page for search engines, listed in the sitemap"
   await expect(page).toHaveTitle(/Marquise Bernard, Key Lento/);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/l\/hidden-package-001\/$/);
   await page.getByRole("link", { name: "Open on the map" }).click();
+  await mapReady(page);
   await expect(page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content h3")).toContainText(
     "Marquise Bernard",
   );
