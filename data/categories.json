@@ -729,7 +729,7 @@
     },
     {
       "key": "americas_next_top_hooker_card",
-      "name": "Americas Next Top Hooker cards",
+      "name": "America's Next Top Hooker cards",
       "colour": "#ffd166",
       "icon": "🃏",
       "group": "Collectibles",
@@ -761,7 +761,7 @@
     },
     {
       "key": "hunting",
-      "name": "Huntings",
+      "name": "Hunting",
       "colour": "#6a994e",
       "icon": "🏹",
       "group": "Activities",
@@ -785,7 +785,7 @@
     },
     {
       "key": "car_meet",
-      "name": "Car Meets",
+      "name": "Car meets",
       "colour": "#ffffff",
       "icon": "📍",
       "group": "Other",
@@ -801,7 +801,7 @@
     },
     {
       "key": "yellow_loot_box",
-      "name": "Yellow Loot Boxs",
+      "name": "Yellow Loot Boxes",
       "colour": "#ffe066",
       "icon": "🎁",
       "group": "Collectibles",
@@ -817,7 +817,7 @@
     },
     {
       "key": "ahol_street_art",
-      "name": "Ahol Street Arts",
+      "name": "Ahol Street Art",
       "colour": "#06d6a0",
       "icon": "🖌️",
       "group": "Collectibles",
@@ -825,7 +825,7 @@
     },
     {
       "key": "clothing_pickups",
-      "name": "Clothing Pickups",
+      "name": "Clothing pickups",
       "colour": "#f28482",
       "icon": "👕",
       "group": "Collectibles",
@@ -841,7 +841,7 @@
     },
     {
       "key": "luxury_watch",
-      "name": "Luxury Watchs",
+      "name": "Luxury Watches",
       "colour": "#e0e1dd",
       "icon": "⌚",
       "group": "Collectibles",
@@ -857,7 +857,7 @@
     },
     {
       "key": "yellow_loot_box_card",
-      "name": "Yellow Loot Boxs",
+      "name": "Yellow Loot Boxes",
       "colour": "#ffd166",
       "icon": "🃏",
       "group": "Collectibles",
@@ -865,7 +865,7 @@
     },
     {
       "key": "scoop_container",
-      "name": "Scoop Containers",
+      "name": "SCOOP containers",
       "colour": "#fb8500",
       "icon": "🧰",
       "group": "Collectibles",
@@ -881,7 +881,7 @@
     },
     {
       "key": "easter_egg",
-      "name": "Easter Eggs",
+      "name": "Easter eggs",
       "colour": "#ffb703",
       "icon": "📦",
       "group": "Collectibles",
@@ -889,7 +889,7 @@
     },
     {
       "key": "easter_egg_easteregg",
-      "name": "Easter Eggs",
+      "name": "Easter eggs",
       "colour": "#b5e48c",
       "icon": "🥚",
       "group": "Other",
@@ -897,7 +897,7 @@
     },
     {
       "key": "underwater_discovery",
-      "name": "Underwater discoverys",
+      "name": "Underwater discoveries",
       "colour": "#2a9df4",
       "icon": "🐚",
       "group": "Collectibles",
@@ -905,7 +905,7 @@
     },
     {
       "key": "kitty_litter_lab",
-      "name": "Kitty Litter Labs",
+      "name": "Kitty Litter labs",
       "colour": "#ffffff",
       "icon": "📍",
       "group": "Other",
@@ -913,7 +913,7 @@
     },
     {
       "key": "wyman_car",
-      "name": "Wyman Cars",
+      "name": "Wyman cars",
       "colour": "#ffffff",
       "icon": "📍",
       "group": "Other",
@@ -921,7 +921,7 @@
     },
     {
       "key": "waink_noflusher",
-      "name": "Waink Noflushers",
+      "name": "WAiNK Noflushers",
       "colour": "#ffffff",
       "icon": "📍",
       "group": "Other",
@@ -953,7 +953,7 @@
     },
     {
       "key": "armor_spawn",
-      "name": "Armor Spawns",
+      "name": "Armor spawns",
       "colour": "#ffffff",
       "icon": "📍",
       "group": "Other",
@@ -969,7 +969,7 @@
     },
     {
       "key": "vice_city_portal",
-      "name": "Vice City Portals",
+      "name": "Vice City portals",
       "colour": "#ffffff",
       "icon": "📍",
       "group": "Other",
@@ -977,7 +977,7 @@
     },
     {
       "key": "car_dealership",
-      "name": "Car Dealerships",
+      "name": "Car dealerships",
       "colour": "#ffffff",
       "icon": "📍",
       "group": "Other",
@@ -985,7 +985,7 @@
     },
     {
       "key": "clothing_sportswear",
-      "name": "Clothing Sportswears",
+      "name": "Clothing sportswear",
       "colour": "#ffffff",
       "icon": "📍",
       "group": "Other",
@@ -993,7 +993,7 @@
     },
     {
       "key": "side_mission",
-      "name": "Side Missions",
+      "name": "Side missions",
       "colour": "#ffffff",
       "icon": "📍",
       "group": "Other",
@@ -1001,7 +1001,7 @@
     },
     {
       "key": "side_mission_event",
-      "name": "Side Missions",
+      "name": "Side missions",
       "colour": "#ff006e",
       "icon": "❗",
       "group": "Activities",
@@ -1009,7 +1009,7 @@
     },
     {
       "key": "clothing_souvenir",
-      "name": "Clothing Souvenirs",
+      "name": "Clothing souvenirs",
       "colour": "#ffffff",
       "icon": "📍",
       "group": "Other",
