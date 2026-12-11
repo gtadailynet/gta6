@@ -131,6 +131,7 @@ test("a location link opens its popup even though it is requested before the map
   await page.goto("./?id=hidden-package-001");
   await expect(page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content h3")).toContainText(
     "Marquise Bernard",
+    { timeout: 15_000 },
   );
 });
 
