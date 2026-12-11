@@ -1,0 +1,80 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Mini Golf",
+			"color": "#ffd8be",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-4496,
+				3837
+			],
+			"popup": {
+				"title": "Dino Golf Challenge",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-272,
+				3738
+			],
+			"popup": {
+				"title": "Frontier Adventure Golf",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-3878,
+				707
+			],
+			"popup": {
+				"title": "King Gator Adventure Golf",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

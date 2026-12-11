@@ -3,19 +3,19 @@
 {{LeonidaDayMap
 |width=100%
 |height=600
-|x:-5213, y:-7306, title:Styling Magazine Lucia Make-up, description:Leonida
-|x:-2746, y:-6078, title:Styling Magazine Lucia Make-up, description:Key Lento
-|x:-1568, y:2950, title:Styling Magazine (Lucia's make-up), description:Leonida
-|x:-2804, y:-3322, title:Styling Magazine Lucia Buzz Cut, description:Hamlet
-|x:-2628, y:-3469, title:Styling Magazine Gothic Garnet, description:Hamlet
-|x:-235, y:2029, title:Styling Magazine Floral Bun with Wavy Framing, description:Vice City
-|x:1461, y:119, title:Styling Magazine Cat Eyes (Orange Neon & Purple), description:Vice Beach
-|x:-6131, y:4381, title:Styling Magazine Smokey Blue Make-up, description:Port Gellhorn
-|x:1955, y:1817, title:Styling Magazine Pixie Cut, description:Vice Beach
-|x:-5236, y:-7273, title:Styling Magazine Pop Star Make-up, description:Leonida
-|x:1756, y:-203, title:Styling Magazine Spiky Bun & Framing, description:Vice Beach
-|x:-970, y:1508, title:Styling Magazine Rose High Twin Buns, description:Vice City
-|x:-1620, y:455, title:Styling Magazine 80s Pop Shimmer, description:Vice City
+|x:-2170, y:-5286, title:Styling Magazine Square Goatee (Jason), description:Key Lento
+|x:-2187, y:-5369, title:Styling Magazine Beard Style, description:Key Lento
+|x:-4930, y:-2990, title:Styling Magazine Cowboy Horseshoe Mustache, description:Watson Bay
+|x:-338, y:-2588, title:Styling Magazine Light Blonde Wavy Spikes, description:Leonida
+|x:-245, y:2183, title:Styling Magazine Van Dyke, description:Vice City
+|x:-5150, y:-3127, title:Styling Magazine Mutton Chops, description:Watson Bay
+|x:-2620, y:655, title:Styling Magazine Lumberjack, description:Vice City
+|x:-2647, y:460, title:Styling Magazine Jason Hair Style, description:Vice City
+|x:-289, y:1109, title:Styling Magazine Rainbow Leopard Buzz Cut, description:Vice City
+|x:-6974, y:3743, title:Styling Magazine Platinum Undercut Mullet, description:Port Gellhorn
+|x:-1222, y:-1443, title:Styling Magazine Hipster Mustache, description:Vice City
+|x:-1828, y:-2445, title:Styling Magazine Green & Red Shards Buzz Cut, description:Vice City
+|x:1709, y:1045, title:Styling Magazine Blonde-Brown Side Part Curtains, description:Vice Beach
 }}
 
 ==Locations==
@@ -26,69 +26,69 @@
 ! Details
 ! style="width:300px;" | Location
 |-
-|Styling Magazine: Lucia Make-up
-|[[State of Leonida|Leonida]]
-|Outside the staff-only door, next to a chair. Scan it to unlock a make-up style for Lucia.
-|{{LeonidaDayMap|x:-5213, y:-7306|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Lucia Make-up
+|Styling Magazine: Square Goatee (Jason)
 |[[Key Lento]]
-|On top of the bed. Scannable with Waink.
-|{{LeonidaDayMap|x:-2746, y:-6078|width=300|height=200|zoom=3}}
+|Inside the trailer, on the bed. Scan it to unlock the square goatee for Jason.
+|{{LeonidaDayMap|x:-2170, y:-5286|width=300|height=200|zoom=3}}
 |-
-|Styling Magazine (Lucia's make-up)
+|Styling Magazine: Beard Style
+|[[Key Lento]]
+|'''On the bed:''' read it to unlock a new beard style.
+|{{LeonidaDayMap|x:-2187, y:-5369|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Cowboy Horseshoe Mustache
+|[[Watson Bay]]
+|On the chair in the bedroom.
+|{{LeonidaDayMap|x:-4930, y:-2990|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Light Blonde Wavy Spikes
 |[[State of Leonida|Leonida]]
-|A styling magazine that unlocks a new make-up style for Lucia.
-|{{LeonidaDayMap|x:-1568, y:2950|width=300|height=200|zoom=3}}
+|On a bed next to the pool. Jason's magazine.
+|{{LeonidaDayMap|x:-338, y:-2588|width=300|height=200|zoom=3}}
 |-
-|Styling Magazine: Lucia Buzz Cut
-|[[Hamlet]]
-|On the coffee table.
-|{{LeonidaDayMap|x:-2804, y:-3322|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Gothic Garnet
-|[[Hamlet]]
-|Unlocks the Gothic make-up style for Lucia. The entrance is right across the street from the police station.
-|{{LeonidaDayMap|x:-2628, y:-3469|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Floral Bun with Wavy Framing
+|Styling Magazine: Van Dyke
 |[[Vice City]]
-|Unlocks a Lucia hairstyle.
-|{{LeonidaDayMap|x:-235, y:2029|width=300|height=200|zoom=3}}
+|In the middle of the shopping center, by the big round structure with stairs.
+|{{LeonidaDayMap|x:-245, y:2183|width=300|height=200|zoom=3}}
 |-
-|Styling Magazine: Cat Eyes (Orange Neon & Purple)
-|[[Vice Beach]]
-|Make-up style. In the penthouse: take the elevator.
-|{{LeonidaDayMap|x:1461, y:119|width=300|height=200|zoom=3}}
+|Styling Magazine: Mutton Chops
+|[[Watson Bay]]
+|At the Plaza Island Motel.
+|{{LeonidaDayMap|x:-5150, y:-3127|width=300|height=200|zoom=3}}
 |-
-|Styling Magazine: Smokey Blue Make-up
+|Styling Magazine: Lumberjack
+|[[Vice City]]
+|On the couch in the trailer: scan it to unlock the Lumberjack facial hair style.
+|{{LeonidaDayMap|x:-2620, y:655|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Jason Hair Style
+|[[Vice City]]
+|'''On the coffee table:''' scan it.
+|{{LeonidaDayMap|x:-2647, y:460|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Rainbow Leopard Buzz Cut
+|[[Vice City]]
+|A hairstyle from a style magazine (Jason), in Bayside.
+|{{LeonidaDayMap|x:-289, y:1109|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Platinum Undercut Mullet
 |[[Port Gellhorn]]
-|On the floor by the pool.
-|{{LeonidaDayMap|x:-6131, y:4381|width=300|height=200|zoom=3}}
+|A style from a style magazine, in Port Gellhorn.
+|{{LeonidaDayMap|x:-6974, y:3743|width=300|height=200|zoom=3}}
 |-
-|Styling Magazine: Pixie Cut
-|[[Vice Beach]]
-|'''On the rooftop:''' drop down to the terrace, next to the small pool.
-|{{LeonidaDayMap|x:1955, y:1817|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Pop Star Make-up
-|[[State of Leonida|Leonida]]
-|Scan the book next to the chair at the back of the house.
-|{{LeonidaDayMap|x:-5236, y:-7273|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Spiky Bun & Framing
-|[[Vice Beach]]
-|A style from a style magazine, in Ocean Beach. On the rooftop of the Annabelle skyscraper: enter from the side of the building on Thompson Avenue, through a white door that leads to the elevator.
-|{{LeonidaDayMap|x:1756, y:-203|width=300|height=200|zoom=3}}
-|-
-|Styling Magazine: Rose High Twin Buns
+|Styling Magazine: Hipster Mustache
 |[[Vice City]]
-|A style from a style magazine, in La Perle.
-|{{LeonidaDayMap|x:-970, y:1508|width=300|height=200|zoom=3}}
+|A style from a style magazine, in Tequesta. On the hotel's terrace level, on an elevated wooden platform.
+|{{LeonidaDayMap|x:-1222, y:-1443|width=300|height=200|zoom=3}}
 |-
-|Styling Magazine: 80s Pop Shimmer
+|Styling Magazine: Green & Red Shards Buzz Cut
 |[[Vice City]]
-|A style from a style magazine, in Little Cuba.
-|{{LeonidaDayMap|x:-1620, y:455|width=300|height=200|zoom=3}}
+|A style from a style magazine, in Southside.
+|{{LeonidaDayMap|x:-1828, y:-2445|width=300|height=200|zoom=3}}
+|-
+|Styling Magazine: Blonde-Brown Side Part Curtains
+|[[Vice Beach]]
+|A style from a style magazine, in Vice Beach. On the roof of the Emerald Hotel by the pool: go in the front entrance and take the elevator to the roof.
+|{{LeonidaDayMap|x:1709, y:1045|width=300|height=200|zoom=3}}
 |}
 <!-- Open GTA 6 Map: end -->

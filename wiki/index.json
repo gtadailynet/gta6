@@ -2,49 +2,84 @@
   "note": "GloopMaps pages and article blocks for gta.wiki; scripts/sync-wiki.ts publishes them.",
   "maps": [
     {
-      "title": "Map:GTA VI: Cocaine Flamingos",
-      "path": "maps/flamingo.json",
-      "markers": 125
+      "title": "Map:GTA VI: Gang Compounds",
+      "path": "maps/gang_compound.json",
+      "markers": 3
     },
     {
-      "title": "Map:GTA VI: Collectible Cards",
-      "path": "maps/card.json",
-      "markers": 603
+      "title": "Map:GTA VI: Banks",
+      "path": "maps/bank.json",
+      "markers": 22
     },
     {
-      "title": "Map:GTA VI: SCOOP Containers",
-      "path": "maps/scoop.json",
-      "markers": 368
+      "title": "Map:GTA VI: Convenience Stores",
+      "path": "maps/convenience_store.json",
+      "markers": 73
     },
     {
-      "title": "Map:GTA VI: WAiNK Scans",
-      "path": "maps/waink.json",
-      "markers": 128
+      "title": "Map:GTA VI: Liquor Stores",
+      "path": "maps/liquor_store.json",
+      "markers": 14
     },
     {
-      "title": "Map:GTA VI: Magazines, Books and Comics",
-      "path": "maps/magazine.json",
-      "markers": 145
+      "title": "Map:GTA VI: Fences",
+      "path": "maps/fence.json",
+      "markers": 14
     },
     {
-      "title": "Map:GTA VI: Underwater Discoveries",
-      "path": "maps/underwater.json",
-      "markers": 33
+      "title": "Map:GTA VI: Los Santos Panic Cards",
+      "path": "maps/los_santos_panic_card.json",
+      "markers": 28
     },
     {
-      "title": "Map:GTA VI: Unique Playlists",
-      "path": "maps/playlist.json",
+      "title": "Map:GTA VI: Hidden Packages",
+      "path": "maps/hidden_package.json",
+      "markers": 304
+    },
+    {
+      "title": "Map:GTA VI: Random Events",
+      "path": "maps/random_event.json",
+      "markers": 882
+    },
+    {
+      "title": "Map:GTA VI: Gang Operations",
+      "path": "maps/gang_operation.json",
+      "markers": 41
+    },
+    {
+      "title": "Map:GTA VI: Pay 'n' Spray",
+      "path": "maps/pay_n_spray.json",
+      "markers": 19
+    },
+    {
+      "title": "Map:GTA VI: Payday Loans",
+      "path": "maps/payday_loan.json",
       "markers": 7
     },
     {
-      "title": "Map:GTA VI: Basketball Hoops",
-      "path": "maps/hoop.json",
-      "markers": 100
+      "title": "Map:GTA VI: Smash 'n' Grabs",
+      "path": "maps/smash_n_grab.json",
+      "markers": 35
     },
     {
-      "title": "Map:GTA VI: Stunt Jumps",
-      "path": "maps/stunt.json",
-      "markers": 130
+      "title": "Map:GTA VI: Collectible Cards",
+      "path": "maps/collectible_card.json",
+      "markers": 16
+    },
+    {
+      "title": "Map:GTA VI: Nine1nine Cards",
+      "path": "maps/nine1nine_card.json",
+      "markers": 37
+    },
+    {
+      "title": "Map:GTA VI: Vice City Club De Futbol Cards",
+      "path": "maps/vice_city_club_de_futbol_card.json",
+      "markers": 33
+    },
+    {
+      "title": "Map:GTA VI: Backyard Wrestling Cards",
+      "path": "maps/backyard_wrestling_card.json",
+      "markers": 26
     },
     {
       "title": "Map:GTA VI: Races",
@@ -52,74 +87,44 @@
       "markers": 56
     },
     {
-      "title": "Map:GTA VI: Drone Time Trials",
-      "path": "maps/drone.json",
-      "markers": 42
+      "title": "Map:GTA VI: Pool Tables",
+      "path": "maps/pool.json",
+      "markers": 17
     },
     {
-      "title": "Map:GTA VI: Shooting Ranges",
-      "path": "maps/range.json",
-      "markers": 15
+      "title": "Map:GTA VI: Vehicle Spawns",
+      "path": "maps/vehicle_spawn.json",
+      "markers": 10
     },
     {
-      "title": "Map:GTA VI: Video Games, Pool and Mini Golf",
-      "path": "maps/arcade.json",
-      "markers": 51
+      "title": "Map:GTA VI: Delights Cards",
+      "path": "maps/delights_card.json",
+      "markers": 37
     },
     {
-      "title": "Map:GTA VI: Gang Operations",
-      "path": "maps/gang.json",
-      "markers": 44
+      "title": "Map:GTA VI: Weapon Pickups",
+      "path": "maps/weapon_pickup.json",
+      "markers": 231
     },
     {
-      "title": "Map:GTA VI: Banks and Vaults",
-      "path": "maps/bank.json",
-      "markers": 56
+      "title": "Map:GTA VI: Legends Of Ratface Cards",
+      "path": "maps/legends_of_ratface_card.json",
+      "markers": 40
     },
     {
-      "title": "Map:GTA VI: Smash 'n' Grabs",
-      "path": "maps/smash.json",
-      "markers": 35
+      "title": "Map:GTA VI: Stunt Jumps",
+      "path": "maps/stunt_jump.json",
+      "markers": 130
     },
     {
-      "title": "Map:GTA VI: Store Robberies",
-      "path": "maps/store.json",
-      "markers": 87
+      "title": "Map:GTA VI: Messages in a Bottle",
+      "path": "maps/message_in_a_bottle.json",
+      "markers": 6
     },
     {
-      "title": "Map:GTA VI: Fences and Pay 'n' Spray",
-      "path": "maps/fence.json",
-      "markers": 33
-    },
-    {
-      "title": "Map:GTA VI: Yellow Loot Boxes",
-      "path": "maps/loot.json",
-      "markers": 905
-    },
-    {
-      "title": "Map:GTA VI: Doubloons",
-      "path": "maps/doubloon.json",
-      "markers": 80
-    },
-    {
-      "title": "Map:GTA VI: Luxury Watches",
-      "path": "maps/watch.json",
-      "markers": 43
-    },
-    {
-      "title": "Map:GTA VI: Clothing Pickups",
-      "path": "maps/clothing.json",
-      "markers": 63
-    },
-    {
-      "title": "Map:GTA VI: Secrets and Easter Eggs",
-      "path": "maps/easteregg.json",
-      "markers": 225
-    },
-    {
-      "title": "Map:GTA VI: Hidden Packages",
-      "path": "maps/package.json",
-      "markers": 312
+      "title": "Map:GTA VI: Safes",
+      "path": "maps/safe.json",
+      "markers": 326
     },
     {
       "title": "Map:GTA VI: Meteorites",
@@ -132,44 +137,179 @@
       "markers": 60
     },
     {
-      "title": "Map:GTA VI: Messages in a Bottle",
-      "path": "maps/bottle.json",
-      "markers": 6
+      "title": "Map:GTA VI: Arcades & Video Games",
+      "path": "maps/arcade.json",
+      "markers": 31
     },
     {
-      "title": "Map:GTA VI: Book Swaps",
-      "path": "maps/bookswap.json",
-      "markers": 8
-    },
-    {
-      "title": "Map:GTA VI: 1010 Murals",
-      "path": "maps/mural.json",
-      "markers": 5
-    },
-    {
-      "title": "Map:GTA VI: Standout Vehicles",
-      "path": "maps/vehicle.json",
-      "markers": 745
-    },
-    {
-      "title": "Map:GTA VI: Under the Bridge Flights",
-      "path": "maps/bridge.json",
-      "markers": 202
-    },
-    {
-      "title": "Map:GTA VI: Knife Flights",
-      "path": "maps/knife.json",
-      "markers": 40
+      "title": "Map:GTA VI: ATMs (Shops)",
+      "path": "maps/atm_shop.json",
+      "markers": 158
     },
     {
       "title": "Map:GTA VI: BASE Jumps",
-      "path": "maps/basejump.json",
-      "markers": 60
+      "path": "maps/base_jump.json",
+      "markers": 25
+    },
+    {
+      "title": "Map:GTA VI: Basketball Hoops",
+      "path": "maps/basketball_hoop.json",
+      "markers": 100
+    },
+    {
+      "title": "Map:GTA VI: Book Swaps",
+      "path": "maps/book_swap.json",
+      "markers": 8
+    },
+    {
+      "title": "Map:GTA VI: Jack Of Hearts Cards",
+      "path": "maps/jack_of_hearts_card.json",
+      "markers": 36
+    },
+    {
+      "title": "Map:GTA VI: Drone Time Trials",
+      "path": "maps/drone_race.json",
+      "markers": 42
     },
     {
       "title": "Map:GTA VI: Fishing Spots",
-      "path": "maps/fishing.json",
+      "path": "maps/fishing_spot.json",
       "markers": 38
+    },
+    {
+      "title": "Map:GTA VI: Knife Flights",
+      "path": "maps/knife_flight.json",
+      "markers": 40
+    },
+    {
+      "title": "Map:GTA VI: Magazines, Books and Comics",
+      "path": "maps/magazine.json",
+      "markers": 135
+    },
+    {
+      "title": "Map:GTA VI: Mini Golf",
+      "path": "maps/mini_golf.json",
+      "markers": 3
+    },
+    {
+      "title": "Map:GTA VI: 1010 Murals",
+      "path": "maps/1010_mural.json",
+      "markers": 5
+    },
+    {
+      "title": "Map:GTA VI: Unique Playlists",
+      "path": "maps/unique_playlist.json",
+      "markers": 7
+    },
+    {
+      "title": "Map:GTA VI: Shooting Ranges",
+      "path": "maps/shooting_range.json",
+      "markers": 15
+    },
+    {
+      "title": "Map:GTA VI: Standout Vehicles",
+      "path": "maps/standout_vehicle.json",
+      "markers": 719
+    },
+    {
+      "title": "Map:GTA VI: Towable ATMs",
+      "path": "maps/towable_atm.json",
+      "markers": 121
+    },
+    {
+      "title": "Map:GTA VI: Under the Bridge Flights",
+      "path": "maps/under_the_bridge.json",
+      "markers": 202
+    },
+    {
+      "title": "Map:GTA VI: Vehicle Rentals",
+      "path": "maps/vehicle_rental.json",
+      "markers": 8
+    },
+    {
+      "title": "Map:GTA VI: Vehicle Requests",
+      "path": "maps/vehicle_request.json",
+      "markers": 16
+    },
+    {
+      "title": "Map:GTA VI: WAiNK Curiosities",
+      "path": "maps/waink_curiosity.json",
+      "markers": 73
+    },
+    {
+      "title": "Map:GTA VI: WAiNK Landmarks",
+      "path": "maps/waink_landmark.json",
+      "markers": 32
+    },
+    {
+      "title": "Map:GTA VI: WAiNK Sculptures",
+      "path": "maps/waink_sculpture.json",
+      "markers": 23
+    },
+    {
+      "title": "Map:GTA VI: Los Santos Corkers Cards",
+      "path": "maps/los_santos_corkers_card.json",
+      "markers": 34
+    },
+    {
+      "title": "Map:GTA VI: Vice City Narcos Cards",
+      "path": "maps/vice_city_narcos_card.json",
+      "markers": 30
+    },
+    {
+      "title": "Map:GTA VI: Vice City Manatees Cards",
+      "path": "maps/vice_city_manatees_card.json",
+      "markers": 31
+    },
+    {
+      "title": "Map:GTA VI: Ed Comics Cards",
+      "path": "maps/ed_comics_card.json",
+      "markers": 35
+    },
+    {
+      "title": "Map:GTA VI: Liberty City Swingers Cards",
+      "path": "maps/liberty_city_swingers_card.json",
+      "markers": 28
+    },
+    {
+      "title": "Map:GTA VI: Cocaine Flamingos",
+      "path": "maps/cocaine_flamingo.json",
+      "markers": 125
+    },
+    {
+      "title": "Map:GTA VI: Liberty City Penetrators Cards",
+      "path": "maps/liberty_city_penetrators_card.json",
+      "markers": 31
+    },
+    {
+      "title": "Map:GTA VI: Parachuting",
+      "path": "maps/parachuting.json",
+      "markers": 35
+    },
+    {
+      "title": "Map:GTA VI: Liberty City Wrath Cards",
+      "path": "maps/liberty_city_wrath_card.json",
+      "markers": 30
+    },
+    {
+      "title": "Map:GTA VI: Right Wing Cards",
+      "path": "maps/right_wing_card.json",
+      "markers": 37
+    },
+    {
+      "title": "Map:GTA VI: Vice City Flamingos Cards",
+      "path": "maps/vice_city_flamingos_card.json",
+      "markers": 32
+    },
+    {
+      "title": "Map:GTA VI: Los Santos Pounders Cards",
+      "path": "maps/los_santos_pounders_card.json",
+      "markers": 25
+    },
+    {
+      "title": "Map:GTA VI: Americas Next Top Hooker Cards",
+      "path": "maps/americas_next_top_hooker_card.json",
+      "markers": 35
     },
     {
       "title": "Map:GTA VI: Hunting Locations",
@@ -177,34 +317,84 @@
       "markers": 60
     },
     {
-      "title": "Map:GTA VI: Random Events",
-      "path": "maps/event.json",
-      "markers": 884
+      "title": "Map:GTA VI: Comics",
+      "path": "maps/comics.json",
+      "markers": 10
     },
     {
-      "title": "Map:GTA VI: Safes",
-      "path": "maps/safe.json",
-      "markers": 326
+      "title": "Map:GTA VI: Yellow Loot Boxes",
+      "path": "maps/yellow_loot_box.json",
+      "markers": 905
     },
     {
-      "title": "Map:GTA VI: Towable ATMs",
-      "path": "maps/towatm.json",
-      "markers": 121
+      "title": "Map:GTA VI: Meditation Spots",
+      "path": "maps/meditation_spot.json",
+      "markers": 11
     },
     {
-      "title": "Map:GTA VI: Payday Loans",
-      "path": "maps/payday.json",
-      "markers": 7
+      "title": "Map:GTA VI: Ahol Street Arts",
+      "path": "maps/ahol_street_art.json",
+      "markers": 114
     },
     {
-      "title": "Map:GTA VI: Weapon Pickups",
-      "path": "maps/weapon.json",
-      "markers": 346
+      "title": "Map:GTA VI: Clothing Pickups",
+      "path": "maps/clothing_pickups.json",
+      "markers": 63
+    },
+    {
+      "title": "Map:GTA VI: Luxury Watches",
+      "path": "maps/luxury_watch.json",
+      "markers": 43
+    },
+    {
+      "title": "Map:GTA VI: Unique Weapons",
+      "path": "maps/unique_weapon.json",
+      "markers": 115
+    },
+    {
+      "title": "Map:GTA VI: Yellow Loot Box Cards",
+      "path": "maps/yellow_loot_box_card.json",
+      "markers": 2
+    },
+    {
+      "title": "Map:GTA VI: SCOOP Containers",
+      "path": "maps/scoop_container.json",
+      "markers": 368
+    },
+    {
+      "title": "Map:GTA VI: ATMs (Banks)",
+      "path": "maps/atm_bank.json",
+      "markers": 34
+    },
+    {
+      "title": "Map:GTA VI: Easter Eggs",
+      "path": "maps/easter_egg.json",
+      "markers": 8
+    },
+    {
+      "title": "Map:GTA VI: Underwater Discoveries",
+      "path": "maps/underwater_discovery.json",
+      "markers": 33
+    },
+    {
+      "title": "Map:GTA VI: Doubloons",
+      "path": "maps/doubloon.json",
+      "markers": 80
+    },
+    {
+      "title": "Map:GTA VI: Clothing Sportswear",
+      "path": "maps/clothing_sportswear.json",
+      "markers": 1
+    },
+    {
+      "title": "Map:GTA VI: Clothing Souvenirs",
+      "path": "maps/clothing_souvenir.json",
+      "markers": 2
     },
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2294
+      "markers": 2231
     }
   ],
   "articles": [
@@ -221,76 +411,84 @@
       "path": "articles/3.wiki"
     },
     {
-      "title": "Stick Ups",
+      "title": "Convenience Stores",
       "path": "articles/4.wiki"
     },
     {
-      "title": "Underwater Discoveries",
+      "title": "Liquor Stores",
       "path": "articles/5.wiki"
     },
     {
-      "title": "Unique Races",
+      "title": "Underwater Discoveries",
       "path": "articles/6.wiki"
     },
     {
-      "title": "Meditation Spots",
+      "title": "Unique Races",
       "path": "articles/7.wiki"
     },
     {
-      "title": "SCOOP Containers",
+      "title": "Meditation Spots",
       "path": "articles/8.wiki"
     },
     {
-      "title": "Luxury Watches",
+      "title": "SCOOP Containers",
       "path": "articles/9.wiki"
     },
     {
-      "title": "1010 Murals",
+      "title": "Luxury Watches",
       "path": "articles/10.wiki"
     },
     {
-      "title": "Ahol Street Art",
+      "title": "1010 Murals",
       "path": "articles/11.wiki"
     },
     {
-      "title": "Jason's Magazine Styles",
+      "title": "Ahol Street Art",
       "path": "articles/12.wiki"
     },
     {
-      "title": "Lucia's Magazine Styles",
+      "title": "Jason's Magazine Styles",
       "path": "articles/13.wiki"
     },
     {
-      "title": "Magazine Tattoos",
+      "title": "Lucia's Magazine Styles",
       "path": "articles/14.wiki"
     },
     {
-      "title": "Fences",
+      "title": "Magazine Tattoos",
       "path": "articles/15.wiki"
     },
     {
-      "title": "Safehouses in GTA VI",
+      "title": "Fences",
       "path": "articles/16.wiki"
     },
     {
-      "title": "Fishing",
+      "title": "Pay 'n' Spray",
       "path": "articles/17.wiki"
     },
     {
-      "title": "Barbers in GTA VI",
+      "title": "Safehouses in GTA VI",
       "path": "articles/18.wiki"
     },
     {
-      "title": "Secrets and Easter Eggs in GTA VI",
+      "title": "Fishing",
       "path": "articles/19.wiki"
     },
     {
-      "title": "Shooting Ranges in GTA VI",
+      "title": "Barbers in GTA VI",
       "path": "articles/20.wiki"
     },
     {
-      "title": "Standard Issue Weapons",
+      "title": "Secrets and Easter Eggs in GTA VI",
       "path": "articles/21.wiki"
+    },
+    {
+      "title": "Shooting Ranges in GTA VI",
+      "path": "articles/22.wiki"
+    },
+    {
+      "title": "Standard Issue Weapons",
+      "path": "articles/23.wiki"
     }
   ]
 }

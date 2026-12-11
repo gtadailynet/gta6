@@ -3,98 +3,122 @@
 {{LeonidaDayMap
 |width=100%
 |height=600
-|x:-662, y:1171, title:Vice City Pawn, description:Vice City
-|x:-618, y:1654, title:La Perle Pawn Shop, description:Vice City
-|x:-1446, y:-605, title:Salton Pawn Shop, description:Vice City
-|x:-2547, y:-3629, title:Hamlet Pawn, description:Hamlet
-|x:-3251, y:-6554, title:Brian's Lockup, description:Key Lento
-|x:-2682, y:-6054, title:Donnie, description:Key Lento
-|x:-6445, y:3283, title:Moses, description:Port Gellhorn
-|x:-6432, y:3696, title:Dunk's Trailer, description:Port Gellhorn
-|x:-2634, y:854, title:Randy, description:Vice City
-|x:-2790, y:7376, title:Killtelligence Provisions, description:Leonida
-|x:-7194, y:3504, title:Pete, description:Port Gellhorn
-|x:-810, y:1421, title:Tyrone, description:Vice City
-|x:-1210, y:86, title:Yasmani, description:Vice City
-|x:-2000, y:-5712, title:Kenton, description:Key Lento
+|x:-5984, y:3392, title:Tattoo Magazine Home Street Home, description:Port Gellhorn
+|x:-6342, y:4368, title:Tattoo Magazine Circles of Hell Skull, description:Port Gellhorn
+|x:-9082, y:1818, title:Tattoo Magazine Hovercraft, description:Leonida
+|x:-5928, y:-6150, title:Tattoo Magazine The Freedom Raft, description:Leonida
+|x:-2820, y:-3350, title:Tattoo Magazine Backyard Wrestling Belt & Luchadora, description:Hamlet
+|x:-5114, y:3876, title:Tattoo Magazine (under the bridge), description:Port Gellhorn
+|x:-4251, y:6545, title:Waink Tattoo Style (tower), description:Leonida
+|x:187, y:-1650, title:Mermaid Tattoo Book, description:Gloriana Key
+|x:-2666, y:6555, title:Tattoo Magazine (lovers' camp), description:Leonida
+|x:-5294, y:8086, title:Tattoo Magazine Beached Cargo, description:Leonida
+|x:-5088, y:3889, title:Tattoo Magazine The Bridge to Enlightenment, description:Leonida
+|x:-4424, y:5357, title:Tattoos - Tarot card, description:Leonida
+|x:-3980, y:8451, title:Tattoo Magazine Wandering Cowboy & Cowgirl, description:Leonida
+|x:-5708, y:6791, title:Tattoo Magazine Zombie Deer, description:Leonida
+|x:-3199, y:4092, title:Tattoo Magazine Men From Mars / Women From Venus, description:Ambrosia
+|x:-5433, y:6512, title:Tattoo Magazine Fairyland Forest Gnome, description:Leonida
+|x:-384, y:1836, title:Tattoo Magazine (Electric Fang Tattoo), description:Vice City
+|x:-5268, y:8141, title:Tattoo Magazine Stranded Merchandise, description:Leonida
 }}
 
 ==Locations==
-14 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+18 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
 {| class="wikitable sortable"
 ! Name
 ! Area
 ! Details
 ! style="width:300px;" | Location
 |-
-|Vice City Pawn
-|[[Vice City]]
-|A pawn shop in Crosstown, Vice City.
-|{{LeonidaDayMap|x:-662, y:1171|width=300|height=200|zoom=3}}
-|-
-|La Perle Pawn Shop
-|[[Vice City]]
-|A pawn shop in La Perle, Vice City.
-|{{LeonidaDayMap|x:-618, y:1654|width=300|height=200|zoom=3}}
-|-
-|Salton Pawn Shop
-|[[Vice City]]
-|A pawn shop in Salton, Vice City.
-|{{LeonidaDayMap|x:-1446, y:-605|width=300|height=200|zoom=3}}
-|-
-|Hamlet Pawn
-|[[Hamlet]]
-|A pawn shop in Hamlet.
-|{{LeonidaDayMap|x:-2547, y:-3629|width=300|height=200|zoom=3}}
-|-
-|Brian's Lockup
-|[[Key Lento]]
-|Brian will pay for any narcotics, jewelry and marked bills dropped off at his lockup.<br/>'''Unlocked:''' Chapter 1<br/>'''Narcotics:''' Very low<br/>'''Jewelry:''' Very low<br/>'''Marked bills:''' Very low
-|{{LeonidaDayMap|x:-3251, y:-6554|width=300|height=200|zoom=3}}
-|-
-|Donnie
-|[[Key Lento]]
-|Chapter 1 fence.
-|{{LeonidaDayMap|x:-2682, y:-6054|width=300|height=200|zoom=3}}
-|-
-|Moses
+|Tattoo Magazine: Home Street Home
 |[[Port Gellhorn]]
-|Moses will buy low-key untracked vehicles at his auto shop, and offers repairs and resprays. He'll also register them as personal vehicles, for a fee.<br/>'''Unlocked:''' Chapter 2
-|{{LeonidaDayMap|x:-6445, y:3283|width=300|height=200|zoom=3}}
+|Scan it to unlock tattoo styles.
+|{{LeonidaDayMap|x:-5984, y:3392|width=300|height=200|zoom=3}}
 |-
-|Dunk's Trailer
+|Tattoo Magazine: Circles of Hell Skull
 |[[Port Gellhorn]]
-|Dunk will pay what little he can for any stolen goods dropped off at his trailer.<br/>'''Unlocked:''' Chapter 2<br/>'''Narcotics:''' Low<br/>'''Jewelry:''' Low<br/>'''Marked bills:''' Very low
-|{{LeonidaDayMap|x:-6432, y:3696|width=300|height=200|zoom=3}}
+|
+|{{LeonidaDayMap|x:-6342, y:4368|width=300|height=200|zoom=3}}
 |-
-|Randy
-|[[Vice City]]
-|Chapter 3 onward.
-|{{LeonidaDayMap|x:-2634, y:854|width=300|height=200|zoom=3}}
+|Tattoo Magazine: Hovercraft
+|[[State of Leonida|Leonida]]
+|In the camp next to the hovercraft crash.
+|{{LeonidaDayMap|x:-9082, y:1818|width=300|height=200|zoom=3}}
 |-
-|Killtelligence Provisions
+|Tattoo Magazine: The Freedom Raft
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-2790, y:7376|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-5928, y:-6150|width=300|height=200|zoom=3}}
 |-
-|Pete
+|Tattoo Magazine: Backyard Wrestling Belt & Luchadora
+|[[Hamlet]]
+|On the sofa by the B.A.M. flag.
+|{{LeonidaDayMap|x:-2820, y:-3350|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine (under the bridge)
 |[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-7194, y:3504|width=300|height=200|zoom=3}}
+|Under the bridge.
+|{{LeonidaDayMap|x:-5114, y:3876|width=300|height=200|zoom=3}}
 |-
-|Tyrone
+|Waink Tattoo Style (tower)
+|[[State of Leonida|Leonida]]
+|At the top of the tower: scan it with the Waink app to unlock a tattoo style.
+|{{LeonidaDayMap|x:-4251, y:6545|width=300|height=200|zoom=3}}
+|-
+|Mermaid Tattoo Book
+|[[Gloriana Key]]
+|In the same building as the mermaid statues: follow the door around the building.
+|{{LeonidaDayMap|x:187, y:-1650|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine (lovers' camp)
+|[[State of Leonida|Leonida]]
+|Beside the bed in the lovers' camp.
+|{{LeonidaDayMap|x:-2666, y:6555|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Beached Cargo
+|[[State of Leonida|Leonida]]
+|On the ground inside the container.
+|{{LeonidaDayMap|x:-5294, y:8086|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: The Bridge to Enlightenment
+|[[State of Leonida|Leonida]]
+|In front of the yellow tent.
+|{{LeonidaDayMap|x:-5088, y:3889|width=300|height=200|zoom=3}}
+|-
+|Tattoos - Tarot card
+|[[State of Leonida|Leonida]]
+|WAiNK scan on the mattress to unlock
+|{{LeonidaDayMap|x:-4424, y:5357|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Wandering Cowboy & Cowgirl
+|[[State of Leonida|Leonida]]
+|Lying on a pew inside the abandoned church: kick down the wooden barriers at the front door to get in. Scan it with WAiNK for the tattoos.
+|{{LeonidaDayMap|x:-3980, y:8451|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Zombie Deer
+|[[State of Leonida|Leonida]]
+|A tattoo design from a style magazine, in Lummox County. Part of the pet cemetery easter egg: spot the black cat in Grayson several times (7-10 PM, at the Pay 'n' Spray, the bike shop or the bait store), sleeping a few days between sightings<br/>then the abandoned shop opens.
+|{{LeonidaDayMap|x:-5708, y:6791|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Men From Mars / Women From Venus
+|[[Ambrosia]]
+|A tattoo design from a style magazine, in Ambrosia.
+|{{LeonidaDayMap|x:-3199, y:4092|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine: Fairyland Forest Gnome
+|[[State of Leonida|Leonida]]
+|A tattoo design from a style magazine, in Lummox County.
+|{{LeonidaDayMap|x:-5433, y:6512|width=300|height=200|zoom=3}}
+|-
+|Tattoo Magazine (Electric Fang Tattoo)
 |[[Vice City]]
-|
-|{{LeonidaDayMap|x:-810, y:1421|width=300|height=200|zoom=3}}
+|Tattoo book inside Electric Fang Tattoo.
+|{{LeonidaDayMap|x:-384, y:1836|width=300|height=200|zoom=3}}
 |-
-|Yasmani
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-1210, y:86|width=300|height=200|zoom=3}}
-|-
-|Kenton
-|[[Key Lento]]
-|
-|{{LeonidaDayMap|x:-2000, y:-5712|width=300|height=200|zoom=3}}
+|Tattoo Magazine: Stranded Merchandise
+|[[State of Leonida|Leonida]]
+|Inside the container.
+|{{LeonidaDayMap|x:-5268, y:8141|width=300|height=200|zoom=3}}
 |}
 <!-- Open GTA 6 Map: end -->

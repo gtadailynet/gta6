@@ -1,0 +1,480 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Los Santos Panic Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2032,
+				-5709
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Marquise Bernard",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-2438,
+				-5920
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Carl Camp",
+				"description": "Location: [[Key Lento]]<br/>Carl Camp card in yellow box on top of Red Snapper building",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-2397,
+				-5594
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Santiago Lopez (Standard)",
+				"description": "Location: [[Key Lento]]<br/>In a trailer house on the bedroom nightstand",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-3907,
+				-3040
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Nikkander Orlov (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a shelf in the back of the garage",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2522,
+				-3888
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Lloyd Robinson",
+				"description": "Location: [[Hamlet]]<br/>Yellow box in the front left of the building",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-4451,
+				-3760
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Marquise Bernard",
+				"description": "Location: [[Watson Bay]]<br/>Found in a box on the second floor",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				291,
+				5595
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Jackson Belton",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-1210,
+				795
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Oluwa Mohammed",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-3105,
+				3905
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Chibuike Bello",
+				"description": "Location: [[Ambrosia]]<br/>In the middle trailer, on the fridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-989,
+				1348
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Terrance Ericks",
+				"description": "Location: [[Vice City]]<br/>In the garage you can break open, next to the door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-717,
+				-139
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Lloyd Robinson",
+				"description": "Location: [[Vice City]]<br/>In a box at the top of the cell tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-3221,
+				-4896
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Oluwa Mohammed",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the side of the bridge, in a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-2212,
+				7969
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Quinton Allen",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the safe in the caravan.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				186,
+				4869
+			],
+			"popup": {
+				"title": "Los Santos Panic card (Gold)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-2806,
+				4513
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Quinton Allen (Silver)",
+				"description": "Location: [[Ambrosia]]<br/>At the motel: hold L3 and R3 to pick up the signal, go inside and enter the code the man in the bathroom gives you (4242) into the safe.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-338,
+				-1925
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Jackson Belton",
+				"description": "Location: [[Vice City]]<br/>On the rooftop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-1122,
+				7112
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Jakob Markic (Yellow)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the base of the basketball hoop. Watch out for the Rottweiler!",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-28,
+				3622
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Nikkander Orlov (Purple)",
+				"description": "Location: [[Waning Sands]]<br/>At the back of the garage, by the workbench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-1418,
+				386
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Jakob Markic (Silver)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-1692,
+				-2013
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Nikkander Orlov (Yellow)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-1181,
+				7131
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Jakob Markic (Yellow)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-2954,
+				4366
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Carl Camp (Standard)",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				1488,
+				640
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Damarion Carter (Purple)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-1290,
+				452
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Chibuike Bello (Silver)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				1330,
+				2456
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Damarion Carter (Silver)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-1354,
+				-507
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Terrance Ericks (Gold)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-902,
+				-1220
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Jakob Markic (Purple)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				160,
+				4057
+			],
+			"popup": {
+				"title": "Los Santos Panic card: Damarion Carter (Yellow)",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

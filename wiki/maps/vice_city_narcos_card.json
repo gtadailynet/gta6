@@ -1,0 +1,512 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Vice City Narcos Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2323,
+				-5946
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Carl Kasey",
+				"description": "Location: [[Key Lento]]<br/>Narcos Vice City card on the ground next to shoes and bag by basketball court.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-5357,
+				3466
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Bryson Powers",
+				"description": "Location: [[Port Gellhorn]]<br/>A rookie card featuring Bryson Powers, a basketball player for the Vice City Narcos.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-1834,
+				-2890
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Leroy Rook",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside building, in office closest to main area of garage, in a safe.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-6400,
+				4205
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Kyle Lewicki",
+				"description": "Location: [[Port Gellhorn]]<br/>On the wooden bench by the fence at the basketball court.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2573,
+				-3523
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Back R. Heffer",
+				"description": "Location: [[Hamlet]]<br/>On top of the building",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				1290,
+				1059
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Nicky McVee",
+				"description": "Location: [[Vice Beach]]<br/>On rooftop basketball courts",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-883,
+				-106
+			],
+			"popup": {
+				"title": "Otis Adams",
+				"description": "Location: [[Vice City]]<br/>In a maintenance room in the alley, locker to the right",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-1131,
+				-760
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Antoine Bell",
+				"description": "Location: [[Vice City]]<br/>On the basketball court, next to a white backpack and a green bench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-2387,
+				365
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Andre Stevenson",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-4644,
+				3408
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Christoph Schulz",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the large chimney.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-2775,
+				-6227
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Antoine Bello",
+				"description": "Location: [[Key Lento]]<br/>On the rooftop, in a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-340,
+				1508
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Kyle Lewicki",
+				"description": "Location: [[Vice City]]<br/>On the bench in front of the showers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-1193,
+				2635
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Leroy Rook (Gold)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the safe in the bedroom of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-6642,
+				-85
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Dylan Ezequiel Mack Jr.",
+				"description": "Location: [[Capri]]<br/>In the living room, next to the TV.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-4502,
+				-3345
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Nicky McVee",
+				"description": "Location: [[Watson Bay]]<br/>Inside the house, on the refrigerator.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-212,
+				402
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Christoph Schulz",
+				"description": "Location: [[Vice City]]<br/>Inside the staff room, across from the entrance.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-6236,
+				3492
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Beck R. Heffer (Orange)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the staff area, behind an alarm-secured door, on a notice board.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-632,
+				364
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Beck R. Heffer (Teal)",
+				"description": "Location: [[Vice City]]<br/>On the edge of a bench up in the train station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-907,
+				1222
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Branko Roncevic (Standard)",
+				"description": "Location: [[Vice City]]<br/>On top of the railing on the front porch of a red house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-36,
+				4012
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Andre Stevenson (Standard)",
+				"description": "Location: [[Waning Sands]]<br/>Under the mannequin display in front of Baller World in the outdoor mall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-218,
+				430
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Dylan Ezequiel Mack Jr. (Bronze)",
+				"description": "Location: [[Vice City]]<br/>On the base of the large basketball hoop sculpture in the centre of the Sahara Arena.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				1879,
+				1764
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Dylan Ezequiel Mack Jr. (Gold)",
+				"description": "Location: [[Vice Beach]]<br/>Wedged into a book next to an electrical box on the highest roof of the Amphitrite Apartment building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-6930,
+				168
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Kyle Lewicki (Orange)",
+				"description": "Location: [[Capri]]<br/>On a table in the back corner between the This Grace Boutique and Antheia buildings.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-4574,
+				-3235
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Leroy Rook (Bronze)",
+				"description": "Location: [[Watson Bay]]<br/>Inside the safe in the second-floor office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				2213,
+				1220
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Bryson Powers (Standard)",
+				"description": "Location: [[Vice Beach]]<br/>In the lifeguard hut (a second spot if the motel is closed to you). Another spot: the Starlet Motel laundry room, on the right washer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-1303,
+				-1890
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Nicky McVee (Bronze)",
+				"description": "Location: [[Vice City]]<br/>Under a folding chair on the back roof of The Ortega Rooms hotel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				1650,
+				2042
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Otis Adams (Orange)",
+				"description": "Location: [[Vice Beach]]<br/>On the railing of the second-floor balcony of the pink apartment complex.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-2313,
+				-753
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Otis Adams (Teal)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a black chair against the wall of the central terminal inside VCIA.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-5363,
+				3474
+			],
+			"popup": {
+				"title": "Vice City Narcos card: Bryson Powers (Standard)",
+				"description": "Location: [[Port Gellhorn]]<br/>Starlet Motel. Second spot for this card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-3688,
+				6946
+			],
+			"popup": {
+				"title": "card & cash in yellow container",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>if you break in the yellow shipping container here, you’re find a collectible card, some cash",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

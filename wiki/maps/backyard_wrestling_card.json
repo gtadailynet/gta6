@@ -1,0 +1,448 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Backyard Wrestling Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-3216,
+				6445
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: J.D. Wild",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-2952,
+				-4084
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: J.D. Wild",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the headless aligator in the wooden shed",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-2810,
+				-3341
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Chico Bonez",
+				"description": "Location: [[Hamlet]]<br/>On the bleachers by the wrestling ring.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-6342,
+				4470
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Axel Hughes",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2646,
+				-6029
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Danny McLean",
+				"description": "Location: [[Key Lento]]<br/>In a box on the wall at the top of the tower",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-6253,
+				-6483
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: BAM Shovel",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>BAM Shovel 8 of 12 - on second floor side away from water of Harpoon Saloon pink large building",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-7610,
+				3024
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: BAM Shovel",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-7187,
+				3504
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Katie K",
+				"description": "Location: [[Port Gellhorn]]<br/>In a yellow box on the left as you enter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-5760,
+				6624
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Chrissy Deangelo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the store: go up to the balcony and open the small white box on the floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				580,
+				-1838
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Judas Sterling",
+				"description": "Location: [[Gloriana Key]]<br/>From the rusty walkway at the top of the stadium, go up the ladder next to the vagrants. The card sits next to a hammer and some lawn gnomes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-6389,
+				4427
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Katie K",
+				"description": "Location: [[Port Gellhorn]]<br/>In a yellow box inside the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-2011,
+				-5668
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Katie K",
+				"description": "Location: [[Key Lento]]<br/>Behind the purple house, inside a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-2630,
+				-6023
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Blood Smith",
+				"description": "Location: [[Key Lento]]<br/>On the top level of the roof of the Badger building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-7196,
+				3509
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Judas Sterling",
+				"description": "Location: [[Port Gellhorn]]<br/>In the yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-4364,
+				-3068
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Danny McLean",
+				"description": "Location: [[Watson Bay]]<br/>In the gym behind the house, beside the punching bag.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-5623,
+				6310
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Luke X",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the bedroom of the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				1826,
+				899
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Katie K",
+				"description": "Location: [[Vice Beach]]<br/>On the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-5201,
+				8112
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Danny McLean",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-3073,
+				4021
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Axel Hughes (Standard)",
+				"description": "Location: [[Ambrosia]]<br/>On the sofa outside the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-5471,
+				4841
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Blood Smith (Standard)",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the treehouse covered with a red tarp, on the ground next to a pile of magazines.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-3926,
+				-2106
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Cherry O'Glade (Standard)",
+				"description": "Location: [[Watson Bay]]<br/>Inside the abandoned railway car on the tracks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-2816,
+				6159
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Chrissy Deangelo (Standard)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the porch of Boulder Cabin, next to the door and a backpack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-1490,
+				880
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: Katie K (Standard)",
+				"description": "Location: [[Vice City]]<br/>On the corner of the roof ledge above the entrance of Harper Simmons Legal Services in Rockridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-1144,
+				1509
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: L. Heavy",
+				"description": "Location: [[Vice City]]<br/>In the blue portable toilet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-5256,
+				-2899
+			],
+			"popup": {
+				"title": "Backyard Wrestling card: L.Heavy (Standard)",
+				"description": "Location: [[Watson Bay]]<br/>On a ledge under a crane, near a ladder over the water in north-western Watson Bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-390,
+				2278
+			],
+			"popup": {
+				"title": "Danny McLean (Standard) · Backyard Wrestling card",
+				"description": "Location: [[Vice City]]<br/>In a Scoop cargo container",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

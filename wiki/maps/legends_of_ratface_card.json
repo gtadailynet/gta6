@@ -1,0 +1,672 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Legends Of Ratface Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2931,
+				-6416
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Wokester (Blue)",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-3555,
+				-2874
+			],
+			"popup": {
+				"title": "The Legends of Ratface card",
+				"description": "Location: [[Hamlet]]<br/>Infront of the Inclosure next to the Leinida Panther Cage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-957,
+				-4003
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Captain Kreuks",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the women's public bathroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-2742,
+				-3165
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Illuminaughty",
+				"description": "Location: [[Hamlet]]<br/>On the fridge in the kitchen, upstairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-6758,
+				3798
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Swallow",
+				"description": "Location: [[Port Gellhorn]]<br/>On the shelves in the living room",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-3834,
+				1642
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Ratster",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Climb to the top of the watch tower: it is on the western side, next to a can and a rock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-2586,
+				-6234
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Death of Swallow",
+				"description": "Location: [[Key Lento]]<br/>On the floor of the living room, by a shelf.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-6844,
+				541
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Ratster (Blue)",
+				"description": "Location: [[Capri]]<br/>In the staff-only area of the LTD Food Mart - Capri, on top of a microwave.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				629,
+				-1826
+			],
+			"popup": {
+				"title": "Legends of Ratface card: The Diddler",
+				"description": "Location: [[Gloriana Key]]<br/>On the bottom level, behind the seating, there is a small dark alley. On the east side, the card is under a half-open metal garage door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-1310,
+				6927
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Ratster",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-1065,
+				1550
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Captain Kreuks (Blue)",
+				"description": "Location: [[Vice City]]<br/>On the rooftop of the multistorey building, on the wall in the north-east corner (a radio is playing music there).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-1502,
+				2982
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Illuminaughty",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the board near the computers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-834,
+				1715
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Wokester",
+				"description": "Location: [[Vice City]]<br/>In the garage (break in), in a container.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-4341,
+				2575
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Ratster",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the top floor of the tower, next to the meditation spot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-4487,
+				-3038
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Silver Age Betrayal (Purple)",
+				"description": "Location: [[Watson Bay]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-6991,
+				923
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Disastrous Duo",
+				"description": "Location: [[Capri]]<br/>On a side table by a couch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-4905,
+				-2890
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Ifred",
+				"description": "Location: [[Watson Bay]]<br/>By the rabbit hutch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-1109,
+				-879
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Todd Lang",
+				"description": "Location: [[Vice City]]<br/>In the store backroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-646,
+				653
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Death of Swallow",
+				"description": "Location: [[Vice City]]<br/>At the desk on the second floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-3201,
+				4074
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Disastrous Duo",
+				"description": "Location: [[Ambrosia]]<br/>At the top of the spaceship house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-827,
+				1711
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Wokester (Purple)",
+				"description": "Location: [[Vice City]]<br/>Inside the garage (open it), on the middle storage shelf.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-120,
+				5264
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Todd Lang",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the bench at the top of the wooden structure with the beach view.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-6778,
+				-1049
+			],
+			"popup": {
+				"title": "Legends of Ratface card: Silver Age Betrayal",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the toilet in the women's restroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-7473,
+				355
+			],
+			"popup": {
+				"title": "Legends of Ratface card: The Vermin Vigilante",
+				"description": "Location: [[Capri]]<br/>In the back garden, on top of the doghouse (a miniature mansion).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-2571,
+				-6293
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Death of Swallow (Blue)",
+				"description": "Location: [[Key Lento]]<br/>On the floor in front of the fallen bookshelf.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-1868,
+				-1925
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Death of Swallow (Maroon)",
+				"description": "Location: [[Vice City]]<br/>Break into the house: in the main room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-672,
+				852
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Diddler (Purple)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-5899,
+				-70
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Diddler (Maroon)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-353,
+				1826
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Illuminaughty (Maroon)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-1416,
+				-1245
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Swallow (Blue)",
+				"description": "Location: [[Vice City]]<br/>First floor, on the picnic tables outside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-401,
+				4285
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Todd (Maroon)",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-1174,
+				1368
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Captain Krueks (Purple)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-2648,
+				641
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: iFred (Purple)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-1168,
+				7188
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Ratface (Purple)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				558,
+				-1838
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Diddler (Blue)",
+				"description": "Location: [[Gloriana Key]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-5621,
+				154
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Disastrous Duo (Purple)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-2204,
+				152
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Swallow (Maroon)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				-22,
+				91
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: iFred (Blue)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				1615,
+				113
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Silver Age Betrayal (Blue)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				-4850,
+				-3372
+			],
+			"popup": {
+				"title": "The Legends of Ratface card: Wokester (Maroon)",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

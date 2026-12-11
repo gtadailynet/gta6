@@ -1,0 +1,528 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Liberty City Penetrators Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2768,
+				-6442
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Remy Herbert",
+				"description": "Location: [[Key Lento]]<br/>Near a bag, inside the basketball court.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-8067,
+				-6646
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Noah Marcus",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the tower",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-2579,
+				-3053
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Alexander Avain",
+				"description": "Location: [[Hamlet]]<br/>In the service station's employee-only area.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-6374,
+				-6288
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Lamont Berry",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The card is at the top of the antenna inside a yellow toolbox",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2218,
+				-5226
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Dimitri Petrov",
+				"description": "Location: [[Key Lento]]<br/>In a yellow box on the left side of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-2650,
+				-6035
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Asher Rodriguez (Rookie)",
+				"description": "Location: [[Key Lento]]<br/>At the top of the Badger R&D Tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-5626,
+				3330
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Wenyen Deng",
+				"description": "Location: [[Port Gellhorn]]<br/>In a yellow box next to the wrecked white pickup.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-5074,
+				7064
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Taylor Blanc (Standard)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a yellow case behind the car in the garage. The garage code is on signs inside the house next to it (2727 for one member).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-7207,
+				418
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Taylor Blanc",
+				"description": "Location: [[Capri]]<br/>In a case.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-1674,
+				-2182
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Taylor Blanc",
+				"description": "Location: [[Vice City]]<br/>In the gas station office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				616,
+				1221
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Noah Marcus",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-7091,
+				454
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Remy Herbert (Standard)",
+				"description": "Location: [[Capri]]<br/>In the garage with the gym, on the countertop in the back right corner.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-5599,
+				4486
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Dimitri Petrov",
+				"description": "Location: [[Port Gellhorn]]<br/>In a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-7334,
+				519
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Lev Volkov",
+				"description": "Location: [[Capri]]<br/>On the shelf, to the left of all the supplements.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-274,
+				-811
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Noah Marcus",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-278,
+				1797
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Dimitri Petrov",
+				"description": "Location: [[Vice City]]<br/>On the roof, up the ladder near the food carts.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-907,
+				881
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Rion Yapa",
+				"description": "Location: [[Vice City]]<br/>In the garage under the bridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-761,
+				1252
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Alexander Avain",
+				"description": "Location: [[Vice City]]<br/>Inside a room on the third floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				875,
+				2396
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Lev Volkov (Gold)",
+				"description": "Location: [[Vice Beach]]<br/>On the basketball court near the chair: the piece of paper on the floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-1289,
+				3156
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Dimitri Petrov",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the bleachers by the basketball court.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-1145,
+				219
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Remy Herbert (Silver)",
+				"description": "Location: [[Vice City]]<br/>On the second floor of the motel, on the dresser in the back room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-845,
+				1393
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Lev Volkov",
+				"description": "Location: [[Vice City]]<br/>Second floor, next to the TV.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-5132,
+				-3529
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Wenyen Deng (Standard)",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				266,
+				4000
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: D'Angelou Miles (Standard)",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-1338,
+				272
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Lamont Berry (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				753,
+				3264
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Rion Yapa (Bright Orange)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-1315,
+				-899
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Demario Richardson (Bronze)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				1715,
+				1170
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Demario Richardson (Silver)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				1384,
+				417
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Alexander Avain (Bright Orange)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-950,
+				-1091
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Asher Rodriguez (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				1095,
+				2192
+			],
+			"popup": {
+				"title": "Liberty City Penetrators card: Rion Yapa (Navy Blue)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

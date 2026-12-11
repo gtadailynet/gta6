@@ -1,0 +1,560 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Vice City Club De Futbol Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-3280,
+				6298
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-2166,
+				-5290
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Lupin de Juarez",
+				"description": "Location: [[Key Lento]]<br/>In the living room",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-7606,
+				4694
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: The Whizz-Kid",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-1994,
+				-5197
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Sue Prettyman",
+				"description": "Location: [[Key Lento]]<br/>On the roof of the clinic in a yellow lockbox",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				1610,
+				378
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Emma Groydon",
+				"description": "Location: [[Vice Beach]]<br/>At the back of the gym",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-3254,
+				4054
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Ellie Burke",
+				"description": "Location: [[Ambrosia]]<br/>Inside the American-themed house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-4637,
+				3430
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Gerry Northgate",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the chimney stack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-6834,
+				3617
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card",
+				"description": "Location: [[Port Gellhorn]]<br/>In the stands, next to a bag at the top right.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-1162,
+				-212
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Ellie Burke",
+				"description": "Location: [[Vice City]]<br/>Inside the unlocked flat on the upper terrace, on the fridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-277,
+				2269
+			],
+			"popup": {
+				"title": "Vice City Club de Futbol card: Renata Vasquez (Dusty Pink)",
+				"description": "Location: [[Vice City]]<br/>On the roof, next to a football net and ball.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-867,
+				1581
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Badge",
+				"description": "Location: [[Vice City]]<br/>In the gaming room, next to the safe.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-1738,
+				-1880
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Sue Prettyman",
+				"description": "Location: [[Vice City]]<br/>To the right of the front door, next to a stack of magazines.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				1504,
+				1168
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Ian Harris",
+				"description": "Location: [[Vice Beach]]<br/>On the top floor of an apartment.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-830,
+				-565
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Anne Florence (Teal)",
+				"description": "Location: [[Vice City]]<br/>On the bench in the Zenith gym changing room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				173,
+				2425
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Ian Harris (Gold)",
+				"description": "Location: [[Vice City]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				1142,
+				2317
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Leon Correo",
+				"description": "Location: [[Vice Beach]]<br/>In the 1st floor apartment, in front of the living room TV.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				149,
+				3561
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Emma Croydon",
+				"description": "Location: [[Waning Sands]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-6650,
+				-252
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Leon Correo (Gold)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				1192,
+				-1513
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Anne Florence",
+				"description": "Location: [[Gloriana Key]]<br/>Inside the lifeguard tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				2168,
+				-704
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Gerry Northgate (Standard)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the teal lifeguard tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				2191,
+				685
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Ian Harris (Silver)",
+				"description": "Location: [[Vice Beach]]<br/>In the orange lifeguard tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-584,
+				-733
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Badge (Bronze)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-6658,
+				599
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Oskar Wolff (Dusty Pink)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-1366,
+				-2336
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Leon Correo (Silver)",
+				"description": "Location: [[Vice City]]<br/>On the cork board next to the bench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-767,
+				410
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Emma Croydon (Gold)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-1871,
+				7024
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Badge (Gold)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-2202,
+				-2311
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Renata Vasquez (Silver)",
+				"description": "Location: [[Vice City]]<br/>On the grave with the soccer ball.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-188,
+				-41
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Anne Florence (Dusty Pink)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-2039,
+				2843
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Ellie Burke (Dusty Pink)",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				1553,
+				1601
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Oskar Wolff (Silver)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-2653,
+				462
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Badge (Dusty Pink)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-34,
+				3233
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Oskar Wolff (Teal)",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-6191,
+				-620
+			],
+			"popup": {
+				"title": "Vice City Club De Fútbol card: Renata Vasquez (Teal)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

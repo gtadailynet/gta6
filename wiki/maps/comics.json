@@ -1,0 +1,192 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Comic",
+			"color": "#e0aaff",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2646,
+				-4163
+			],
+			"popup": {
+				"title": "Un Extraño Rescate",
+				"description": "Location: [[Hamlet]]<br/>Climb one of the towers (some light parkour) and drop in through a roof hatch. Downstairs, a door asks for a code (2341). At the back is an operations room with a recording on a table next to a phone. All the buttons on the board must be blue. Don't take the middle door: there is only radiation behind it. Solving the puzzle frees an alien, who is beamed up to a UFO that then destroys the FIB cars.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-714,
+				1145
+			],
+			"popup": {
+				"title": "Special Friends Force",
+				"description": "Location: [[Vice City]]<br/>Inside the gas station, on the rack on the right back wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-723,
+				1145
+			],
+			"popup": {
+				"title": "The Johnsons",
+				"description": "Location: [[Vice City]]<br/>On the magazine rack next to Special Friends Force, inside the gas station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-583,
+				1102
+			],
+			"popup": {
+				"title": "Children of Wizard Wang",
+				"description": "Location: [[Vice City]]<br/>On the second floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-383,
+				1816
+			],
+			"popup": {
+				"title": "Children of Wizard Wang",
+				"description": "Location: [[Vice City]]<br/>On the table in the Dr. Froogal shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-631,
+				1932
+			],
+			"popup": {
+				"title": "Ed Comics Universe comics (magazine racks)",
+				"description": "Location: [[Vice City]]<br/>Two Ed Comics Universe comics (Ratface and Special Friends Force) on the magazine racks in the gas station shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-5283,
+				3586
+			],
+			"popup": {
+				"title": "The Johnsons Halloween Special",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-2207,
+				-3185
+			],
+			"popup": {
+				"title": "Special Friends Force",
+				"description": "Location: [[Hamlet]]<br/>Behind the cashier, to the right, below the ¡Bombazo! magazine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-1289,
+				1004
+			],
+			"popup": {
+				"title": "RX Men: Paging Dr. Placebo!",
+				"description": "Location: [[Vice City]]<br/>On the magazine rack in the store, next to a gym magazine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				1692,
+				1249
+			],
+			"popup": {
+				"title": "RX Men",
+				"description": "Location: [[Vice Beach]]<br/>Issue: Paging Dr. Placebo. On the magazine rack in Gifts a GoGo.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

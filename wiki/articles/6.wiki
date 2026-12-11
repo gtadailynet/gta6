@@ -3,350 +3,212 @@
 {{LeonidaDayMap
 |width=100%
 |height=600
-|x:-3290, y:6432, title:Mount Kalaga - Cycling Trial, description:Leonida
-|x:-3126, y:7002, title:Animal Crackers - Mountainside, description:Leonida
-|x:-3133, y:6995, title:Animal Crackers - Strip Mine, description:Leonida
-|x:-5766, y:6602, title:Animal Crackers - Red Canyon Run, description:Leonida
-|x:-5763, y:6602, title:Animal Crackers - Farm Tour, description:Leonida
-|x:-1437, y:6528, title:Animal Crackers - Log Jam, description:Leonida
-|x:-1443, y:6528, title:Animal Crackers - Golf Tour, description:Leonida
-|x:-426, y:5037, title:Waning Sands - Motocross Stunt Run, description:Leonida
-|x:-3882, y:5008, title:Thrillbilly Mud Club - Oval Trial, description:Leonida
-|x:-3702, y:5002, title:Thrillbilly Mud Club - Drag Trial, description:Leonida
-|x:-3926, y:4995, title:Thrillbilly Mud Club - Skid Loop, description:Leonida
-|x:-3923, y:4995, title:Thrillbilly Mud Club - Figure 8 Blitz, description:Leonida
-|x:-3725, y:4966, title:Thrillbilly Mud Club - Swamp Run Trial, description:Leonida
-|x:-4003, y:4912, title:Thrillbilly Mud Club - Air Time Stunt Run, description:Leonida
-|x:-3747, y:4877, title:Thrillbilly Mud Club - Hill Climb Trial, description:Leonida
-|x:-2896, y:4829, title:Ambrosia Raceway - Oval, description:Ambrosia
-|x:-2890, y:4826, title:Ambrosia Raceway - Figure 8, description:Ambrosia
-|x:-4035, y:4704, title:Thrillbilly Mud Club - Big Mud, description:Leonida
-|x:-4038, y:4701, title:Thrillbilly Mud Club - Hog Hustle, description:Leonida
-|x:-4038, y:4698, title:Thrillbilly Mud Club - Muck Scramble, description:Leonida
-|x:-4038, y:4694, title:Thrillbilly Mud Club - Dirt Slam, description:Leonida
-|x:-4042, y:4694, title:Thrillbilly Mud Club - Sludge Rush, description:Leonida
-|x:-4042, y:4691, title:Thrillbilly Mud Club - Trash Dash, description:Leonida
-|x:-2973, y:4672, title:Ambrosia Raceway - Raceway Trial, description:Ambrosia
-|x:-4243, y:4355, title:Thrillbilly Mud Club - Dirt Track Trial, description:Ambrosia
-|x:-6698, y:2774, title:Gellhorn Raceway - Dragway Trial, description:Port Gellhorn
-|x:-6726, y:2349, title:Gellhorn Raceway - Long Loop, description:Port Gellhorn
-|x:-6730, y:2349, title:Gellhorn Raceway - Intermediate Loop CCW, description:Port Gellhorn
-|x:-6730, y:2346, title:Gellhorn Raceway - Short Loop, description:Port Gellhorn
-|x:-6733, y:2342, title:Gellhorn Raceway - Basic Loop, description:Port Gellhorn
-|x:-6698, y:2336, title:Gellhorn Raceway - Introduction, description:Port Gellhorn
-|x:-6816, y:2246, title:Gellhorn Raceway - Full Loop CCW, description:Port Gellhorn
-|x:-6819, y:2240, title:Gellhorn Raceway - Long Loop CCW, description:Port Gellhorn
-|x:-6822, y:2237, title:Gellhorn Raceway - Short Loop CCW, description:Port Gellhorn
-|x:-6845, y:2214, title:Gellhorn Raceway - Full Loop, description:Port Gellhorn
-|x:-6726, y:2211, title:Gellhorn Raceway - Raceway Trial, description:Port Gellhorn
-|x:-6848, y:2211, title:Gellhorn Raceway - Intermediate Loop, description:Port Gellhorn
-|x:-6851, y:2205, title:Gellhorn Raceway - Basic Loop CCW, description:Port Gellhorn
-|x:-634, y:1946, title:Hit 'N' Run VC - Little Cuba Run, description:Vice City
-|x:-627, y:1942, title:Hit 'N' Run VC - Mural Tour, description:Vice City
-|x:1430, y:1325, title:Hit 'N' Run VC - Beach Blast, description:Vice Beach
-|x:1427, y:1325, title:Hit 'N' Run VC - Rialto Run, description:Vice Beach
-|x:-1315, y:-422, title:Hit 'N' Run VC - Airport Run, description:Vice City
-|x:-1318, y:-422, title:Hit 'N' Run VC - Freeway Run, description:Vice City
-|x:-1322, y:-426, title:Hit 'N' Run VC - Shoreline, description:Vice City
-|x:682, y:-1837, title:Hit 'N' Run VC - The Tunnel, description:Gloriana Key
-|x:682, y:-1840, title:Hit 'N' Run VC - Port Cruise, description:Gloriana Key
-|x:-4701, y:-2461, title:Animal Crackers - Wetlands Circuit, description:Leonida
-|x:-4694, y:-2464, title:Animal Crackers - Landfill, description:Leonida
-|x:-2579, y:-3098, title:Hamlet - BMX Stunt Run, description:Hamlet
-|x:-3085, y:-3363, title:Boone Speedway - Speedway Trial, description:Hamlet
-|x:-3194, y:-3482, title:Boone Speedway - Oval, description:Hamlet
-|x:-3187, y:-3485, title:Boone Speedway - Figure 8, description:Hamlet
-|x:-5762, y:6598, title:Animal Crackers - Grayson, description:Leonida
-|x:-6704, y:2338, title:Gellhorn Raceway - Rallycross Loop, description:Port Gellhorn
-|x:-293, y:3657, title:Top Fun Drones - Waning Sands, description:Waning Sands
+|x:904, y:5536, title:Burg Facility 2, description:Leonida
+|x:-1544, y:-6820, title:Burg Facility 5, description:Leonida
+|x:-8804, y:-6710, title:Burg Facility 1, description:Leonida
+|x:-7624, y:-4728, title:Burg Facility 4, description:Leonida
+|x:-9600, y:3280, title:Burg Facility 3, description:Leonida
+|x:-1517, y:-7117, title:Wrecked Submarine, description:Leonida
+|x:-1214, y:-6038, title:Freighter Wreck, description:Leonida
+|x:-7474, y:-2928, title:Aquatic Bones, description:Leonida
+|x:-585, y:-5453, title:Sailboat Wreck, description:Leonida
+|x:-2583, y:-6812, title:Urca de Cinco Torres, description:Leonida
+|x:-4371, y:-8117, title:Wrecked Galleon, description:Leonida
+|x:-488, y:-5302, title:Nuestra Señora del Ocio, description:Leonida
+|x:-902, y:-6230, title:Submerged Fishing Boat, description:Leonida
+|x:-3307, y:-7978, title:Downed Private Jet, description:Leonida
+|x:-5739, y:-2972, title:Bobcat Key Carcass, description:Leonida
+|x:-1873, y:-7047, title:Urca de Santa Sierra, description:Leonida
+|x:-5874, y:-3758, title:Leonida Bay Carcass, description:Leonida
+|x:-2996, y:-6292, title:Underwater Hotel, description:Leonida
+|x:-2626, y:-7159, title:Nuestra Señora de la Noche, description:Leonida
+|x:2443, y:-1750, title:Kraken Sculpture, description:Leonida
+|x:-4290, y:-5833, title:Trolley Car Reefs, description:Leonida
+|x:-1009, y:-5738, title:Wrecked Sailing Ship, description:Leonida
+|x:-2793, y:-6914, title:Nuestra Señora Lujuriosa, description:Leonida
+|x:-7772, y:-520, title:Capri Sound Carcass, description:Leonida
+|x:-1463, y:-5986, title:Sunken Helicopter, description:Leonida
+|x:-2425, y:-7042, title:Sunken Fishing Vessel, description:Leonida
+|x:-8003, y:1944, title:Selfie Circle, description:Leonida
+|x:-1097, y:-5471, title:Sunken Fighter Plane, description:Leonida
+|x:-800, y:-6351, title:Old Shipwreck, description:Leonida
+|x:-3881, y:-7581, title:Coral Farm, description:Leonida
+|x:-3230, y:-7506, title:Nuestra Señora de la Ética Laxa, description:Leonida
+|x:-1401, y:-5669, title:Sunken Yacht, description:Leonida
+|x:-760, y:-6601, title:Sunken Passenger Jet, description:Leonida
 }}
 
 ==Locations==
-56 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+33 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
 {| class="wikitable sortable"
 ! Name
 ! Area
 ! Details
 ! style="width:300px;" | Location
 |-
-|Mount Kalaga - Cycling Trial
+|Burg Facility 2
 |[[State of Leonida|Leonida]]
-|Near the summit of Mount Kalaga
-|{{LeonidaDayMap|x:-3290, y:6432|width=300|height=200|zoom=3}}
+|The computer in the base hints at 3 or 4 more around the map, marked by yellow buoys.
+|{{LeonidaDayMap|x:904, y:5536|width=300|height=200|zoom=3}}
 |-
-|Animal Crackers - Mountainside
+|Burg Facility 5
 |[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-3126, y:7002|width=300|height=200|zoom=3}}
+|Under a yellow buoy. It starts the chain of finding meteorites in safes.
+|{{LeonidaDayMap|x:-1544, y:-6820|width=300|height=200|zoom=3}}
 |-
-|Animal Crackers - Strip Mine
+|Burg Facility 1
 |[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-3133, y:6995|width=300|height=200|zoom=3}}
+|Under a yellow buoy. There is a safe inside with a meteorite (code 80085).
+|{{LeonidaDayMap|x:-8804, y:-6710|width=300|height=200|zoom=3}}
 |-
-|Animal Crackers - Red Canyon Run
+|Burg Facility 4
 |[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-5766, y:6602|width=300|height=200|zoom=3}}
+|Under a yellow buoy.
+|{{LeonidaDayMap|x:-7624, y:-4728|width=300|height=200|zoom=3}}
 |-
-|Animal Crackers - Farm Tour
+|Burg Facility 3
 |[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-5763, y:6602|width=300|height=200|zoom=3}}
+|Under a yellow buoy.
+|{{LeonidaDayMap|x:-9600, y:3280|width=300|height=200|zoom=3}}
 |-
-|Animal Crackers - Log Jam
+|Wrecked Submarine
 |[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-1437, y:6528|width=300|height=200|zoom=3}}
+|A submarine on the sea floor<br/>a meteorite fragment lies beneath it.
+|{{LeonidaDayMap|x:-1517, y:-7117|width=300|height=200|zoom=3}}
 |-
-|Animal Crackers - Golf Tour
+|Freighter Wreck
 |[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-1443, y:6528|width=300|height=200|zoom=3}}
+|A sunken cargo ship on the sea floor<br/>a meteorite fragment lies inside.
+|{{LeonidaDayMap|x:-1214, y:-6038|width=300|height=200|zoom=3}}
 |-
-|Waning Sands - Motocross Stunt Run
+|Aquatic Bones
 |[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-426, y:5037|width=300|height=200|zoom=3}}
+|A huge animal skeleton on the sea floor.
+|{{LeonidaDayMap|x:-7474, y:-2928|width=300|height=200|zoom=3}}
 |-
-|Thrillbilly Mud Club - Oval Trial
-|[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-3882, y:5008|width=300|height=200|zoom=3}}
-|-
-|Thrillbilly Mud Club - Drag Trial
+|Sailboat Wreck
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-3702, y:5002|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-585, y:-5453|width=300|height=200|zoom=3}}
 |-
-|Thrillbilly Mud Club - Skid Loop
+|Urca de Cinco Torres
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-3926, y:4995|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-2583, y:-6812|width=300|height=200|zoom=3}}
 |-
-|Thrillbilly Mud Club - Figure 8 Blitz
+|Wrecked Galleon
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-3923, y:4995|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-4371, y:-8117|width=300|height=200|zoom=3}}
 |-
-|Thrillbilly Mud Club - Swamp Run Trial
+|Nuestra Señora del Ocio
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-3725, y:4966|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-488, y:-5302|width=300|height=200|zoom=3}}
 |-
-|Thrillbilly Mud Club - Air Time Stunt Run
+|Submerged Fishing Boat
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-4003, y:4912|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-902, y:-6230|width=300|height=200|zoom=3}}
 |-
-|Thrillbilly Mud Club - Hill Climb Trial
+|Downed Private Jet
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-3747, y:4877|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-3307, y:-7978|width=300|height=200|zoom=3}}
 |-
-|Ambrosia Raceway - Oval
-|[[Ambrosia]]
-|
-|{{LeonidaDayMap|x:-2896, y:4829|width=300|height=200|zoom=3}}
-|-
-|Ambrosia Raceway - Figure 8
-|[[Ambrosia]]
-|
-|{{LeonidaDayMap|x:-2890, y:4826|width=300|height=200|zoom=3}}
-|-
-|Thrillbilly Mud Club - Big Mud
+|Bobcat Key Carcass
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-4035, y:4704|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-5739, y:-2972|width=300|height=200|zoom=3}}
 |-
-|Thrillbilly Mud Club - Hog Hustle
+|Urca de Santa Sierra
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-4038, y:4701|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-1873, y:-7047|width=300|height=200|zoom=3}}
 |-
-|Thrillbilly Mud Club - Muck Scramble
+|Leonida Bay Carcass
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-4038, y:4698|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-5874, y:-3758|width=300|height=200|zoom=3}}
 |-
-|Thrillbilly Mud Club - Dirt Slam
+|Underwater Hotel
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-4038, y:4694|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-2996, y:-6292|width=300|height=200|zoom=3}}
 |-
-|Thrillbilly Mud Club - Sludge Rush
+|Nuestra Señora de la Noche
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-4042, y:4694|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-2626, y:-7159|width=300|height=200|zoom=3}}
 |-
-|Thrillbilly Mud Club - Trash Dash
+|Kraken Sculpture
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-4042, y:4691|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:2443, y:-1750|width=300|height=200|zoom=3}}
 |-
-|Ambrosia Raceway - Raceway Trial
-|[[Ambrosia]]
-|
-|{{LeonidaDayMap|x:-2973, y:4672|width=300|height=200|zoom=3}}
-|-
-|Thrillbilly Mud Club - Dirt Track Trial
-|[[Ambrosia]]
-|
-|{{LeonidaDayMap|x:-4243, y:4355|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Dragway Trial
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6698, y:2774|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Long Loop
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6726, y:2349|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Intermediate Loop CCW
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6730, y:2349|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Short Loop
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6730, y:2346|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Basic Loop
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6733, y:2342|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Introduction
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6698, y:2336|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Full Loop CCW
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6816, y:2246|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Long Loop CCW
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6819, y:2240|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Short Loop CCW
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6822, y:2237|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Full Loop
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6845, y:2214|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Raceway Trial
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6726, y:2211|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Intermediate Loop
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6848, y:2211|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Basic Loop CCW
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-6851, y:2205|width=300|height=200|zoom=3}}
-|-
-|Hit 'N' Run VC - Little Cuba Run
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-634, y:1946|width=300|height=200|zoom=3}}
-|-
-|Hit 'N' Run VC - Mural Tour
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-627, y:1942|width=300|height=200|zoom=3}}
-|-
-|Hit 'N' Run VC - Beach Blast
-|[[Vice Beach]]
-|
-|{{LeonidaDayMap|x:1430, y:1325|width=300|height=200|zoom=3}}
-|-
-|Hit 'N' Run VC - Rialto Run
-|[[Vice Beach]]
-|
-|{{LeonidaDayMap|x:1427, y:1325|width=300|height=200|zoom=3}}
-|-
-|Hit 'N' Run VC - Airport Run
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-1315, y:-422|width=300|height=200|zoom=3}}
-|-
-|Hit 'N' Run VC - Freeway Run
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-1318, y:-422|width=300|height=200|zoom=3}}
-|-
-|Hit 'N' Run VC - Shoreline
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-1322, y:-426|width=300|height=200|zoom=3}}
-|-
-|Hit 'N' Run VC - The Tunnel
-|[[Gloriana Key]]
-|
-|{{LeonidaDayMap|x:682, y:-1837|width=300|height=200|zoom=3}}
-|-
-|Hit 'N' Run VC - Port Cruise
-|[[Gloriana Key]]
-|
-|{{LeonidaDayMap|x:682, y:-1840|width=300|height=200|zoom=3}}
-|-
-|Animal Crackers - Wetlands Circuit
+|Trolley Car Reefs
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-4701, y:-2461|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-4290, y:-5833|width=300|height=200|zoom=3}}
 |-
-|Animal Crackers - Landfill
+|Wrecked Sailing Ship
 |[[State of Leonida|Leonida]]
 |
-|{{LeonidaDayMap|x:-4694, y:-2464|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-1009, y:-5738|width=300|height=200|zoom=3}}
 |-
-|Hamlet - BMX Stunt Run
-|[[Hamlet]]
-|
-|{{LeonidaDayMap|x:-2579, y:-3098|width=300|height=200|zoom=3}}
-|-
-|Boone Speedway - Speedway Trial
-|[[Hamlet]]
-|
-|{{LeonidaDayMap|x:-3085, y:-3363|width=300|height=200|zoom=3}}
-|-
-|Boone Speedway - Oval
-|[[Hamlet]]
-|
-|{{LeonidaDayMap|x:-3194, y:-3482|width=300|height=200|zoom=3}}
-|-
-|Boone Speedway - Figure 8
-|[[Hamlet]]
-|
-|{{LeonidaDayMap|x:-3187, y:-3485|width=300|height=200|zoom=3}}
-|-
-|Animal Crackers - Grayson
+|Nuestra Señora Lujuriosa
 |[[State of Leonida|Leonida]]
-|An Animal Crackers race, starting next to the Farm Tour and Red Canyon Run races.
-|{{LeonidaDayMap|x:-5762, y:6598|width=300|height=200|zoom=3}}
-|-
-|Gellhorn Raceway - Rallycross Loop
-|[[Port Gellhorn]]
-|3 laps, 10 racers, off-road rating 500-780.
-|{{LeonidaDayMap|x:-6704, y:2338|width=300|height=200|zoom=3}}
-|-
-|Top Fun Drones - Waning Sands
-|[[Waning Sands]]
 |
-|{{LeonidaDayMap|x:-293, y:3657|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-2793, y:-6914|width=300|height=200|zoom=3}}
+|-
+|Capri Sound Carcass
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-7772, y:-520|width=300|height=200|zoom=3}}
+|-
+|Sunken Helicopter
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1463, y:-5986|width=300|height=200|zoom=3}}
+|-
+|Sunken Fishing Vessel
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2425, y:-7042|width=300|height=200|zoom=3}}
+|-
+|Selfie Circle
+|[[State of Leonida|Leonida]]
+|There is also a meteorite fragment on the southern edge.
+|{{LeonidaDayMap|x:-8003, y:1944|width=300|height=200|zoom=3}}
+|-
+|Sunken Fighter Plane
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1097, y:-5471|width=300|height=200|zoom=3}}
+|-
+|Old Shipwreck
+|[[State of Leonida|Leonida]]
+|A red meteorite fragment lies below the boat.
+|{{LeonidaDayMap|x:-800, y:-6351|width=300|height=200|zoom=3}}
+|-
+|Coral Farm
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3881, y:-7581|width=300|height=200|zoom=3}}
+|-
+|Nuestra Señora de la Ética Laxa
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3230, y:-7506|width=300|height=200|zoom=3}}
+|-
+|Sunken Yacht
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1401, y:-5669|width=300|height=200|zoom=3}}
+|-
+|Sunken Passenger Jet
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-760, y:-6601|width=300|height=200|zoom=3}}
 |}
 <!-- Open GTA 6 Map: end -->

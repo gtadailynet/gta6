@@ -1,0 +1,624 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Nine1nine Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-5891,
+				6573
+			],
+			"popup": {
+				"title": "Nine1Nine card: Serena (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Located on the La-Z-Boy chair",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-285,
+				-1050
+			],
+			"popup": {
+				"title": "Nine1Nine card: Lenora (Deep Red)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-3798,
+				7731
+			],
+			"popup": {
+				"title": "Nine1Nine card: Chrissie (Deep Red)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-3802,
+				7453
+			],
+			"popup": {
+				"title": "Nine1Nine card: Lavinia (Purple)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-1341,
+				6528
+			],
+			"popup": {
+				"title": "Nine1Nine card: Braelynn (Purple)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-2435,
+				6467
+			],
+			"popup": {
+				"title": "Nine1Nine card: Serena (Bronze)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-1120,
+				6429
+			],
+			"popup": {
+				"title": "Nine1Nine card: Lavinia (Pink)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-928,
+				6336
+			],
+			"popup": {
+				"title": "Nine1Nine card: Georgia (Deep Red)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-7517,
+				5395
+			],
+			"popup": {
+				"title": "Nine1Nine card: Lavinia (Deep Red)",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-4426,
+				5360
+			],
+			"popup": {
+				"title": "Nine1Nine card: Braelynn (Deep Red)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-5200,
+				5299
+			],
+			"popup": {
+				"title": "Nine1Nine card: Chrissie (Purple)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-1571,
+				4333
+			],
+			"popup": {
+				"title": "Nine1Nine card: Louise (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-6496,
+				3869
+			],
+			"popup": {
+				"title": "Nine1Nine card: Chrissie (Pink)",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-7245,
+				3418
+			],
+			"popup": {
+				"title": "Nine1Nine card: Julia (Bronze)",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				1005,
+				3408
+			],
+			"popup": {
+				"title": "Nine1Nine card: Meghan (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-6640,
+				1725
+			],
+			"popup": {
+				"title": "Nine1Nine card: Braelynn (Pink)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-1488,
+				1517
+			],
+			"popup": {
+				"title": "Nine1Nine card: Jesenia (Bronze)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				435,
+				1418
+			],
+			"popup": {
+				"title": "Nine1Nine card: Jesenia (Gold)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-1158,
+				1315
+			],
+			"popup": {
+				"title": "Nine1Nine card: Georgia (Pink)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-4096,
+				1261
+			],
+			"popup": {
+				"title": "Nine1Nine card: Amie (Deep Red)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-5293,
+				1178
+			],
+			"popup": {
+				"title": "Nine1Nine card: Meghan (Gold)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-659,
+				1171
+			],
+			"popup": {
+				"title": "Nine1Nine card: Meghan (Bronze)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-992,
+				1056
+			],
+			"popup": {
+				"title": "Nine1Nine card: Lenora (Pink)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-7344,
+				691
+			],
+			"popup": {
+				"title": "Nine1Nine card: Clarissa (Silver)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-7187,
+				621
+			],
+			"popup": {
+				"title": "Nine1Nine card: Amie (Purple)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				1558,
+				538
+			],
+			"popup": {
+				"title": "Nine1Nine card: Julia (Gold)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-2410,
+				426
+			],
+			"popup": {
+				"title": "Nine1Nine card: Louise (Gold)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-1123,
+				-211
+			],
+			"popup": {
+				"title": "Nine1Nine card: Clarissa (Bronze)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-1139,
+				-634
+			],
+			"popup": {
+				"title": "Nine1Nine card: Louise (Bronze)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-1021,
+				-810
+			],
+			"popup": {
+				"title": "Nine1Nine card: Lenora (Purple)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-4762,
+				-1421
+			],
+			"popup": {
+				"title": "Nine1Nine card: Clarissa (Gold)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-1261,
+				-1686
+			],
+			"popup": {
+				"title": "Nine1Nine card: Julia (Silver)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-1091,
+				-2778
+			],
+			"popup": {
+				"title": "Nine1Nine card: Serena (Gold)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-2240,
+				-5267
+			],
+			"popup": {
+				"title": "Nine1Nine card: Amie (Pink)",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-5536,
+				-5978
+			],
+			"popup": {
+				"title": "Nine1Nine card: Jesenia (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-2480,
+				-6016
+			],
+			"popup": {
+				"title": "Nine1Nine card: Georgia (Purple)",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-7251,
+				3418
+			],
+			"popup": {
+				"title": "Nine1Nine card: Julia (Premium)",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the small transformer station on the ground, opposite the yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

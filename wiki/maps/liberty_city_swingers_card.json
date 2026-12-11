@@ -1,0 +1,480 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Liberty City Swingers Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-7110,
+				470
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Seo-Jun Kim",
+				"description": "Location: [[Capri]]<br/>Card found on the worktop in the back right of the half open garage",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-2630,
+				-6016
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Ricardo Zamudio",
+				"description": "Location: [[Key Lento]]<br/>In a box on top of the highest roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-2154,
+				-5178
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Garth Buxton",
+				"description": "Location: [[Key Lento]]<br/>On top of the cell tower, inside the yellow phone box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-6505,
+				3909
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Garth Buxton",
+				"description": "Location: [[Port Gellhorn]]<br/>Up on the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2536,
+				-4590
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Christian Delgado",
+				"description": "Location: [[Key Lento]]<br/>On top of the green lockers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-2191,
+				-5485
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Steven Kendricks",
+				"description": "Location: [[Key Lento]]<br/>In a yellow box on the terrace.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-4743,
+				-3344
+			],
+			"popup": {
+				"title": "Liberty City Swingers card",
+				"description": "Location: [[Watson Bay]]<br/>On the porch of the first house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-2766,
+				746
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Ricardo Zamudio",
+				"description": "Location: [[Vice City]]<br/>On the desk beside the radio as you enter the market.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-970,
+				2740
+			],
+			"popup": {
+				"title": "Garth Buxton",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a lockbox in the garage",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-3249,
+				4036
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Blake Balls",
+				"description": "Location: [[Ambrosia]]<br/>Inside the blue house covered in Buddy Krever ads, in one of the bedrooms.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-2631,
+				4185
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Duke King",
+				"description": "Location: [[Ambrosia]]<br/>In the garage, next to an orange baseball cap.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				552,
+				1059
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Ichiro Yamada",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-7168,
+				455
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Blake Balls (Purple)",
+				"description": "Location: [[Capri]]<br/>On a shelf in the garage (no alarm).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				233,
+				-319
+			],
+			"popup": {
+				"title": "Ichiro Yamada",
+				"description": "Location: [[Vice City]]<br/>On a table in the luggage building",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-6819,
+				-267
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Lalo Velasco (Gold)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-3160,
+				4025
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Lalo Velasco",
+				"description": "Location: [[Ambrosia]]<br/>By the TV.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-2531,
+				-2342
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Steven Kendricks",
+				"description": "Location: [[Hamlet]]<br/>Almost at the very top of the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-6335,
+				3984
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Christian Freeman",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-1263,
+				6352
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Mario Rugama",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the gas station, north side.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-1144,
+				1506
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Garth Buxton",
+				"description": "Location: [[Vice City]]<br/>In the portable toilet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-2339,
+				-3263
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Duke King (Navy Blue)",
+				"description": "Location: [[Hamlet]]<br/>On the roof of Pollo Diablo, on the air-conditioning unit by the chairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				1445,
+				1827
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Mario Rugama (Deep Red)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-823,
+				48
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Christian Freeman (Deep Red)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-665,
+				-171
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Juan Carlos Garcia (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-5128,
+				-3245
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Christian Freeman (Navy Blue)",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				1922,
+				393
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Lalo Velasco (Silver)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-4269,
+				-862
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Duke King (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-129,
+				3351
+			],
+			"popup": {
+				"title": "Liberty City Swingers card: Mario Rugama (Navy Blue)",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

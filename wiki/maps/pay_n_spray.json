@@ -1,0 +1,336 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Pay 'n' Spray",
+			"color": "#c9ada7",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-6432,
+				-6282
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Southwind",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-2480,
+				-6045
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Key Lento",
+				"description": "Location: [[Key Lento]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-4979,
+				-3443
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Watson Bay",
+				"description": "Location: [[Watson Bay]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-6304,
+				-666
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Grassrivers",
+				"description": "Location: [[Capri]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2957,
+				-3443
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Hamlet",
+				"description": "Location: [[Hamlet]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-1571,
+				-1632
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Salton",
+				"description": "Location: [[Vice City]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-4205,
+				-262
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - West Vice-Dale County",
+				"description": "Location: [[Vice City]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-627,
+				-253
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Downtown",
+				"description": "Location: [[Vice City]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-1824,
+				358
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Balsero",
+				"description": "Location: [[Vice City]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-1126,
+				1210
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - La Perle",
+				"description": "Location: [[Vice City]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-435,
+				1747
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Stockyard",
+				"description": "Location: [[Vice City]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				138,
+				291
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Waxman Island",
+				"description": "Location: [[Vice City]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				1837,
+				918
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Ocean Beach",
+				"description": "Location: [[Vice Beach]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				1494,
+				2147
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Washington Beach",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				320,
+				3757
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Waning Sands",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-6582,
+				3907
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Port Gellhorn",
+				"description": "Location: [[Port Gellhorn]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-2701,
+				4016
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Ambrosia",
+				"description": "Location: [[Ambrosia]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-5747,
+				6640
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Grayson",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-1082,
+				6522
+			],
+			"popup": {
+				"title": "Pay 'n' Spray - Millport",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Garage offering repairs and resprays to lower recognition. They also buy and register vehicles with standard trackers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

@@ -1,0 +1,592 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Americas Next Top Hooker Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2547,
+				-3402
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Bambi",
+				"description": "Location: [[Hamlet]]<br/>In the only open storage unit: the box next to the locked door at the back.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-2230,
+				-6362
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Drake",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the chair by the campfire, near the tents.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-2630,
+				-6016
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Skyla",
+				"description": "Location: [[Key Lento]]<br/>On top of the building, in a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-2621,
+				-6026
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Kalvyn",
+				"description": "Location: [[Key Lento]]<br/>R&D tower yellow box naar sniper rifle",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-6326,
+				4499
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Crystal",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-3766,
+				4221
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Sapphire",
+				"description": "Location: [[Ambrosia]]<br/>In the basement, next to the bed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-4749,
+				5466
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Drake (Bronze)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the bathroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-2669,
+				6554
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Kalisha (Bronze)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a sleeping bag at a camp in the woods of Mount Kalaga National Park.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				1747,
+				-45
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Kalvyn (Standard)",
+				"description": "Location: [[Vice Beach]]<br/>On the lower central roof of the Harmony Plaza building in Vice Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-2407,
+				-5596
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Chastity",
+				"description": "Location: [[Key Lento]]<br/>In a yellow toolbox on some crates beside the jet ski.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-6247,
+				4358
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Chastity",
+				"description": "Location: [[Port Gellhorn]]<br/>In the garage, in a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-192,
+				2027
+			],
+			"popup": {
+				"title": "Chastity",
+				"description": "Location: [[Vice City]]<br/>In a warehouse, follow the robotic voice saying Daddy inside, and it will be next to a laptop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-2064,
+				3309
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Beverly",
+				"description": "Location: [[Ambrosia]]<br/>At the top of the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-9275,
+				3919
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Angel",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the deck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-6597,
+				3241
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Crystal",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a bumper car, with the gnome.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-6350,
+				-24
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card",
+				"description": "Location: [[Capri]]<br/>On top of the highest point.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-1131,
+				-986
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Skyla",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-3803,
+				7696
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Sapphire",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the trunk of a red car crushed by rocks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-7994,
+				-5403
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Beverly",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Right next to a chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-2653,
+				-6350
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Chastity",
+				"description": "Location: [[Key Lento]]<br/>In the mailbox.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-3734,
+				5606
+			],
+			"popup": {
+				"title": "Crystal",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the bathroom next to toilet",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-5111,
+				-2434
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Sapphire (Gold)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the tower: stand on a vehicle to reach the broken ladder.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				1739,
+				-36
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Kalvyn (Underdog)",
+				"description": "Location: [[Vice Beach]]<br/>Climb the ladder by the garden gnome; the card is on the platform halfway up.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-780,
+				-742
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Diego (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-4756,
+				-1758
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Angel (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-1042,
+				6223
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Boris (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-3429,
+				-2372
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Boris (Gold)",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-2948,
+				-1699
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Beverly (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				946,
+				2917
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Boris (Bronze)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				249,
+				1249
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Angel (Gold)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-4465,
+				8211
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Kalisha (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-197,
+				2026
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Chastity (Standard)",
+				"description": "Location: [[Vice City]]<br/>Inside the warehouse, next to the computer. Second spot for this card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-6952,
+				3677
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Crystal (Standard)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the Newlyweds' House. Members report the house only opens after visiting it several times (the first time you hear them in the bedroom).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				1467,
+				1406
+			],
+			"popup": {
+				"title": "Crystal",
+				"description": "Location: [[Vice Beach]]<br/>found in yellow box on roof. I parachuted from building across street which had a parachute at the very top. above the bar",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-3685,
+				6943
+			],
+			"popup": {
+				"title": "Kalvyn · America's Next Top Hooker card",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside a shipping container, next to a yellow loot box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

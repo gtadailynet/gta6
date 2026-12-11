@@ -1,0 +1,64 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Clothing Souvenir",
+			"color": "#ffffff",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				278,
+				514
+			],
+			"popup": {
+				"title": "Shiners (Sunglasses Boutique)",
+				"description": "Location: [[Vice City]]<br/>Sunglasses boutique with items to buy.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-6751,
+				4125
+			],
+			"popup": {
+				"title": "Changing Bag (swimwear)",
+				"description": "Location: [[Port Gellhorn]]<br/>Red bag where you can change into swimwear.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

@@ -1,0 +1,512 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Liberty City Wrath Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2822,
+				-6218
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Dartanyon Pearson",
+				"description": "Location: [[Key Lento]]<br/>Liberty city wrath set Inside the upstairs of the house",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-2259,
+				-5942
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Alvin Orlowski",
+				"description": "Location: [[Key Lento]]<br/>Inside the building, in front of the garage, in a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-666,
+				1542
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Robbie Stine",
+				"description": "Location: [[Vice City]]<br/>Inside the house with the dog, in a safe (Code is 6961)",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				643,
+				-2160
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Armando Ibarra Jr.",
+				"description": "Location: [[Gloriana Key]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2621,
+				-6038
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Armando Ibarra Jr.",
+				"description": "Location: [[Key Lento]]<br/>Outside in the yellow phone box, next to the sniper",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-4979,
+				2426
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Thien Trinh (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-2754,
+				-6072
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Bruce Goosen",
+				"description": "Location: [[Key Lento]]<br/>Inside the garage, in a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-2248,
+				-5645
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Armando Ibarra Jr.",
+				"description": "Location: [[Key Lento]]<br/>Inside a yellow toolbox.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-344,
+				2266
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Atonga Alaatatoa (Standard)",
+				"description": "Location: [[Vice City]]<br/>Star Rookie card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				1409,
+				1759
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Anthony Poke II",
+				"description": "Location: [[Vice Beach]]<br/>Ajax Gym, 4th (top) floor: behind the treadmills a door leads to a corridor; the card is between the first two doors, on the poster/bulletin board.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-5479,
+				6896
+			],
+			"popup": {
+				"title": "Liberty City Wrath card",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a grave, next to a football.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-2210,
+				-3190
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Christian Yee",
+				"description": "Location: [[Hamlet]]<br/>In the back of the grocery store, pinned on the bulletin board.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-979,
+				1496
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Alvin Orlowski",
+				"description": "Location: [[Vice City]]<br/>Third floor, room 16.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-255,
+				-2544
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Robbie Stine",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Break in through the garage door: it is on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-4045,
+				6908
+			],
+			"popup": {
+				"title": "Robbie Stine (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Up the ladder and in an office",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-1653,
+				2757
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Atonga Alaalatoa (Standard)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Top row of the stands, next to the backpack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-5252,
+				-3369
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Thien Trinh (Gold)",
+				"description": "Location: [[Watson Bay]]<br/>At the top of the tower on the north end of The Bitehouse roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				559,
+				-561
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Bruce Goosen (Standard)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				1990,
+				2228
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Anthony Poke II (Silver)",
+				"description": "Location: [[Vice Beach]]<br/>Inside the orange/red lifeguard hut.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				1845,
+				218
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: James Bowery (Silver)",
+				"description": "Location: [[Vice Beach]]<br/>Up a few flights of stairs, next to the glass door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-1222,
+				875
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: B'ryan Barnett (Gold)",
+				"description": "Location: [[Vice City]]<br/>On top of the Alpha Sports sign.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-1569,
+				-1957
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: James Bowery (Deep Red)",
+				"description": "Location: [[Vice City]]<br/>On the bench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-622,
+				1291
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: B'ryan Barnett (Bronze)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-1438,
+				-2271
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Anthony Poke II (Navy Blue)",
+				"description": "Location: [[Vice City]]<br/>On the stairs next to the driveway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				26,
+				3321
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: James Bowery (Navy Blue)",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-6349,
+				-192
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Christian Yee (Silver)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-6536,
+				-1181
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: B'ryan Barnett (Silver)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				1556,
+				566
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Christian Yee (Navy Blue)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-1345,
+				-679
+			],
+			"popup": {
+				"title": "Liberty City Wrath card: Tayson Briggs (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				1692,
+				1136
+			],
+			"popup": {
+				"title": "ATONGA ALAALATOA",
+				"description": "Location: [[Vice Beach]]<br/>on the top of the building",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

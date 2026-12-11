@@ -3,104 +3,122 @@
 {{LeonidaDayMap
 |width=100%
 |height=600
-|x:-5942, y:4611, title:Rodgers Ranch Alien Range, description:Port Gellhorn
-|x:-5997, y:4560, title:Rodgers Ranch Market Range, description:Port Gellhorn
-|x:-5933, y:4557, title:Rodgers Ranch Cops & Robbers Range, description:Port Gellhorn
-|x:-5965, y:4550, title:Rodgers Ranch & Shooting Range, description:Port Gellhorn
-|x:-5949, y:4531, title:Rodgers Ranch Zombie Range, description:Port Gellhorn
-|x:-5962, y:4509, title:Rodgers Ranch Hunting Range, description:Port Gellhorn
-|x:-5984, y:4483, title:Rodgers Ranch Saloon Range, description:Port Gellhorn
-|x:-2506, y:1459, title:Griffin Villa Range, description:Leonida
-|x:-2429, y:1408, title:Griffin Compound Range, description:Vice City
-|x:-2384, y:1366, title:Griffin Maze Range, description:Vice City
-|x:-2352, y:1344, title:Griffin Loop Range, description:Vice City
-|x:-2330, y:1331, title:Griffin Hook Range, description:Vice City
-|x:-2333, y:1286, title:Griffin 3-Point Range, description:Vice City
-|x:-2317, y:1248, title:Griffin Shooting Range, description:Vice City
-|x:-2298, y:1242, title:Griffin Free Fire Range, description:Vice City
+|x:-2563, y:-3402, title:Sara's Unisex Salon, description:Hamlet
+|x:-2573, y:-3552, title:Kurt's Barber Shop, description:Hamlet
+|x:-3203, y:-6688, title:Barnacle Beauties, description:Key Lento
+|x:-4954, y:-3357, title:Lori Scott Hair & Beauty, description:Watson Bay
+|x:-6938, y:179, title:Hair By Clair, description:Capri
+|x:-1200, y:-1750, title:AU Courant, description:Vice City
+|x:-1053, y:150, title:Salon Pérez, description:Vice City
+|x:-2806, y:755, title:Bellissima Hair Salon, description:Vice City
+|x:-1299, y:816, title:Salon Belle, description:Vice City
+|x:-1206, y:1130, title:Fabiola’s Unisex Salon, description:Vice City
+|x:-624, y:1190, title:Crosstown Cutz, description:Vice City
+|x:-291, y:1808, title:Clip & Fade, description:Vice City
+|x:1910, y:1619, title:Oomph!, description:Vice Beach
+|x:1853, y:598, title:Gabriel Wexler, description:Vice Beach
+|x:-1232, y:2899, title:A Better You, description:Leonida
+|x:-6326, y:3290, title:Pearl House Hair Salon, description:Port Gellhorn
+|x:-2774, y:4339, title:Captain Starlings Barber Shop, description:Ambrosia
+|x:-160, y:2189, title:Onyx Salon, description:Vice City
 }}
 
 ==Locations==
-15 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+18 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
 {| class="wikitable sortable"
 ! Name
 ! Area
 ! Details
 ! style="width:300px;" | Location
 |-
-|Rodgers Ranch Alien Range
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-5942, y:4611|width=300|height=200|zoom=3}}
+|Sara's Unisex Salon
+|[[Hamlet]]
+|A salon with signature styles for Jason and Lucia, including facial hair, makeup and nails. Only open with the Ultimate Edition.
+|{{LeonidaDayMap|x:-2563, y:-3402|width=300|height=200|zoom=3}}
 |-
-|Rodgers Ranch Market Range
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-5997, y:4560|width=300|height=200|zoom=3}}
+|Kurt's Barber Shop
+|[[Hamlet]]
+|A barber shop in Route 61, Hamlet.
+|{{LeonidaDayMap|x:-2573, y:-3552|width=300|height=200|zoom=3}}
 |-
-|Rodgers Ranch Cops & Robbers Range
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-5933, y:4557|width=300|height=200|zoom=3}}
+|Barnacle Beauties
+|[[Key Lento]]
+|Laidback salon known for its relaxed beachy vibes.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-3203, y:-6688|width=300|height=200|zoom=3}}
 |-
-|Rodgers Ranch & Shooting Range
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-5965, y:4550|width=300|height=200|zoom=3}}
+|Lori Scott Hair & Beauty
+|[[Watson Bay]]
+|Beauty salon offering simple everyday styles.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-4954, y:-3357|width=300|height=200|zoom=3}}
 |-
-|Rodgers Ranch Zombie Range
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-5949, y:4531|width=300|height=200|zoom=3}}
+|Hair By Clair
+|[[Capri]]
+|Luxury beauty salon for timeless cuts and sophisticated styling.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-6938, y:179|width=300|height=200|zoom=3}}
 |-
-|Rodgers Ranch Hunting Range
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-5962, y:4509|width=300|height=200|zoom=3}}
+|AU Courant
+|[[Vice City]]
+|Trendy beauty salon featuring the latest styles.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-1200, y:-1750|width=300|height=200|zoom=3}}
 |-
-|Rodgers Ranch Saloon Range
-|[[Port Gellhorn]]
-|
-|{{LeonidaDayMap|x:-5984, y:4483|width=300|height=200|zoom=3}}
+|Salon Pérez
+|[[Vice City]]
+|The local favorite, a relaxed barbershop offering classic styles.<br/>'''Style:''' Barber
+|{{LeonidaDayMap|x:-1053, y:150|width=300|height=200|zoom=3}}
 |-
-|Griffin Villa Range
+|Bellissima Hair Salon
+|[[Vice City]]
+|A small hair salon offering quick trims and basic cuts.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-2806, y:755|width=300|height=200|zoom=3}}
+|-
+|Salon Belle
+|[[Vice City]]
+|Micro beauty salon specializing in braids and waves.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-1299, y:816|width=300|height=200|zoom=3}}
+|-
+|Fabiola’s Unisex Salon
+|[[Vice City]]
+|Beauty salon known for its trendy braids and curls.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-1206, y:1130|width=300|height=200|zoom=3}}
+|-
+|Crosstown Cutz
+|[[Vice City]]
+|Popular barbershop and hangout spot known for its fades and tapers.<br/>'''Style:''' Barber
+|{{LeonidaDayMap|x:-624, y:1190|width=300|height=200|zoom=3}}
+|-
+|Clip & Fade
+|[[Vice City]]
+|Stockyard's take on the beauty salon, with Snapmaticable styles and cocktails.<br/>'''Style:''' Barber
+|{{LeonidaDayMap|x:-291, y:1808|width=300|height=200|zoom=3}}
+|-
+|Oomph!
+|[[Vice Beach]]
+|High-end beauty salon with high-end styles for high-end people.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:1910, y:1619|width=300|height=200|zoom=3}}
+|-
+|Gabriel Wexler
+|[[Vice Beach]]
+|Popular beauty salon offering the best in day-to-night styling.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:1853, y:598|width=300|height=200|zoom=3}}
+|-
+|A Better You
 |[[State of Leonida|Leonida]]
-|
-|{{LeonidaDayMap|x:-2506, y:1459|width=300|height=200|zoom=3}}
+|Boutique salon specializing in uniquely conformative styles.<br/>'''Style:''' Beauty Salon
+|{{LeonidaDayMap|x:-1232, y:2899|width=300|height=200|zoom=3}}
 |-
-|Griffin Compound Range
+|Pearl House Hair Salon
+|[[Port Gellhorn]]
+|The best Port Gellhorn has to offer, a salon for no-frills choppy cuts.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-6326, y:3290|width=300|height=200|zoom=3}}
+|-
+|Captain Starlings Barber Shop
+|[[Ambrosia]]
+|Classic barbershop favored by bikers and renegades.<br/>'''Style:''' Unisex
+|{{LeonidaDayMap|x:-2774, y:4339|width=300|height=200|zoom=3}}
+|-
+|Onyx Salon
 |[[Vice City]]
 |
-|{{LeonidaDayMap|x:-2429, y:1408|width=300|height=200|zoom=3}}
-|-
-|Griffin Maze Range
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-2384, y:1366|width=300|height=200|zoom=3}}
-|-
-|Griffin Loop Range
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-2352, y:1344|width=300|height=200|zoom=3}}
-|-
-|Griffin Hook Range
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-2330, y:1331|width=300|height=200|zoom=3}}
-|-
-|Griffin 3-Point Range
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-2333, y:1286|width=300|height=200|zoom=3}}
-|-
-|Griffin Shooting Range
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-2317, y:1248|width=300|height=200|zoom=3}}
-|-
-|Griffin Free Fire Range
-|[[Vice City]]
-|
-|{{LeonidaDayMap|x:-2298, y:1242|width=300|height=200|zoom=3}}
+|{{LeonidaDayMap|x:-160, y:2189|width=300|height=200|zoom=3}}
 |}
 <!-- Open GTA 6 Map: end -->

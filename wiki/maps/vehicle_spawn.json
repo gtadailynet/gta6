@@ -1,0 +1,192 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Vehicle Spawn",
+			"color": "#7209b7",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2781,
+				-4266
+			],
+			"popup": {
+				"title": "Mammatus",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-6829,
+				-6509
+			],
+			"popup": {
+				"title": "Fighter Jets",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>F-16 Hangar - Grab yourself a fighter jet",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-5027,
+				-3040
+			],
+			"popup": {
+				"title": "Pfister sports car",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				1978,
+				627
+			],
+			"popup": {
+				"title": "'55 Stainer (Ultimate Edition)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-6483,
+				2880
+			],
+			"popup": {
+				"title": "R33 Skyline-style Sports Car",
+				"description": "Location: [[Port Gellhorn]]<br/>Hidden by a garage and bushes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-6253,
+				-6598
+			],
+			"popup": {
+				"title": "Helicopter",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-656,
+				1229
+			],
+			"popup": {
+				"title": "Pegassi Tempesta",
+				"description": "Location: [[Vice City]]<br/>Randy´s request vehicle spawn point",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-6870,
+				3875
+			],
+			"popup": {
+				"title": "Vapid Marshall",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-2314,
+				-5728
+			],
+			"popup": {
+				"title": "Western Sovereign 107",
+				"description": "Location: [[Key Lento]]<br/>Nice Western Sovereign 107 hidden behind a locked gate of Canoes and Kayaks rental.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-7053,
+				611
+			],
+			"popup": {
+				"title": "Pfister Neon",
+				"description": "Location: [[Capri]]<br/>Orange Pfister Neon parked in the driveway of this house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

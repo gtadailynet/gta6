@@ -1,0 +1,160 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Easter Egg",
+			"color": "#ffb703",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-7198,
+				1433
+			],
+			"popup": {
+				"title": "Exploding Beached Whale",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Get close to the beached whale and it explodes, scattering cocaine bricks, a gun and a wheelchair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-2240,
+				-5394
+			],
+			"popup": {
+				"title": "Easter Egg: Sex Dungeon",
+				"description": "Location: [[Key Lento]]<br/>In the garage of the house: a hidden sex room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-6637,
+				72
+			],
+			"popup": {
+				"title": "Easter Egg: Halloween House",
+				"description": "Location: [[Capri]]<br/>A house decorated for Halloween; it unlocks a Halloween car livery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-3768,
+				4214
+			],
+			"popup": {
+				"title": "Easter Egg: Porn Studio Basement",
+				"description": "Location: [[Ambrosia]]<br/>In the basement at the side of the house: go down and check it out.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-3724,
+				1353
+			],
+			"popup": {
+				"title": "Lickable Frog",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Drugs on the porch, and a frog you can lick inside a plastic bin. The building is hidden.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-1505,
+				2976
+			],
+			"popup": {
+				"title": "Easter Egg: GTA San Andreas Definitive Edition House",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>This house was found in 2021 in GTA San Andreas: The Definitive Edition and was thought to tease a GTA 6 location.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-3967,
+				-4100
+			],
+			"popup": {
+				"title": "Mutated Giant Crab (research lab)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A research facility where they experimented on crabs and created a monster one. A member looted $18,000 here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-6839,
+				-63
+			],
+			"popup": {
+				"title": "Fountain of Youth",
+				"description": "Location: [[Capri]]<br/>A water fountain under a gazebo: a quick drink fills health, stamina and the third bar to their temporary max.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

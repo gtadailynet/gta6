@@ -1,0 +1,624 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Right Wing Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-4995,
+				-3293
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Right Wing vs Left Wing (Blue)",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-5987,
+				1395
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Right Wing",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the tower, in a corner.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-5216,
+				-7331
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Immigrantasma (Red)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the women's side of the toilet block.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-2330,
+				-5635
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: The Educated Woman",
+				"description": "Location: [[Key Lento]]<br/>South side of the trailer home, next to the steps.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-4093,
+				-2374
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Right Wing (Red)",
+				"description": "Location: [[Watson Bay]]<br/>In the service station's employee-only section.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-6381,
+				4195
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Red White & Boom",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-6554,
+				3226
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Right Wing vs Left Wing",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-2947,
+				-3142
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: President Quinn",
+				"description": "Location: [[Hamlet]]<br/>On the roof, under the gnome.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-2016,
+				-5354
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Right Wing (Bronze)",
+				"description": "Location: [[Key Lento]]<br/>On the roof of the gas station: jump across to the roof with the giant cup logo. There is also some weed there.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-2992,
+				4246
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Immigrantasma (Blue)",
+				"description": "Location: [[Ambrosia]]<br/>On the roof of the tower in Ambrosia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-2458,
+				5863
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Great Uncle Sam (Blue)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the workbench next to the Albany DriveShaft Devanity.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-3164,
+				6961
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Right Wing (White)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the notice board outside the store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-4048,
+				-3061
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Flamer",
+				"description": "Location: [[Watson Bay]]<br/>On the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-5605,
+				6867
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Flamer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Williams Guest House: upstairs, on the shelf.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-6252,
+				4766
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: President Blunt",
+				"description": "Location: [[Port Gellhorn]]<br/>On the sofa.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-4751,
+				5970
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: President Quinn",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-490,
+				1225
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Right Wing (Red)",
+				"description": "Location: [[Vice City]]<br/>On a small table in the side room on the ground floor of Bayside Apartments (first room on the right of the entrance).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-6621,
+				491
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Burning Desire",
+				"description": "Location: [[Capri]]<br/>On top of the building, directly below the sign.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-875,
+				1569
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Immigrantasma",
+				"description": "Location: [[Vice City]]<br/>On the fridge in the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-1426,
+				6808
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Right Wing vs Left Wing",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the floor in the restroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-1858,
+				438
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Red White & Boom",
+				"description": "Location: [[Vice City]]<br/>On the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-4008,
+				2125
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Red White Boom",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the men's toilet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-62,
+				3663
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Burning Desire",
+				"description": "Location: [[Waning Sands]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-2649,
+				4154
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Burning Desire",
+				"description": "Location: [[Ambrosia]]<br/>Inside the gas station: in the break room at the end of the hallway, through the staff door to the right of the register.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-6216,
+				3372
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: President Blunt",
+				"description": "Location: [[Port Gellhorn]]<br/>On top of the billboard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-1861,
+				7699
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: President Quinn",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the billboard by the road.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-767,
+				660
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: The Educated Woman (Blue)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-1412,
+				-1959
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: They (White)",
+				"description": "Location: [[Vice City]]<br/>First-floor apartment 006, on the fridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				10,
+				-1443
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Flamer (Blue)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-3975,
+				4991
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Right Wing's Truck (Red)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				1665,
+				1736
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Great Uncle Sam (Red)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-6866,
+				619
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: President Blunt (White)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-2860,
+				-1580
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Right Wing's Truck (White)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-1056,
+				218
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: They (Blue)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-2991,
+				4649
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: Right Wing's Truck (Blue)",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-2822,
+				548
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: They (Red)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-467,
+				1241
+			],
+			"popup": {
+				"title": "Right Wing (Red) · Right Wing: America's Hero card",
+				"description": "Location: [[Vice City]]<br/>On the ground floor of the apartment building, next to the door to the pool.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}
