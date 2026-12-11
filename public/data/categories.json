@@ -1,16 +1,326 @@
 {
-  "groups": ["Locations", "Collectibles", "Activities", "Crime", "Other"],
+  "groups": [
+    "Locations",
+    "Collectibles",
+    "Activities",
+    "Crime",
+    "Other"
+  ],
   "kinds": [
     {
-      "key": "flamingo",
-      "name": "Cocaine flamingos",
-      "colour": "#ff6fae",
-      "icon": "🦩",
+      "key": "clothes_shop",
+      "name": "Clothes shops",
+      "colour": "#80ed99",
+      "icon": "👔",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "hair_salon",
+      "name": "Hair salons",
+      "colour": "#f4978e",
+      "icon": "💇",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "tattoo_parlour",
+      "name": "Tattoo parlours",
+      "colour": "#b56576",
+      "icon": "🖋️",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "safehouse",
+      "name": "Safehouses",
+      "colour": "#ffd60a",
+      "icon": "🏠",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "food_drink",
+      "name": "Restaurants & diners",
+      "colour": "#fb8500",
+      "icon": "🍔",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "landmark",
+      "name": "Landmarks",
+      "colour": "#ced4da",
+      "icon": "🏛️",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "nightclub",
+      "name": "Nightclubs",
+      "colour": "#f72585",
+      "icon": "🪩",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "mod_shop",
+      "name": "Mod shops",
+      "colour": "#f9c74f",
+      "icon": "🔧",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "ammunation",
+      "name": "Ammu-Nation",
+      "colour": "#72efdd",
+      "icon": "🔫",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "garage",
+      "name": "Garages",
+      "colour": "#ffc300",
+      "icon": "🏚️",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "gang_compound",
+      "name": "Gang compounds",
+      "colour": "#9b2226",
+      "icon": "🏴",
+      "group": "Crime",
+      "pinnable": true
+    },
+    {
+      "key": "station",
+      "name": "Train & metro stations",
+      "colour": "#00b4d8",
+      "icon": "🚉",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "marina",
+      "name": "Marinas",
+      "colour": "#023e8a",
+      "icon": "⚓",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "golf",
+      "name": "Golf courses",
+      "colour": "#52b788",
+      "icon": "⛳",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "bar",
+      "name": "Bars",
+      "colour": "#ff9f1c",
+      "icon": "🍺",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "police_station",
+      "name": "Police stations",
+      "colour": "#1d3557",
+      "icon": "🚓",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "fire_station",
+      "name": "Fire stations",
+      "colour": "#e63946",
+      "icon": "🚒",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "bank",
+      "name": "Banks",
+      "colour": "#e9c46a",
+      "icon": "🏦",
+      "group": "Crime",
+      "pinnable": true
+    },
+    {
+      "key": "convenience_store",
+      "name": "Convenience stores",
+      "colour": "#8ecae6",
+      "icon": "🏪",
+      "group": "Crime",
+      "pinnable": true
+    },
+    {
+      "key": "liquor_store",
+      "name": "Liquor stores",
+      "colour": "#219ebc",
+      "icon": "🍾",
+      "group": "Crime",
+      "pinnable": true
+    },
+    {
+      "key": "electronics_shop",
+      "name": "Electronics shops",
+      "colour": "#48bfe3",
+      "icon": "📱",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "gas_station",
+      "name": "Gas stations",
+      "colour": "#90be6d",
+      "icon": "⛽",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "hospital",
+      "name": "Hospitals",
+      "colour": "#457b9d",
+      "icon": "🏥",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "airport",
+      "name": "Airports",
+      "colour": "#00bbf9",
+      "icon": "✈️",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "fence",
+      "name": "Fences",
+      "colour": "#9a8c98",
+      "icon": "🕵️",
+      "group": "Crime",
+      "pinnable": true
+    },
+    {
+      "key": "gym",
+      "name": "Gyms",
+      "colour": "#7209b7",
+      "icon": "🏋️",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "cinema",
+      "name": "Cinemas",
+      "colour": "#9b5de5",
+      "icon": "🎬",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "los_santos_panic_card",
+      "name": "Los Santos Panic cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
       "group": "Collectibles",
       "pinnable": true
     },
     {
-      "key": "card",
+      "key": "car_wash",
+      "name": "Car washes",
+      "colour": "#64dfdf",
+      "icon": "🧼",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "hidden_package",
+      "name": "Hidden packages",
+      "colour": "#ffb703",
+      "icon": "📦",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "random_event",
+      "name": "Random events",
+      "colour": "#ff006e",
+      "icon": "❗",
+      "group": "Activities",
+      "pinnable": true
+    },
+    {
+      "key": "ferry",
+      "name": "Ferries",
+      "colour": "#0077b6",
+      "icon": "⛴️",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "shoe_shop",
+      "name": "Shoe shops",
+      "colour": "#a7c957",
+      "icon": "👟",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "gang_operation",
+      "name": "Gang operations",
+      "colour": "#d62828",
+      "icon": "💀",
+      "group": "Crime",
+      "pinnable": true
+    },
+    {
+      "key": "pay_n_spray",
+      "name": "Pay 'n' Spray",
+      "colour": "#c9ada7",
+      "icon": "🎨",
+      "group": "Crime",
+      "pinnable": true
+    },
+    {
+      "key": "payday_loan",
+      "name": "Payday loans",
+      "colour": "#bc6c25",
+      "icon": "💵",
+      "group": "Crime",
+      "pinnable": true
+    },
+    {
+      "key": "smash_n_grab",
+      "name": "Smash 'n' Grabs",
+      "colour": "#f77f00",
+      "icon": "💎",
+      "group": "Crime",
+      "pinnable": true
+    },
+    {
+      "key": "cafe_takeout",
+      "name": "Cafés and takeout",
+      "colour": "#ffbf69",
+      "icon": "☕",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "street_food",
+      "name": "Street food",
+      "colour": "#ffb703",
+      "icon": "🌭",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "collectible_card",
       "name": "Collectible cards",
       "colour": "#ffd166",
       "icon": "🃏",
@@ -18,83 +328,27 @@
       "pinnable": true
     },
     {
-      "key": "scoop",
-      "name": "SCOOP containers",
-      "colour": "#fb8500",
-      "icon": "🧰",
+      "key": "nine1nine_card",
+      "name": "Nine1nine cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
       "group": "Collectibles",
       "pinnable": true
     },
     {
-      "key": "waink",
-      "name": "WAiNK scans",
-      "colour": "#7ae582",
-      "icon": "📷",
+      "key": "vice_city_club_de_futbol_card",
+      "name": "Vice City Club De Futbol cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
       "group": "Collectibles",
       "pinnable": true
     },
     {
-      "key": "magazine",
-      "name": "Magazines, books and comics",
-      "colour": "#c77dff",
-      "icon": "📚",
+      "key": "backyard_wrestling_card",
+      "name": "Backyard Wrestling cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
       "group": "Collectibles",
-      "pinnable": true
-    },
-    {
-      "key": "meditation",
-      "name": "Meditation spots",
-      "colour": "#4cc9f0",
-      "icon": "🧘",
-      "group": "Activities",
-      "pinnable": true
-    },
-    {
-      "key": "underwater",
-      "name": "Underwater discoveries",
-      "colour": "#2a9df4",
-      "icon": "🐚",
-      "group": "Collectibles",
-      "pinnable": true
-    },
-    {
-      "key": "kenton",
-      "name": "Kenton sets",
-      "colour": "#f4a261",
-      "icon": "🎯",
-      "group": "Collectibles",
-      "pinnable": true
-    },
-    {
-      "key": "playlist",
-      "name": "Unique playlists",
-      "colour": "#e76f51",
-      "icon": "🎵",
-      "group": "Collectibles",
-      "pinnable": true
-    },
-    {
-      "key": "hoop",
-      "name": "Basketball hoops",
-      "colour": "#fb8500",
-      "icon": "🏀",
-      "group": "Activities",
-      "pinnable": true
-    },
-    {
-      "key": "bret",
-      "name": "Bret's target decks",
-      "colour": "#a3b18a",
-      "icon": "🦌",
-      "group": "Activities",
-      "pinnable": true
-    },
-    {
-      "key": "stunt",
-      "name": "Stunts and stunt jumps",
-      "colour": "#ef476f",
-      "icon": "🏍",
-      "group": "Activities",
       "pinnable": true
     },
     {
@@ -106,123 +360,67 @@
       "pinnable": true
     },
     {
-      "key": "drone",
-      "name": "Drone time trials",
-      "colour": "#90e0ef",
-      "icon": "🛸",
+      "key": "pool",
+      "name": "Pool tables",
+      "colour": "#9381ff",
+      "icon": "🎱",
       "group": "Activities",
       "pinnable": true
     },
     {
-      "key": "range",
-      "name": "Shooting ranges",
-      "colour": "#adb5bd",
-      "icon": "🔫",
+      "key": "vehicle_spawn",
+      "name": "Vehicle spawns",
+      "colour": "#7209b7",
+      "icon": "🚙",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "delights_card",
+      "name": "Delights cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "weapon_pickup",
+      "name": "Weapon pickups",
+      "colour": "#8d99ae",
+      "icon": "🧨",
+      "group": "Crime",
+      "pinnable": true
+    },
+    {
+      "key": "legends_of_ratface_card",
+      "name": "Legends Of Ratface cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "stunt_jump",
+      "name": "Stunt jumps",
+      "colour": "#ef476f",
+      "icon": "🏍",
       "group": "Activities",
       "pinnable": true
     },
     {
-      "key": "arcade",
-      "name": "Video games, pool and mini golf",
-      "colour": "#b8c0ff",
-      "icon": "🕹",
-      "group": "Activities",
-      "pinnable": true
-    },
-    {
-      "key": "gang",
-      "name": "Gang operations",
-      "colour": "#d62828",
-      "icon": "💀",
-      "group": "Crime",
-      "pinnable": true
-    },
-    {
-      "key": "bank",
-      "name": "Banks and vaults",
-      "colour": "#e9c46a",
-      "icon": "🏦",
-      "group": "Crime",
-      "pinnable": true
-    },
-    {
-      "key": "smash",
-      "name": "Smash 'n' Grabs",
-      "colour": "#f77f00",
-      "icon": "💎",
-      "group": "Crime",
-      "pinnable": true
-    },
-    {
-      "key": "store",
-      "name": "Stores to stick up",
-      "colour": "#8ecae6",
-      "icon": "🏪",
-      "group": "Crime",
-      "pinnable": true
-    },
-    {
-      "key": "fence",
-      "name": "Fences and Pay n Spray",
-      "colour": "#9a8c98",
-      "icon": "🔧",
-      "group": "Crime",
-      "pinnable": true
-    },
-    {
-      "key": "loot",
-      "name": "Yellow loot boxes",
-      "colour": "#ffe066",
-      "icon": "🎁",
+      "key": "message_in_a_bottle",
+      "name": "Message in a bottles",
+      "colour": "#48cae4",
+      "icon": "🍾",
       "group": "Collectibles",
       "pinnable": true
     },
     {
-      "key": "doubloon",
-      "name": "Doubloons",
-      "colour": "#d4a373",
-      "icon": "🪙",
-      "group": "Collectibles",
-      "pinnable": true
-    },
-    {
-      "key": "watch",
-      "name": "Luxury watches",
-      "colour": "#e0e1dd",
-      "icon": "⌚",
-      "group": "Collectibles",
-      "pinnable": true
-    },
-    {
-      "key": "clothing",
-      "name": "Clothing pickups",
-      "colour": "#f28482",
-      "icon": "👕",
-      "group": "Collectibles",
-      "pinnable": true
-    },
-    {
-      "key": "easteregg",
-      "name": "Secrets and easter eggs",
-      "colour": "#b5e48c",
-      "icon": "🥚",
-      "group": "Other",
-      "pinnable": true
-    },
-    {
-      "key": "other",
-      "name": "Other",
-      "colour": "#ffffff",
-      "icon": "📍",
-      "group": "Other",
-      "pinnable": true
-    },
-    {
-      "key": "package",
-      "name": "Hidden packages",
-      "colour": "#ffb703",
-      "icon": "📦",
-      "group": "Collectibles",
+      "key": "safe",
+      "name": "Safes",
+      "colour": "#c9a227",
+      "icon": "🔐",
+      "group": "Crime",
       "pinnable": true
     },
     {
@@ -242,15 +440,39 @@
       "pinnable": true
     },
     {
-      "key": "bottle",
-      "name": "Messages in a bottle",
-      "colour": "#48cae4",
-      "icon": "🍾",
-      "group": "Collectibles",
+      "key": "arcade",
+      "name": "Arcades & video games",
+      "colour": "#b8c0ff",
+      "icon": "🕹️",
+      "group": "Activities",
       "pinnable": true
     },
     {
-      "key": "bookswap",
+      "key": "atm_shop",
+      "name": "ATMs (Shops)",
+      "colour": "#80ed99",
+      "icon": "🏧",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "base_jump",
+      "name": "BASE jumps",
+      "colour": "#3a86ff",
+      "icon": "🪂",
+      "group": "Activities",
+      "pinnable": true
+    },
+    {
+      "key": "basketball_hoop",
+      "name": "Basketball hoops",
+      "colour": "#fb8500",
+      "icon": "🏀",
+      "group": "Activities",
+      "pinnable": true
+    },
+    {
+      "key": "book_swap",
       "name": "Book swaps",
       "colour": "#9d4edd",
       "icon": "📖",
@@ -258,55 +480,39 @@
       "pinnable": true
     },
     {
-      "key": "mural",
-      "name": "1010 murals",
-      "colour": "#ff5d8f",
-      "icon": "🎨",
+      "key": "bus_stop",
+      "name": "Bus stops",
+      "colour": "#0096c7",
+      "icon": "🚏",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "jack_of_hearts_card",
+      "name": "Jack Of Hearts cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
       "group": "Collectibles",
       "pinnable": true
     },
     {
-      "key": "streetart",
-      "name": "Ahol Street Art",
-      "colour": "#06d6a0",
-      "icon": "🖌️",
-      "group": "Collectibles",
-      "pinnable": true
-    },
-    {
-      "key": "vehicle",
-      "name": "Standout vehicles",
-      "colour": "#f72585",
-      "icon": "🚗",
-      "group": "Collectibles",
-      "pinnable": true
-    },
-    {
-      "key": "bridge",
-      "name": "Under the bridge",
-      "colour": "#4361ee",
-      "icon": "🌉",
+      "key": "drone_race",
+      "name": "Drone races",
+      "colour": "#90e0ef",
+      "icon": "🛸",
       "group": "Activities",
       "pinnable": true
     },
     {
-      "key": "knife",
-      "name": "Knife flights",
-      "colour": "#4895ef",
-      "icon": "🔪",
-      "group": "Activities",
-      "pinnable": true
+      "key": "ev_charger",
+      "name": "EV chargers",
+      "colour": "#56cfe1",
+      "icon": "🔌",
+      "group": "Locations",
+      "pinnable": false
     },
     {
-      "key": "basejump",
-      "name": "BASE jumps and parachuting",
-      "colour": "#3a86ff",
-      "icon": "🪂",
-      "group": "Activities",
-      "pinnable": true
-    },
-    {
-      "key": "fishing",
+      "key": "fishing_spot",
       "name": "Fishing spots",
       "colour": "#00b4d8",
       "icon": "🎣",
@@ -314,31 +520,63 @@
       "pinnable": true
     },
     {
-      "key": "hunting",
-      "name": "Hunting",
-      "colour": "#6a994e",
-      "icon": "🏹",
+      "key": "knife_flight",
+      "name": "Knife flights",
+      "colour": "#4895ef",
+      "icon": "🔪",
       "group": "Activities",
       "pinnable": true
     },
     {
-      "key": "event",
-      "name": "Random events",
-      "colour": "#ff006e",
-      "icon": "❗",
+      "key": "magazine",
+      "name": "Magazines",
+      "colour": "#c77dff",
+      "icon": "📰",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "mini_golf",
+      "name": "Mini golf",
+      "colour": "#ffd8be",
+      "icon": "🏌️",
       "group": "Activities",
       "pinnable": true
     },
     {
-      "key": "safe",
-      "name": "Safes",
-      "colour": "#c9a227",
-      "icon": "🔐",
-      "group": "Crime",
+      "key": "1010_mural",
+      "name": "1010 murals",
+      "colour": "#ff5d8f",
+      "icon": "🎨",
+      "group": "Collectibles",
       "pinnable": true
     },
     {
-      "key": "towatm",
+      "key": "unique_playlist",
+      "name": "Unique playlists",
+      "colour": "#e76f51",
+      "icon": "🎵",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "shooting_range",
+      "name": "Shooting ranges",
+      "colour": "#adb5bd",
+      "icon": "🔫",
+      "group": "Activities",
+      "pinnable": true
+    },
+    {
+      "key": "standout_vehicle",
+      "name": "Standout vehicles",
+      "colour": "#f72585",
+      "icon": "🚗",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "towable_atm",
       "name": "Towable ATMs",
       "colour": "#2ec4b6",
       "icon": "🏧",
@@ -346,44 +584,452 @@
       "pinnable": true
     },
     {
-      "key": "payday",
-      "name": "Payday loans",
-      "colour": "#bc6c25",
-      "icon": "💵",
+      "key": "under_the_bridge",
+      "name": "Under the bridges",
+      "colour": "#4361ee",
+      "icon": "🌉",
+      "group": "Activities",
+      "pinnable": true
+    },
+    {
+      "key": "vehicle_rental",
+      "name": "Vehicle rentals",
+      "colour": "#43aa8b",
+      "icon": "🔑",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "vehicle_request",
+      "name": "Vehicle requests",
+      "colour": "#b5179e",
+      "icon": "📋",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "waink_curiosity",
+      "name": "WAiNK curiosities",
+      "colour": "#7ae582",
+      "icon": "📷",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "waink_landmark",
+      "name": "WAiNK landmarks",
+      "colour": "#52b788",
+      "icon": "📸",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "waink_sculpture",
+      "name": "WAiNK sculptures",
+      "colour": "#95d5b2",
+      "icon": "🗿",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "los_santos_corkers_card",
+      "name": "Los Santos Corkers cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "vice_city_narcos_card",
+      "name": "Vice City Narcos cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "vice_city_manatees_card",
+      "name": "Vice City Manatees cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "ed_comics_card",
+      "name": "Ed Comics cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "liberty_city_swingers_card",
+      "name": "Liberty City Swingers cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "cocaine_flamingo",
+      "name": "Cocaine Flamingos",
+      "colour": "#ff6fae",
+      "icon": "🦩",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "liberty_city_penetrators_card",
+      "name": "Liberty City Penetrators cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "parachuting",
+      "name": "Parachuting",
+      "colour": "#4cc9f0",
+      "icon": "🌤️",
+      "group": "Activities",
+      "pinnable": true
+    },
+    {
+      "key": "liberty_city_wrath_card",
+      "name": "Liberty City Wrath cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "right_wing_card",
+      "name": "Right Wing cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "vice_city_flamingos_card",
+      "name": "Vice City Flamingos cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "los_santos_pounders_card",
+      "name": "Los Santos Pounders cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "americas_next_top_hooker_card",
+      "name": "Americas Next Top Hooker cards",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "magazine_tattoo",
+      "name": "Magazine Tattoos",
+      "colour": "#7b2cbf",
+      "icon": "🐉",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "lucias_magazine_style",
+      "name": "Lucia's Magazine Styles",
+      "colour": "#ff70a6",
+      "icon": "💄",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "jasons_magazine_style",
+      "name": "Jason's Magazine Styles",
+      "colour": "#9d4edd",
+      "icon": "✂️",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "hunting",
+      "name": "Huntings",
+      "colour": "#6a994e",
+      "icon": "🏹",
+      "group": "Activities",
+      "pinnable": true
+    },
+    {
+      "key": "comics",
+      "name": "Comics",
+      "colour": "#e0aaff",
+      "icon": "💬",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "city_town",
+      "name": "Cities & towns",
+      "colour": "#adb5bd",
+      "icon": "🏙️",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "car_meet",
+      "name": "Car Meets",
+      "colour": "#ffffff",
+      "icon": "📍",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "helipad",
+      "name": "Helipads",
+      "colour": "#48cae4",
+      "icon": "🚁",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "yellow_loot_box",
+      "name": "Yellow Loot Boxs",
+      "colour": "#ffe066",
+      "icon": "🎁",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "meditation_spot",
+      "name": "Meditation spots",
+      "colour": "#4cc9f0",
+      "icon": "🧘",
+      "group": "Activities",
+      "pinnable": true
+    },
+    {
+      "key": "ahol_street_art",
+      "name": "Ahol Street Arts",
+      "colour": "#06d6a0",
+      "icon": "🖌️",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "clothing_pickups",
+      "name": "Clothing Pickups",
+      "colour": "#f28482",
+      "icon": "👕",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "vehicle_request_shop",
+      "name": "Vehicle requests (Shop)",
+      "colour": "#57cc99",
+      "icon": "🚘",
+      "group": "Locations",
+      "pinnable": false
+    },
+    {
+      "key": "luxury_watch",
+      "name": "Luxury Watchs",
+      "colour": "#e0e1dd",
+      "icon": "⌚",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "unique_weapon",
+      "name": "Unique weapons",
+      "colour": "#ef233c",
+      "icon": "🗡️",
       "group": "Crime",
       "pinnable": true
     },
     {
-      "key": "weapon",
-      "name": "Weapon pickups",
-      "colour": "#8d99ae",
-      "icon": "🧨",
+      "key": "yellow_loot_box_card",
+      "name": "Yellow Loot Boxs",
+      "colour": "#ffd166",
+      "icon": "🃏",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "scoop_container",
+      "name": "Scoop Containers",
+      "colour": "#fb8500",
+      "icon": "🧰",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "atm_bank",
+      "name": "ATMs (Banks)",
+      "colour": "#e9c46a",
+      "icon": "🏧",
       "group": "Crime",
       "pinnable": true
     },
     {
-      "key": "safehouse",
-      "name": "Safehouses",
-      "colour": "#ffd60a",
-      "icon": "🏠",
+      "key": "easter_egg",
+      "name": "Easter Eggs",
+      "colour": "#ffb703",
+      "icon": "📦",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "easter_egg_easteregg",
+      "name": "Easter Eggs",
+      "colour": "#b5e48c",
+      "icon": "🥚",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "underwater_discovery",
+      "name": "Underwater discoverys",
+      "colour": "#2a9df4",
+      "icon": "🐚",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "kitty_litter_lab",
+      "name": "Kitty Litter Labs",
+      "colour": "#ffffff",
+      "icon": "📍",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "wyman_car",
+      "name": "Wyman Cars",
+      "colour": "#ffffff",
+      "icon": "📍",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "waink_noflusher",
+      "name": "Waink Noflushers",
+      "colour": "#ffffff",
+      "icon": "📍",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "shipwreck",
+      "name": "Shipwrecks",
+      "colour": "#ffffff",
+      "icon": "📍",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "phone_store",
+      "name": "Phone stores",
+      "colour": "#4ea8de",
+      "icon": "📞",
       "group": "Locations",
       "pinnable": false
     },
     {
-      "key": "shop",
-      "name": "Shops and services",
-      "colour": "#80ed99",
-      "icon": "🛍",
+      "key": "parking_garage",
+      "name": "Parking garages",
+      "colour": "#90e0ef",
+      "icon": "🅿️",
       "group": "Locations",
       "pinnable": false
     },
     {
-      "key": "food",
-      "name": "Food, bars and clubs",
-      "colour": "#ff9f1c",
-      "icon": "🍔",
-      "group": "Locations",
-      "pinnable": false
+      "key": "armor_spawn",
+      "name": "Armor Spawns",
+      "colour": "#ffffff",
+      "icon": "📍",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "doubloon",
+      "name": "Doubloons",
+      "colour": "#d4a373",
+      "icon": "🪙",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "vice_city_portal",
+      "name": "Vice City Portals",
+      "colour": "#ffffff",
+      "icon": "📍",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "car_dealership",
+      "name": "Car Dealerships",
+      "colour": "#ffffff",
+      "icon": "📍",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "clothing_sportswear",
+      "name": "Clothing Sportswears",
+      "colour": "#ffffff",
+      "icon": "📍",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "side_mission",
+      "name": "Side Missions",
+      "colour": "#ffffff",
+      "icon": "📍",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "side_mission_event",
+      "name": "Side Missions",
+      "colour": "#ff006e",
+      "icon": "❗",
+      "group": "Activities",
+      "pinnable": true
+    },
+    {
+      "key": "clothing_souvenir",
+      "name": "Clothing Souvenirs",
+      "colour": "#ffffff",
+      "icon": "📍",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
+      "key": "kenton",
+      "name": "Kenton sets",
+      "colour": "#f4a261",
+      "icon": "🎯",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "bret",
+      "name": "Bret's target decks",
+      "colour": "#a3b18a",
+      "icon": "🦌",
+      "group": "Activities",
+      "pinnable": true
     },
     {
       "key": "hotel",
@@ -394,42 +1040,10 @@
       "pinnable": false
     },
     {
-      "key": "transport",
-      "name": "Transport",
-      "colour": "#00bbf9",
-      "icon": "🚉",
-      "group": "Locations",
-      "pinnable": false
-    },
-    {
-      "key": "civic",
-      "name": "Police, hospitals and government",
-      "colour": "#577590",
-      "icon": "🏛",
-      "group": "Locations",
-      "pinnable": false
-    },
-    {
-      "key": "leisure",
-      "name": "Leisure and sport",
-      "colour": "#9b5de5",
-      "icon": "🎡",
-      "group": "Locations",
-      "pinnable": false
-    },
-    {
       "key": "nature",
       "name": "Natural features",
       "colour": "#52b788",
       "icon": "🌴",
-      "group": "Locations",
-      "pinnable": false
-    },
-    {
-      "key": "building",
-      "name": "Buildings and landmarks",
-      "colour": "#ced4da",
-      "icon": "🏢",
       "group": "Locations",
       "pinnable": false
     }
