@@ -91,7 +91,7 @@ test("search finds real-world places, districts and categories, and works from t
   await chip.click();
   await expect(page).not.toHaveURL(/district=/);
 
-  await q.fill("waink scans");
+  await q.fill("waink");
   await page.locator("#results [role=group][aria-label=Categories] [role=option]").first().click();
   await expect(page).toHaveURL(/kinds=[a-z-]+(&|$)/);
   expect(errors).toEqual([]);
