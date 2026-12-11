@@ -28,7 +28,14 @@ const kinds = [
   { key: "clothes_shop", colour: "#80ed99", pinnable: false }, // a non-exported kind: not in WIKI_NAMES
 ];
 const locations = [
-  { id: "hidden-package-001", kind: "hidden_package", x: 510, y: 510, name: "Shipwreck", description: "Under [the] pier" },
+  {
+    id: "hidden-package-001",
+    kind: "hidden_package",
+    x: 510,
+    y: 510,
+    name: "Shipwreck",
+    description: "Under [the] pier",
+  },
   { id: "hidden-package-002", kind: "hidden_package", x: 300, y: 300, name: "Crate" },
   { id: "clothing-001", kind: "clothes_shop", x: 510, y: 510, name: "Stock 305" },
 ];
