@@ -106,8 +106,8 @@ export function validateData(root: string): string[] {
     locations.flatMap((l) => (l.screenshot && !existsSync(join(root, l.screenshot)) ? [l.screenshot] : [])),
   );
 
-  // "other" is the sync's fallback for a category it doesn't know; a location whose id type is usually
-  // filed elsewhere (a card-* id) was almost certainly misfiled, and wouldn't count toward that progress.
+  // "other" is a fallback for an uncategorized entry; a location whose id type is usually
+  // filed elsewhere was almost certainly misfiled, and wouldn't count toward that progress.
   const typeOf = (id: string) => id.replace(/-\d+$/, "");
   const tally = new Map<string, Map<string, number>>();
   for (const l of locations) {
@@ -122,12 +122,11 @@ export function validateData(root: string): string[] {
       .map((l) => `${l.id} (usually ${usual(l.id)})`),
   );
 
-  // The sync files some cocaine flamingos as hidden packages; there they get the yellow package pin among
-  // weed and cash stashes, and miss the Cocaine Flamingos map.
+  // Cocaine flamingos belong in the `cocaine_flamingo` category rather than generic/package categories.
   report(
-    "Cocaine flamingos filed outside the flamingo category",
+    "Cocaine flamingos filed outside the cocaine_flamingo category",
     locations
-      .filter((l) => l.kind !== "flamingo" && /cocaine flamingo/i.test(l.name))
+      .filter((l) => l.kind !== "cocaine_flamingo" && /cocaine flamingo/i.test(l.name))
       .map((l) => `${l.id} ("${l.name}")`),
   );
 
@@ -143,7 +142,7 @@ export function validateData(root: string): string[] {
     removed.filter((r) => !r.id || !r.reason).map((r) => JSON.stringify(r)),
   );
 
-  // The sync falls back to the  category slug ("card-ed-comics") for a type it has no label for;
+  // The sync falls back to the category slug ("card-ed-comics") for a type it has no label for;
   // that shows as is in popups and search.
   report(
     "Types that are slugs, not labels",
