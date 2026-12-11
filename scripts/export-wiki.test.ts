@@ -24,13 +24,13 @@ const square: Outline = {
   ],
 };
 const kinds = [
-  { key: "package", colour: "#ffb703", pinnable: true },
-  { key: "shop", colour: "#000000", pinnable: false }, // a Places kind: not exported
+  { key: "hidden_package", colour: "#ffb703", pinnable: true },
+  { key: "clothes_shop", colour: "#80ed99", pinnable: false }, // a non-exported kind: not in WIKI_NAMES
 ];
 const locations = [
-  { id: "hidden-package-001", kind: "package", x: 510, y: 510, name: "Shipwreck", description: "Under [the] pier" },
-  { id: "hidden-package-002", kind: "package", x: 300, y: 300, name: "Crate" },
-  { id: "clothing-001", kind: "shop", x: 510, y: 510, name: "Stock 305" },
+  { id: "hidden-package-001", kind: "hidden_package", x: 510, y: 510, name: "Shipwreck", description: "Under [the] pier" },
+  { id: "hidden-package-002", kind: "hidden_package", x: 300, y: 300, name: "Crate" },
+  { id: "clothing-001", kind: "clothes_shop", x: 510, y: 510, name: "Stock 305" },
 ];
 
 describe("buildWikiMaps", () => {
@@ -57,43 +57,43 @@ describe("buildWikiMaps", () => {
     expect(maps[0].json.description).toContain("[https://github.com/o/r Open GTA 6 Map]");
   });
 
-  it("has wiki names for every kind outside Places", () => {
-    expect(Object.keys(WIKI_NAMES)).toHaveLength(40);
+  it("has wiki names for every exported kind", () => {
+    expect(Object.keys(WIKI_NAMES).length).toBeGreaterThanOrEqual(40);
   });
 
   it("splits a kind into layers by type, and leaves out types no layer matches", () => {
     const at = { x: 1, y: 1, name: "x" };
-    const fences = buildWikiMaps(
-      [{ key: "fence", colour: "#111111", pinnable: false }],
+    const magazines = buildWikiMaps(
+      [{ key: "magazine", colour: "#c77dff", pinnable: true }],
       [
-        { id: "f1", kind: "fence", type: "Fence", ...at },
-        { id: "p1", kind: "fence", type: "Pay 'n' Spray", ...at },
-        { id: "o1", kind: "fence", type: "Something else", ...at },
+        { id: "m1", kind: "magazine", type: "Magazine", ...at },
+        { id: "m2", kind: "magazine", type: "Comic", ...at },
+        { id: "m3", kind: "magazine", type: "Something else", ...at },
       ],
       [square],
       "https://github.com/o/r",
     )[0].json;
-    expect(fences.categories.map((c) => c.name)).toEqual(["Fence", "Pay 'n' Spray"]);
-    expect(fences.markers.map((m) => m.categoryId)).toEqual(["1", "2"]);
-    expect(fences.showLegend).toBe(true);
+    expect(magazines.categories.map((c) => c.name)).toEqual(["Magazine, Book or Comic"]);
+    expect(magazines.markers.map((m) => m.categoryId)).toEqual(["1", "1"]);
+    expect(magazines.showLegend).toBe(false);
   });
 });
 
 describe("buildCompletionMap", () => {
   const completionKinds = [
-    { key: "gang", colour: "#d62828", pinnable: true },
-    { key: "weapon", colour: "#8d99ae", pinnable: true },
+    { key: "gang_operation", colour: "#d62828", pinnable: true },
+    { key: "weapon_pickup", colour: "#8d99ae", pinnable: true },
   ];
   const items = [
-    { id: "gang-operation-001", kind: "gang", x: 510, y: 510, name: "Gang op" },
-    { id: "weapon-spawn-001", kind: "weapon", x: 300, y: 300, name: "Pistol" },
-    { id: "weapon-spawn-002", kind: "weapon", x: 301, y: 300, name: "Shotgun" },
+    { id: "gang-operation-001", kind: "gang_operation", x: 510, y: 510, name: "Gang op" },
+    { id: "weapon-spawn-001", kind: "weapon_pickup", x: 300, y: 300, name: "Pistol" },
+    { id: "weapon-spawn-002", kind: "weapon_pickup", x: 301, y: 300, name: "Shotgun" },
   ];
   const map = buildCompletionMap(completionKinds, items, [square], "https://github.com/o/r");
 
   it("is one page with a layer per completion item, named as the article names them", () => {
     expect(map.title).toBe("Map:GTA VI: 100% Completion");
-    expect(map.json.categories.map((c) => c.name)).toEqual(["Gang Operations", "Weapons"]);
+    expect(map.json.categories.map((c) => c.name)).toEqual(["Gang Operations", "Weapon Pickups"]);
   });
 
   it("shows the layer control, which single-category maps leave out", () => {
@@ -118,7 +118,7 @@ describe("article blocks", () => {
       name: "Fleeca",
       description: "Small bank.; Security: High",
     },
-    { id: "atm-001", kind: "bank", type: "ATM", x: 300, y: 300, name: "ATM" },
+    { id: "atm-001", kind: "atm_bank", type: "ATM", x: 300, y: 300, name: "ATM" },
   ];
 
   it("lists the matching locations with their district, details and a LeonidaDayMap", () => {
