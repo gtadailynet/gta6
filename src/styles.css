@@ -873,10 +873,11 @@ dialog .row input[type="checkbox"] {
     -webkit-backdrop-filter: none;
   }
 }
+
 /* Capitalize all sidebar labels, buttons, and category names */
 aside,
-[class*='sidebar'],
-[class*='panel'],
-[class*='filter'] {
+.sidebar,
+.panel,
+.filter {
   text-transform: capitalize !important;
 }
