@@ -575,6 +575,14 @@
       "group": "Collectibles",
       "pinnable": true
     },
+     {
+      "key": "vehicle_find",
+      "name": "Vehicle finds",
+      "colour": "#a3be8c",
+      "icon": "🚗",
+      "group": "Other",
+      "pinnable": false
+    },
     {
       "key": "towable_atm",
       "name": "Towable ATMs",
