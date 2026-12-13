@@ -891,7 +891,7 @@ dialog div,
 aside button,
 aside label,
 aside span {
-  font-size: 16px !important;
+  font-size: 20px !important;
   line-height: 1.4 !important;
 }
 
@@ -911,7 +911,7 @@ aside span {
 [role="dialog"] a,
 [role="dialog"] button,
 [role="dialog"] span {
-  font-size: 16px !important;
+  font-size: 20px !important;
   line-height: 1.4 !important;
 }
 
