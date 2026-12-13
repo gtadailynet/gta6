@@ -874,19 +874,57 @@ dialog .row input[type="checkbox"] {
   }
 }
 
-/* Capitalize and enlarge sidebar labels, buttons, and category names */
+/* Capitalize sidebar labels, buttons, and category names */
 aside,
+dialog,
 .sidebar,
 .panel,
 .filter {
   text-transform: capitalize !important;
 }
 
+/* Enlarge sidebar categories & pin rows */
+dialog button,
+dialog label,
+dialog span,
+dialog div,
 aside button,
 aside label,
-aside span,
-.sidebar button,
-.sidebar label,
-.sidebar span {
-  font-size: 15px !important;
+aside span {
+  font-size: 16px !important;
+  line-height: 1.4 !important;
+}
+
+/* Enlarge map popup boxes and pin hover tooltips */
+.maplibregl-popup-content,
+.maplibregl-popup-content *,
+.leaflet-popup-content,
+.leaflet-popup-content *,
+.leaflet-tooltip,
+[role='tooltip'],
+[role='dialog'] p,
+[role='dialog'] a,
+[role='dialog'] button,
+[role='dialog'] span {
+  font-size: 16px !important;
+  line-height: 1.4 !important;
+}
+
+/* Keep the popup main title ("Lowballers Customs") slightly larger */
+.maplibregl-popup-content h1,
+.maplibregl-popup-content h2,
+.maplibregl-popup-content h3,
+.leaflet-popup-content h1,
+.leaflet-popup-content h2,
+.leaflet-popup-content h3 {
+  font-size: 20px !important;
+}
+
+/* Hide broken 404 footer links inside the map popup card */
+.maplibregl-popup-content a,
+.leaflet-popup-content a,
+[role='dialog'] a[href*='github'],
+[role='dialog'] a[href*='issues'],
+[role='dialog'] a[target='_blank'] {
+  display: none !important;
 }
