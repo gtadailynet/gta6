@@ -874,10 +874,19 @@ dialog .row input[type="checkbox"] {
   }
 }
 
-/* Capitalize all sidebar labels, buttons, and category names */
+/* Capitalize and enlarge sidebar labels, buttons, and category names */
 aside,
 .sidebar,
 .panel,
 .filter {
   text-transform: capitalize !important;
+}
+
+aside button,
+aside label,
+aside span,
+.sidebar button,
+.sidebar label,
+.sidebar span {
+  font-size: 15px !important;
 }
