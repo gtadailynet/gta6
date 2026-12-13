@@ -901,11 +901,11 @@ aside span {
 .leaflet-popup-content,
 .leaflet-popup-content *,
 .leaflet-tooltip,
-[role='tooltip'],
-[role='dialog'] p,
-[role='dialog'] a,
-[role='dialog'] button,
-[role='dialog'] span {
+[role="tooltip"],
+[role="dialog"] p,
+[role="dialog"] a,
+[role="dialog"] button,
+[role="dialog"] span {
   font-size: 16px !important;
   line-height: 1.4 !important;
 }
@@ -923,8 +923,16 @@ aside span {
 /* Hide broken 404 footer links inside the map popup card */
 .maplibregl-popup-content a,
 .leaflet-popup-content a,
-[role='dialog'] a[href*='github'],
-[role='dialog'] a[href*='issues'],
-[role='dialog'] a[target='_blank'] {
+[role="dialog"] a[href*="github"],
+[role="dialog"] a[href*="issues"],
+[role="dialog"] a[target="_blank"] {
   display: none !important;
+}
+
+/* Keep right-side pin counters lowercase ("0 of 6" instead of "0 Of 6") */
+aside button > span:last-child,
+aside label > span:last-child,
+dialog button > span:last-child,
+dialog label > span:last-child {
+  text-transform: lowercase !important;
 }
