@@ -895,11 +895,16 @@ aside span {
   line-height: 1.4 !important;
 }
 
-/* Enlarge map popup boxes and pin hover tooltips */
+/* Enlarge map popup boxes and pin hover tooltips (without touching images) */
 .maplibregl-popup-content,
-.maplibregl-popup-content *,
+.maplibregl-popup-content p,
+.maplibregl-popup-content span,
+.maplibregl-popup-content button,
+.maplibregl-popup-content div,
 .leaflet-popup-content,
-.leaflet-popup-content *,
+.leaflet-popup-content p,
+.leaflet-popup-content span,
+.leaflet-popup-content button,
 .leaflet-tooltip,
 [role="tooltip"],
 [role="dialog"] p,
