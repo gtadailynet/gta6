@@ -921,11 +921,7 @@ aside span {
 }
 
 /* Hide broken 404 footer links inside the map popup card */
-.maplibregl-popup-content a,
-.leaflet-popup-content a,
-[role="dialog"] a[href*="github"],
-[role="dialog"] a[href*="issues"],
-[role="dialog"] a[target="_blank"] {
+.pop-report {
   display: none !important;
 }
 
