@@ -874,9 +874,9 @@ dialog .row input[type="checkbox"] {
   }
 }
 /* Capitalize all sidebar labels, buttons, and category names */
-aside, 
-[class*="sidebar"], 
-[class*="panel"], 
-[class*="filter"] {
+aside,
+[class*='sidebar'],
+[class*='panel'],
+[class*='filter'] {
   text-transform: capitalize !important;
 }
