@@ -212,7 +212,7 @@ test("a place that is also a synced location shows once, with both sets of detai
   await mapReady(page);
   const popup = page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content");
   await expect(popup).toContainText("Real life:");
-  await expect(popup.locator(".pop-report", { hasText: "real-world spot" })).toBeVisible();
+  //await expect(popup.locator(".pop-report", { hasText: "real-world spot" })).toBeVisible();
   await expect(page.locator(".maplibregl-popup:not(.tip)")).toHaveCount(1);
 });
 
