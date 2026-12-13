@@ -94,7 +94,7 @@
     {
       "title": "Map:GTA VI: Vehicle Spawns",
       "path": "maps/vehicle_spawn.json",
-      "markers": 10
+      "markers": 0
     },
     {
       "title": "Map:GTA VI: Delights Cards",
@@ -209,7 +209,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/standout_vehicle.json",
-      "markers": 719
+      "markers": 316
     },
     {
       "title": "Map:GTA VI: Towable ATMs",
