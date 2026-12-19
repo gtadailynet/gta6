@@ -1,0 +1,3728 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Weapon Pickup",
+			"color": "#8d99ae",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-4454,
+				-6931
+			],
+			"popup": {
+				"title": "Sniper Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the tower there is an sniper rifle",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-5552,
+				-6730
+			],
+			"popup": {
+				"title": "Assassin Pistol",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Check the middle of the ship wreck",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-6115,
+				-5920
+			],
+			"popup": {
+				"title": "Legendary Shotgun",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to a wrecked smuggler's boat",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-2784,
+				-6502
+			],
+			"popup": {
+				"title": "Gun Nut House",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2640,
+				-6038
+			],
+			"popup": {
+				"title": "Sniper SM69 - Early game",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-2512,
+				-3616
+			],
+			"popup": {
+				"title": "Hobo Shotgun (Marabunta Grande warehouse)",
+				"description": "Location: [[Hamlet]]<br/>Inside the warehouse behind pawn shop",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-4976,
+				-3309
+			],
+			"popup": {
+				"title": "Hobo Shotgun",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-5018,
+				-3075
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-2227,
+				-5392
+			],
+			"popup": {
+				"title": "Gun Nut House: SMS-01",
+				"description": "Location: [[Key Lento]]<br/>Go up the stairs to get the break-in prompt. The SMS-01 sniper rifle is in a gun case on the kitchen table. The house holds six weapons in all: the AR the gun nut carries, the sniper, a rocket launcher, an MG and two revolvers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-1798,
+				-2842
+			],
+			"popup": {
+				"title": "Sticky Bombs",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside a crate in the large block enclosure.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-5958,
+				1402
+			],
+			"popup": {
+				"title": "Laird 350 Sniper Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the tower, in a corner.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-2854,
+				-6250
+			],
+			"popup": {
+				"title": "Comshot 12",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-3011,
+				-4131
+			],
+			"popup": {
+				"title": "Kingfishers Laird 350 (Legendary Sniper Rifle)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Manatee Motel, Pelican Valley: a fully upgraded legendary sniper rifle. Kill the tiger, then keep the wall to your right and go to the next room with the open door. There is also about $2,000 and some bricks of cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-4493,
+				-4442
+			],
+			"popup": {
+				"title": "Kingfishers W-22 (Legendary)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the main building connected to the pier.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-2758,
+				-6093
+			],
+			"popup": {
+				"title": "Pump Shotgun",
+				"description": "Location: [[Key Lento]]<br/>Behind a door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-5565,
+				-1626
+			],
+			"popup": {
+				"title": "Laird 350 Longarm Rifle (Hunters event reward)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>You get this rifle after the random event with the two hunters, once you've dropped the injured hunter at the hospital.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-3859,
+				-4966
+			],
+			"popup": {
+				"title": "Kozlov KZ-59 Assault Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Assault rifle sitting on top of 55 gallon drum",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-2195,
+				-5245
+			],
+			"popup": {
+				"title": "Golf Clubs",
+				"description": "Location: [[Key Lento]]<br/>In the enterable low-level garage, there's a bag with golf clubs. You can choose 1 of 4 different types",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-2086,
+				-5686
+			],
+			"popup": {
+				"title": "Los Santos Corkers Baseball Bat",
+				"description": "Location: [[Key Lento]]<br/>Los Santos Corkers Baseball Bat laying in the corner in that large warehouse when enter from the backyard. There's also a crowbar, sledgehammer and 3 types of hammer around the large hall",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-2611,
+				1382
+			],
+			"popup": {
+				"title": "M306 TMR Rifle (Black Eagle Import)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside a caged room inside of the warehouse (look for the room with the forklift in it). To access the gun you must use the forklift to move the stack of storage boxes",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-6749,
+				4038
+			],
+			"popup": {
+				"title": "Darknite Drifter (Legendary)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the ammu nation shop at the entrance",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-7990,
+				-6682
+			],
+			"popup": {
+				"title": "Deever Tech DSG, Girardi Super400, Fortune & Son Laird 350",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-6742,
+				3926
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-3974,
+				-4083
+			],
+			"popup": {
+				"title": "Crabshack VF5 SMG (Unique Variant)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>$8000 Marked Bills Screenshot from Norzza's youTube video.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-3571,
+				-4080
+			],
+			"popup": {
+				"title": "Gold Revolver",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-3574,
+				-4090
+			],
+			"popup": {
+				"title": "Sniper Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-5101,
+				-7376
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Leaning on the railing of a wooden deck by the beach, next to a collectible card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-2403,
+				1184
+			],
+			"popup": {
+				"title": "Conspiracist Type 9 SMG",
+				"description": "Location: [[Vice City]]<br/>Inside the trailer with all the antennas.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-6342,
+				2723
+			],
+			"popup": {
+				"title": "Grenade Launcher",
+				"description": "Location: [[Port Gellhorn]]<br/>Grenade launcher pickup in the alley behind the shops.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-2986,
+				4240
+			],
+			"popup": {
+				"title": "Shrewsbury SM69 Sniper Rifle",
+				"description": "Location: [[Ambrosia]]<br/>On the roof of the tower in Ambrosia, next to the Immigrantasma (Blue) card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-2013,
+				-5328
+			],
+			"popup": {
+				"title": "Scorpio Nipper .38",
+				"description": "Location: [[Key Lento]]<br/>Compact pistol on the roof of the 247 store in Key Lento.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-4493,
+				-4426
+			],
+			"popup": {
+				"title": "Duke 556 Assault Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the seaplane, on top of the small building to the right of the water tank (facing the water).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-4457,
+				3900
+			],
+			"popup": {
+				"title": "Bat Batesaurio",
+				"description": "Location: [[Ambrosia]]<br/>Unique bat. Pick it up next to the red mesh cage near Dino Golf.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-6524,
+				4329
+			],
+			"popup": {
+				"title": "556 Shortcut",
+				"description": "Location: [[Port Gellhorn]]<br/>Assault rifle pickup.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-3826,
+				7460
+			],
+			"popup": {
+				"title": "Redneck W-22",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the derailed train.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-5581,
+				4494
+			],
+			"popup": {
+				"title": "Machete",
+				"description": "Location: [[Port Gellhorn]]<br/>On top of the hay bales.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-948,
+				-933
+			],
+			"popup": {
+				"title": "Cockroach Xtreme 556 Assault Rifle",
+				"description": "Location: [[Vice City]]<br/>Unique weapon at the back of the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				-1825,
+				-2881
+			],
+			"popup": {
+				"title": ".50 Pistol",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				-7471,
+				-5339
+			],
+			"popup": {
+				"title": "Drug Mule KZ-59",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater. Look for floating debris and dive straight down to the sunken boat. The weapon is under the boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				-5207,
+				8125
+			],
+			"popup": {
+				"title": "Rocket Launcher",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the shipwreck in the Featherstone Islands: in one of the crates on the beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "41",
+			"position": [
+				-6657,
+				4268
+			],
+			"popup": {
+				"title": "Frag Grenades",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the overpass, near a bright construction light and shovels: break open the large wooden crate for 3 or more frag grenades.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "42",
+			"position": [
+				-6517,
+				3901
+			],
+			"popup": {
+				"title": "Sticky Bombs",
+				"description": "Location: [[Port Gellhorn]]<br/>In a crate inside the warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				-6357,
+				4466
+			],
+			"popup": {
+				"title": "Sticky Bombs",
+				"description": "Location: [[Port Gellhorn]]<br/>In the crate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				-6432,
+				3684
+			],
+			"popup": {
+				"title": "AT-T",
+				"description": "Location: [[Port Gellhorn]]<br/>On a crate in the fence's yard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "45",
+			"position": [
+				-6091,
+				4801
+			],
+			"popup": {
+				"title": "Frag Grenades",
+				"description": "Location: [[Port Gellhorn]]<br/>Under the bridge in a large wooden crate, just behind a large construction light with shovels and cones.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "46",
+			"position": [
+				-6651,
+				3643
+			],
+			"popup": {
+				"title": "Sticky Bombs",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the last open train car, in a wooden box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "47",
+			"position": [
+				-3256,
+				4037
+			],
+			"popup": {
+				"title": "Gun Nut House: SM-01",
+				"description": "Location: [[Ambrosia]]<br/>Break into the house through the side door: the gun is on the kitchen counter with plenty of ammo next to it, and there's body armor in the bedroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "48",
+			"position": [
+				-6849,
+				3991
+			],
+			"popup": {
+				"title": "Scraper VF5C",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the top floor, near the safe.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "49",
+			"position": [
+				-5231,
+				-2860
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[Watson Bay]]<br/>In a chest full of Molotovs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "50",
+			"position": [
+				-1836,
+				-2855
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Break open the crate at the end of the destroyed building, behind the drug deal gone wrong.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "51",
+			"position": [
+				-2593,
+				1378
+			],
+			"popup": {
+				"title": "Black Eagle Import Kalinga .50",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the safe. Door code: 789987, safe code: 031462.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "52",
+			"position": [
+				-2657,
+				1363
+			],
+			"popup": {
+				"title": "Hillinger Boomer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a crate you can break open.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "53",
+			"position": [
+				-4974,
+				2000
+			],
+			"popup": {
+				"title": "Convict Kalinga .50",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Enter at the Escaped Prisoners barn: underground, at the end of the collapsed tunnel, by the dead prisoner.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "54",
+			"position": [
+				-2523,
+				-3917
+			],
+			"popup": {
+				"title": "Rocket Launcher",
+				"description": "Location: [[Hamlet]]<br/>Contents may vary: a member found a shotgun in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "55",
+			"position": [
+				-1136,
+				-426
+			],
+			"popup": {
+				"title": "Sticky Bombs",
+				"description": "Location: [[Vice City]]<br/>Crate with 3 sticky bombs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "56",
+			"position": [
+				-2408,
+				416
+			],
+			"popup": {
+				"title": "Laird 350 Sniper Rifle",
+				"description": "Location: [[Vice City]]<br/>Up top, by the card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "57",
+			"position": [
+				-6543,
+				4334
+			],
+			"popup": {
+				"title": "Rocket Launcher",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "58",
+			"position": [
+				-4311,
+				4046
+			],
+			"popup": {
+				"title": "Flare Gun",
+				"description": "Location: [[Ambrosia]]<br/>Inside a metal box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "59",
+			"position": [
+				-6371,
+				3202
+			],
+			"popup": {
+				"title": "ADB M350 Longarm",
+				"description": "Location: [[Port Gellhorn]]<br/>After killing Booker you can take this gun off his body.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "60",
+			"position": [
+				-1108,
+				1325
+			],
+			"popup": {
+				"title": "Hobo Shotgun (for sale)",
+				"description": "Location: [[Vice City]]<br/>A unique weapon you can buy from this store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "61",
+			"position": [
+				-2832,
+				-6221
+			],
+			"popup": {
+				"title": "Wortham WCR-1",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "62",
+			"position": [
+				-89,
+				2339
+			],
+			"popup": {
+				"title": "Molotov Cocktails & Hammer",
+				"description": "Location: [[Vice City]]<br/>A Molotov crate in the parking bay for the delivery truck, with a hammer on top.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "63",
+			"position": [
+				-6382,
+				3226
+			],
+			"popup": {
+				"title": "Shotgun (Kingpin Bowling)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the case on the pool table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "64",
+			"position": [
+				-6020,
+				-2443
+			],
+			"popup": {
+				"title": "Flare Gun",
+				"description": "Location: [[Watson Bay]]<br/>In the hangar, up the stairs: a wooden crate on the side with money and the flare gun.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "65",
+			"position": [
+				-4439,
+				-4431
+			],
+			"popup": {
+				"title": "Fortune & Son Laird 350",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Against some wooden pallets.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "66",
+			"position": [
+				-241,
+				2275
+			],
+			"popup": {
+				"title": "Sticky Bombs (crate)",
+				"description": "Location: [[Vice City]]<br/>In a crate in the construction area.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "67",
+			"position": [
+				-6868,
+				3965
+			],
+			"popup": {
+				"title": "LMG 6",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the top floor, in the middle of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "68",
+			"position": [
+				-2321,
+				-5720
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Key Lento]]<br/>Behind the boat shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "69",
+			"position": [
+				-6765,
+				3779
+			],
+			"popup": {
+				"title": "Duke Mustang .357 (trailer)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the trailer: a Duke Mustang .357 revolver and $150 of weed on the bed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "70",
+			"position": [
+				-2210,
+				-5218
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Key Lento]]<br/>On the counter in the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "71",
+			"position": [
+				-2694,
+				-3186
+			],
+			"popup": {
+				"title": "Weapons in Two Parked Cars",
+				"description": "Location: [[Hamlet]]<br/>Two cars parked side by side contain various weapons.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "72",
+			"position": [
+				-1930,
+				-5217
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Key Lento]]<br/>At the bottom of the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "73",
+			"position": [
+				-6228,
+				3682
+			],
+			"popup": {
+				"title": "Molotov Cocktails (box)",
+				"description": "Location: [[Port Gellhorn]]<br/>At the side of the building: break the box for a few Molotov cocktails.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "74",
+			"position": [
+				-6383,
+				-6246
+			],
+			"popup": {
+				"title": "Molotov Cocktails (crate)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>6 Molotov cocktails in a wooden crate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "75",
+			"position": [
+				-594,
+				667
+			],
+			"popup": {
+				"title": "Sniper Rifle & Cleaver (butcher's workshop)",
+				"description": "Location: [[Vice City]]<br/>In the butcher's workshop: a sniper rifle and a cleaver.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "76",
+			"position": [
+				-6856,
+				3975
+			],
+			"popup": {
+				"title": "Grenade Launcher & Body Armor",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the top floor, where the drugs are.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "77",
+			"position": [
+				-2801,
+				-1418
+			],
+			"popup": {
+				"title": "Hauners H-AT",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the rooftop, lying on an A/C unit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "78",
+			"position": [
+				-2623,
+				6812
+			],
+			"popup": {
+				"title": "Twin Laird 350 Sniper Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Below the tree stand (where the magazine is), next to a body.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "79",
+			"position": [
+				-6391,
+				4564
+			],
+			"popup": {
+				"title": "H&L .38 Revolver",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "80",
+			"position": [
+				-2241,
+				-5391
+			],
+			"popup": {
+				"title": "Gun Stash House",
+				"description": "Location: [[Key Lento]]<br/>Grenades, a rocket launcher and more.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "81",
+			"position": [
+				-4030,
+				4058
+			],
+			"popup": {
+				"title": "Shovels (hangar wall)",
+				"description": "Location: [[Ambrosia]]<br/>Five spades and shovels mounted on the wall inside the hangar of Kyle's Mallard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "82",
+			"position": [
+				-2309,
+				-5465
+			],
+			"popup": {
+				"title": "W-22 Small Hunting Rifle",
+				"description": "Location: [[Key Lento]]<br/>On the balcony of the house, next to the cage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "83",
+			"position": [
+				-5110,
+				-2432
+			],
+			"popup": {
+				"title": "Laird 350 Sniper Rifle (tower)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the tower: stand on a vehicle to reach the broken ladder.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "84",
+			"position": [
+				-5707,
+				3412
+			],
+			"popup": {
+				"title": "Sniper Rifle (hunter stand)",
+				"description": "Location: [[Port Gellhorn]]<br/>A black panther is near the hunter stand.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "85",
+			"position": [
+				-3445,
+				-4374
+			],
+			"popup": {
+				"title": "Molotov Cocktails (crate)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a crate on the ground.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "86",
+			"position": [
+				-3475,
+				-4452
+			],
+			"popup": {
+				"title": "Sticky Bombs (Wastelander crate)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the crate in the back of the Wastelander.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "87",
+			"position": [
+				-5254,
+				3080
+			],
+			"popup": {
+				"title": "Shrewsbury SM-69 Longarm",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A sniper rifle with ammunition.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "88",
+			"position": [
+				610,
+				3751
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Waning Sands]]<br/>On the shelves inside this garage. There is a hammer on the back wall of the garage next door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "89",
+			"position": [
+				-3041,
+				-1999
+			],
+			"popup": {
+				"title": "Hillinger M306 TMR",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the barn: move the container with the nearby excavator to reach the door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "90",
+			"position": [
+				-4447,
+				3857
+			],
+			"popup": {
+				"title": "Golf Clubs (mini golf)",
+				"description": "Location: [[Ambrosia]]<br/>Three different golf clubs can be found around this mini-golf course.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "91",
+			"position": [
+				-2476,
+				-6049
+			],
+			"popup": {
+				"title": "Ratchet Wrench",
+				"description": "Location: [[Key Lento]]<br/>Near the gazebo behind the Pay 'n' Spray.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "92",
+			"position": [
+				-3236,
+				-2052
+			],
+			"popup": {
+				"title": "Rocket Launcher H-AT",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a crate next to a vehicle: use Focus to see it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "93",
+			"position": [
+				-2293,
+				-5847
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "94",
+			"position": [
+				-2231,
+				-5393
+			],
+			"popup": {
+				"title": "Golf Club",
+				"description": "Location: [[Key Lento]]<br/>Under the porch, where you can hit golf balls.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "95",
+			"position": [
+				-8415,
+				4850
+			],
+			"popup": {
+				"title": "Hauners H-AT Rocket Launchers",
+				"description": "Location: [[Port Gellhorn]]<br/>In a wooden box near the two blue and red containers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "96",
+			"position": [
+				-2096,
+				-5780
+			],
+			"popup": {
+				"title": "W-22 Small Game Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Approach from the water: standing right next to the yellow loot box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "97",
+			"position": [
+				-2158,
+				-5326
+			],
+			"popup": {
+				"title": "Baseball Bat (trailer)",
+				"description": "Location: [[Key Lento]]<br/>Around the side of the trailer, in a yellow crate beside a mattress.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "98",
+			"position": [
+				-6271,
+				3891
+			],
+			"popup": {
+				"title": "W-10 SMG (roadhouse)",
+				"description": "Location: [[Port Gellhorn]]<br/>On a metal bin on the right-hand side of the roadhouse building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "99",
+			"position": [
+				-3161,
+				2774
+			],
+			"popup": {
+				"title": "Sticky Bombs (highway construction site)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a box at the highway construction site.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "100",
+			"position": [
+				-8412,
+				4854
+			],
+			"popup": {
+				"title": "2 Crates (Focus)",
+				"description": "Location: [[Port Gellhorn]]<br/>Two crates: use Focus to find them.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "101",
+			"position": [
+				-6406,
+				3524
+			],
+			"popup": {
+				"title": "Sticky Bombs (ammo box)",
+				"description": "Location: [[Port Gellhorn]]<br/>An ammo box with sticky bombs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "102",
+			"position": [
+				-2955,
+				-4082
+			],
+			"popup": {
+				"title": "Machete",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the broken-down house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "103",
+			"position": [
+				-1640,
+				-564
+			],
+			"popup": {
+				"title": "Nipper .38 Pistol",
+				"description": "Location: [[Vice City]]<br/>Apartment on the lowest floor of the east building: a pistol and a brick of cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "104",
+			"position": [
+				-6851,
+				3880
+			],
+			"popup": {
+				"title": "Fortune & Son Laird 350",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the house, in the bedroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "105",
+			"position": [
+				-6516,
+				4033
+			],
+			"popup": {
+				"title": "Small Hunting Rifle (rooftop)",
+				"description": "Location: [[Port Gellhorn]]<br/>On top of the building next to the ramp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "106",
+			"position": [
+				-4201,
+				1918
+			],
+			"popup": {
+				"title": "ADB M350",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "107",
+			"position": [
+				-2420,
+				1185
+			],
+			"popup": {
+				"title": "Rocket Launcher (bunker)",
+				"description": "Location: [[Vice City]]<br/>Inside the bunker.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "108",
+			"position": [
+				-1260,
+				1213
+			],
+			"popup": {
+				"title": "San4San KZ-59 Assault Rifle",
+				"description": "Location: [[Vice City]]<br/>In the room on the passenger side of the target car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "109",
+			"position": [
+				-6770,
+				3895
+			],
+			"popup": {
+				"title": "SM-69 Sniper Rifle",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "110",
+			"position": [
+				-829,
+				1089
+			],
+			"popup": {
+				"title": "ES9 (Quarter Mile)",
+				"description": "Location: [[Vice City]]<br/>Downstairs: a special weapon and cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "111",
+			"position": [
+				-5449,
+				-3082
+			],
+			"popup": {
+				"title": "FF-SR Sniper Rifle",
+				"description": "Location: [[Watson Bay]]<br/>Walk around to the hole in the fence.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "112",
+			"position": [
+				-1259,
+				1189
+			],
+			"popup": {
+				"title": "Hawk & Little Mediator",
+				"description": "Location: [[Vice City]]<br/>By the hatch on the roof of Janjak's Garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "113",
+			"position": [
+				-4450,
+				3916
+			],
+			"popup": {
+				"title": "Baseball Bat (souvenir)",
+				"description": "Location: [[Ambrosia]]<br/>baseball bat suvenir",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "114",
+			"position": [
+				-6136,
+				4352
+			],
+			"popup": {
+				"title": "Aluminum Bat (motel, 2nd floor)",
+				"description": "Location: [[Port Gellhorn]]<br/>Pink handle aluminum bat on the 2nd floor the motel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "115",
+			"position": [
+				-6394,
+				3890
+			],
+			"popup": {
+				"title": "Nipper .38 Pistol",
+				"description": "Location: [[Port Gellhorn]]<br/>Laying on the floor next to the SCOOP wooden box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "116",
+			"position": [
+				-6407,
+				4001
+			],
+			"popup": {
+				"title": "Smasher Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>Standing next to some fruit boxes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "117",
+			"position": [
+				-6442,
+				3228
+			],
+			"popup": {
+				"title": "Pool Cue",
+				"description": "Location: [[Port Gellhorn]]<br/>Next to some broken Arcade Machines",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "118",
+			"position": [
+				-6407,
+				3236
+			],
+			"popup": {
+				"title": "Baseball Bat (by a container)",
+				"description": "Location: [[Port Gellhorn]]<br/>Next to a container",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "119",
+			"position": [
+				-6460,
+				3360
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "120",
+			"position": [
+				-1073,
+				-2656
+			],
+			"popup": {
+				"title": "Golf Clubs & Shovel (garage)",
+				"description": "Location: [[Vice City]]<br/>Inside of the garage against the wall, you can find a golf bag full of clubs and there’s also a shovel on the same side of the house outside towards the pool",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "121",
+			"position": [
+				1531,
+				-283
+			],
+			"popup": {
+				"title": "Duke Mustang .357 Revolver",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>I am not 100% sure if it is always there or only there after completing the stuntman mission and watching the explosion but Dive into the water and you will find it at the bottom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "122",
+			"position": [
+				-2345,
+				-5550
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Key Lento]]<br/>In front of boat on rope wheel",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "123",
+			"position": [
+				-2488,
+				-6043
+			],
+			"popup": {
+				"title": "Girardi ES9 Pistol (Pay 'n' Spray office)",
+				"description": "Location: [[Key Lento]]<br/>On the desk in the Pay 'n' Spray office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "124",
+			"position": [
+				-2270,
+				-5478
+			],
+			"popup": {
+				"title": "Golf Club (under the house)",
+				"description": "Location: [[Key Lento]]<br/>Under the house",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "125",
+			"position": [
+				-6522,
+				3544
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "126",
+			"position": [
+				-6508,
+				3559
+			],
+			"popup": {
+				"title": "Gorse Shotgun (June Warehouse)",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the warehouse",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "127",
+			"position": [
+				-6480,
+				3579
+			],
+			"popup": {
+				"title": "Vatra SMG",
+				"description": "Location: [[Port Gellhorn]]<br/>On the yard next to a container",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "128",
+			"position": [
+				-6380,
+				3256
+			],
+			"popup": {
+				"title": "Wrench (trailer tool box)",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the trailer in a tool box",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "129",
+			"position": [
+				-6492,
+				2921
+			],
+			"popup": {
+				"title": "Spade",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "130",
+			"position": [
+				-2186,
+				-5237
+			],
+			"popup": {
+				"title": "Fuel",
+				"description": "Location: [[Key Lento]]<br/>In house can find fuel",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "131",
+			"position": [
+				-2324,
+				-5825
+			],
+			"popup": {
+				"title": "Molotov's",
+				"description": "Location: [[Key Lento]]<br/>Molotov coctails atop the billboard",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "132",
+			"position": [
+				-6537,
+				3732
+			],
+			"popup": {
+				"title": "Molotov Cocktail (garden box)",
+				"description": "Location: [[Port Gellhorn]]<br/>Une caisse dans le fond du jardin",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "133",
+			"position": [
+				-6480,
+				3104
+			],
+			"popup": {
+				"title": "Spade",
+				"description": "Location: [[Port Gellhorn]]<br/>Next to garage door",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "134",
+			"position": [
+				-6479,
+				3166
+			],
+			"popup": {
+				"title": "Spade",
+				"description": "Location: [[Port Gellhorn]]<br/>On the floor at the construction site",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "135",
+			"position": [
+				-1689,
+				5921
+			],
+			"popup": {
+				"title": "W-22 Small Game Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "136",
+			"position": [
+				-5533,
+				3737
+			],
+			"popup": {
+				"title": "Shovel and Spade",
+				"description": "Location: [[Port Gellhorn]]<br/>At the processing plant near the construction site.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "137",
+			"position": [
+				-5959,
+				4508
+			],
+			"popup": {
+				"title": "WCR-1 Compact Revolver",
+				"description": "Location: [[Port Gellhorn]]<br/>At the Logs shooting range stand.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "138",
+			"position": [
+				-6392,
+				4223
+			],
+			"popup": {
+				"title": "Cut Shovel",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "139",
+			"position": [
+				-5936,
+				4551
+			],
+			"popup": {
+				"title": "556 Assault Rifle (Rodgers Ranch, stand 8)",
+				"description": "Location: [[Port Gellhorn]]<br/>On the counter of shooting stand no. 8 at Rodgers Ranch & Shooting Range.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "140",
+			"position": [
+				-6387,
+				4433
+			],
+			"popup": {
+				"title": "Gas Can",
+				"description": "Location: [[Port Gellhorn]]<br/>In the same lockup as the Rancher and the yellow loot box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "141",
+			"position": [
+				-6321,
+				4580
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Port Gellhorn]]<br/>Next to an abandoned car in the abandoned trailer park.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "142",
+			"position": [
+				-6325,
+				4501
+			],
+			"popup": {
+				"title": "WCR-1 Compact Revolver",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the building, on a metal stand.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "143",
+			"position": [
+				-6483,
+				3473
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the building, on the floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "144",
+			"position": [
+				-6486,
+				3510
+			],
+			"popup": {
+				"title": "Gas Can",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the building on the floor, next to a metal staircase.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "145",
+			"position": [
+				-6482,
+				3619
+			],
+			"popup": {
+				"title": "Shovel",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the garage, hanging on the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "146",
+			"position": [
+				-6429,
+				3667
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>Outside the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "147",
+			"position": [
+				-5104,
+				4252
+			],
+			"popup": {
+				"title": "Baseball Bat and Melee Weapons",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A wooden 'Lowell' baseball bat, a wrench and two kinds of hammer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "148",
+			"position": [
+				-401,
+				2283
+			],
+			"popup": {
+				"title": "Fairview FF-SR Sniper Rifle (billboard)",
+				"description": "Location: [[Vice City]]<br/>On the billboard: climb the ladder and walk all the way around.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "149",
+			"position": [
+				-2595,
+				-5938
+			],
+			"popup": {
+				"title": "Baseball Bat (apartment 1)",
+				"description": "Location: [[Key Lento]]<br/>By the window of apartment 1.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "150",
+			"position": [
+				-2238,
+				-5554
+			],
+			"popup": {
+				"title": "Baseball Bat (trailer steps)",
+				"description": "Location: [[Key Lento]]<br/>Leaning on the back steps of the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "151",
+			"position": [
+				-2955,
+				7470
+			],
+			"popup": {
+				"title": "Sticky Bombs (monster truck shed)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a crate you have to break open, in the shed with the monster truck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "152",
+			"position": [
+				-3268,
+				-3843
+			],
+			"popup": {
+				"title": "Laird 350 Sniper Rifle (shack)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the wooden shack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "153",
+			"position": [
+				-1122,
+				6438
+			],
+			"popup": {
+				"title": "Cleaver",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the store: get in from the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "154",
+			"position": [
+				-6374,
+				3269
+			],
+			"popup": {
+				"title": "Smasher Aluminum Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>A multicolor aluminum bat inside the crackhead's house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "155",
+			"position": [
+				-664,
+				1169
+			],
+			"popup": {
+				"title": "Sledgehammer",
+				"description": "Location: [[Vice City]]<br/>On the stairs of the pawn shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "156",
+			"position": [
+				-2741,
+				-4260
+			],
+			"popup": {
+				"title": "Wrench, Shovel and Gasoline (barn)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside and in front of the barn: a wrench, a shovel, gasoline and a med kit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "157",
+			"position": [
+				-1947,
+				7044
+			],
+			"popup": {
+				"title": "Laird 350 Sniper Rifle (hallway table)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Upstairs, on the table in the hallway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "158",
+			"position": [
+				-1129,
+				377
+			],
+			"popup": {
+				"title": "Hauners H-AT Rocket Launcher (Casa Guardia roof)",
+				"description": "Location: [[Vice City]]<br/>On the very top of the gang building, to the left of a guy sitting on a chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "159",
+			"position": [
+				-6228,
+				3353
+			],
+			"popup": {
+				"title": "Scorpio Revolver (billboard)",
+				"description": "Location: [[Port Gellhorn]]<br/>At the top of the billboard, next to the card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "160",
+			"position": [
+				-4478,
+				-4447
+			],
+			"popup": {
+				"title": "Molotov Cocktails (barrels)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the barrels.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "161",
+			"position": [
+				-1613,
+				-996
+			],
+			"popup": {
+				"title": "Rocket Launcher (crate)",
+				"description": "Location: [[Vice City]]<br/>A rocket launcher in a crate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "162",
+			"position": [
+				-3324,
+				5349
+			],
+			"popup": {
+				"title": "Fortune & Son Laird 350",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Attached to the UTV.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "163",
+			"position": [
+				-3905,
+				8464
+			],
+			"popup": {
+				"title": "Fortune & Son Moreland 850",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "164",
+			"position": [
+				-6342,
+				3217
+			],
+			"popup": {
+				"title": "BZI Vatra",
+				"description": "Location: [[Port Gellhorn]]<br/>In the back yard, by the popcorn machines.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "165",
+			"position": [
+				-6373,
+				3221
+			],
+			"popup": {
+				"title": "Kozlov KZ-59",
+				"description": "Location: [[Port Gellhorn]]<br/>Behind the counter of the cafeteria.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "166",
+			"position": [
+				-6389,
+				3237
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Port Gellhorn]]<br/>On the shelves in the back alley of the bowling lanes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "167",
+			"position": [
+				-6399,
+				3239
+			],
+			"popup": {
+				"title": "Schlamm DW-9",
+				"description": "Location: [[Port Gellhorn]]<br/>On a workshop table at the back of the bowling lanes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "168",
+			"position": [
+				-6404,
+				3242
+			],
+			"popup": {
+				"title": "Pipe Wrench",
+				"description": "Location: [[Port Gellhorn]]<br/>On a toolbox at the back of the bowling lanes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "169",
+			"position": [
+				-6410,
+				3209
+			],
+			"popup": {
+				"title": "Fortune & Son Gorse 425",
+				"description": "Location: [[Port Gellhorn]]<br/>To the right of the main entrance, on a counter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "170",
+			"position": [
+				-6375,
+				3227
+			],
+			"popup": {
+				"title": "Molotov",
+				"description": "Location: [[Port Gellhorn]]<br/>In a box inside the kitchen.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "171",
+			"position": [
+				-6379,
+				3220
+			],
+			"popup": {
+				"title": "Jerry Can",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the kitchen, next to the Molotovs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "172",
+			"position": [
+				-6375,
+				3233
+			],
+			"popup": {
+				"title": "Sticky Bomb",
+				"description": "Location: [[Port Gellhorn]]<br/>In the cafeteria, in a box on a table next to the pool table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "173",
+			"position": [
+				-6369,
+				3233
+			],
+			"popup": {
+				"title": "Pool Cue",
+				"description": "Location: [[Port Gellhorn]]<br/>In the cafeteria with the pool table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "174",
+			"position": [
+				-6408,
+				3227
+			],
+			"popup": {
+				"title": "Crowbar",
+				"description": "Location: [[Port Gellhorn]]<br/>In a box in the back of a pickup truck by the main entrance. There is a pack of cocaine too.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "175",
+			"position": [
+				-6357,
+				4309
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>At the back of the house, leaning against the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "176",
+			"position": [
+				-1995,
+				-5328
+			],
+			"popup": {
+				"title": "Jerry Can",
+				"description": "Location: [[Key Lento]]<br/>Near Marbles restaurant, beside the \"Maid in America\" mural.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "177",
+			"position": [
+				-2698,
+				-5986
+			],
+			"popup": {
+				"title": "Wortham W-22",
+				"description": "Location: [[Key Lento]]<br/>Behind the house, in the back garden, on a table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "178",
+			"position": [
+				-3888,
+				1610
+			],
+			"popup": {
+				"title": "Heavy-Duty Blade",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a stranded boat, next to 3 half-kilos of cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "179",
+			"position": [
+				-6572,
+				4324
+			],
+			"popup": {
+				"title": "Pipe Wrench",
+				"description": "Location: [[Port Gellhorn]]<br/>In the generator room, inside the big warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "180",
+			"position": [
+				-6566,
+				4325
+			],
+			"popup": {
+				"title": "Jerry Can",
+				"description": "Location: [[Port Gellhorn]]<br/>In the generator room, inside the big warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "181",
+			"position": [
+				-6516,
+				4307
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Port Gellhorn]]<br/>On an oil tank, below the covered boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "182",
+			"position": [
+				-5065,
+				3674
+			],
+			"popup": {
+				"title": "Shovel",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Leaning against the wooden fence.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "183",
+			"position": [
+				-6318,
+				4407
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>In the backyard, next to the push-up bar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "184",
+			"position": [
+				-1492,
+				7306
+			],
+			"popup": {
+				"title": "Shrewsbury Hobo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the locked door in the middle of the roundabout.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "185",
+			"position": [
+				-6184,
+				4540
+			],
+			"popup": {
+				"title": "Girardi ES9",
+				"description": "Location: [[Port Gellhorn]]<br/>In the manager's office, on the desk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "186",
+			"position": [
+				-6286,
+				4474
+			],
+			"popup": {
+				"title": "Scorpio Nipper .38",
+				"description": "Location: [[Port Gellhorn]]<br/>On a table at the back.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "187",
+			"position": [
+				-6377,
+				4279
+			],
+			"popup": {
+				"title": "Pipe Wrench",
+				"description": "Location: [[Port Gellhorn]]<br/>Behind the house, next to a toolbox.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "188",
+			"position": [
+				-6462,
+				4279
+			],
+			"popup": {
+				"title": "Golf Club",
+				"description": "Location: [[Port Gellhorn]]<br/>In the back yard, in a golf bag.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "189",
+			"position": [
+				-6426,
+				4348
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>Leaning against the outside wall of the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "190",
+			"position": [
+				-6429,
+				4359
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the garage, on the workbench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "191",
+			"position": [
+				-6820,
+				3813
+			],
+			"popup": {
+				"title": "Spade",
+				"description": "Location: [[Port Gellhorn]]<br/>Leaning on the mini trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "192",
+			"position": [
+				-6822,
+				3833
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>Leaning on the back of the blue couch in the yard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "193",
+			"position": [
+				-6854,
+				3885
+			],
+			"popup": {
+				"title": "Fairview Kalinga .50",
+				"description": "Location: [[Port Gellhorn]]<br/>On the table inside the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "194",
+			"position": [
+				-6859,
+				3889
+			],
+			"popup": {
+				"title": "Duke Arms Mustang .357",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the trailer, in the kitchen, next to the sink.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "195",
+			"position": [
+				-2209,
+				-5233
+			],
+			"popup": {
+				"title": "Wortham W-10",
+				"description": "Location: [[Key Lento]]<br/>On the roof of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "196",
+			"position": [
+				86,
+				-3044
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a red crate at the end of the small pier, next to two blue barrels, under the larger structure.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "197",
+			"position": [
+				-2311,
+				5985
+			],
+			"popup": {
+				"title": "Hobo Shotgun",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the outhouse, next to the toilet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "198",
+			"position": [
+				-3631,
+				3633
+			],
+			"popup": {
+				"title": "Shotgun and Sniper Rifle (Mer-Can Blast)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A shotgun and a sniper rifle in the Mer-Can Blast.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "199",
+			"position": [
+				-6517,
+				3803
+			],
+			"popup": {
+				"title": "Nipper .38 Pistol",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the trailer, on the washing machine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "200",
+			"position": [
+				-1117,
+				1346
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Vice City]]<br/>Aluminum bat, right beside the Mateo Caballero card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "201",
+			"position": [
+				-4448,
+				-3752
+			],
+			"popup": {
+				"title": "Vegetable Knife",
+				"description": "Location: [[Watson Bay]]<br/>Inside the office, after climbing the industrial structure.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "202",
+			"position": [
+				-4587,
+				-2910
+			],
+			"popup": {
+				"title": "Pipe",
+				"description": "Location: [[Watson Bay]]<br/>Next to the swimming pool.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "203",
+			"position": [
+				-4964,
+				-2900
+			],
+			"popup": {
+				"title": "Whee Disc",
+				"description": "Location: [[Watson Bay]]<br/>Inside the house, on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "204",
+			"position": [
+				-5406,
+				-3144
+			],
+			"popup": {
+				"title": "Cleaver",
+				"description": "Location: [[Watson Bay]]<br/>On a crate inside the hideout.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "205",
+			"position": [
+				-4122,
+				-4834
+			],
+			"popup": {
+				"title": "Cleaver",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a wooden table with a fillet knife, a blue cooler and a white bucket, just north of the Dead Sharks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "206",
+			"position": [
+				1760,
+				209
+			],
+			"popup": {
+				"title": "Fortune & Son Laird 350",
+				"description": "Location: [[Vice Beach]]<br/>On the roof of the building, near some lawn chairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "207",
+			"position": [
+				-710,
+				1310
+			],
+			"popup": {
+				"title": "Kozlov KZ-59",
+				"description": "Location: [[Vice City]]<br/>Leaning against the couch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "208",
+			"position": [
+				-3034,
+				4338
+			],
+			"popup": {
+				"title": "Hauners H-AT",
+				"description": "Location: [[Ambrosia]]<br/>In a crate in the stopped train.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "209",
+			"position": [
+				-3087,
+				4029
+			],
+			"popup": {
+				"title": "Brass Knuckles",
+				"description": "Location: [[Ambrosia]]<br/>In the top-floor office, on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "210",
+			"position": [
+				-5968,
+				4567
+			],
+			"popup": {
+				"title": "Wortham W-14",
+				"description": "Location: [[Port Gellhorn]]<br/>Weapon pickup in the back room of the gun store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "211",
+			"position": [
+				-5085,
+				7066
+			],
+			"popup": {
+				"title": "Gorse 425",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a couch outside the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "212",
+			"position": [
+				-5083,
+				7073
+			],
+			"popup": {
+				"title": "W-22 Small Game Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the house, under the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "213",
+			"position": [
+				-6547,
+				4245
+			],
+			"popup": {
+				"title": "Kozlov KZ-59",
+				"description": "Location: [[Port Gellhorn]]<br/>Weapon pickup next to a hole in the fence.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "214",
+			"position": [
+				-3043,
+				-6592
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Key Lento]]<br/>Weapon pickup on the pallet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "215",
+			"position": [
+				-1179,
+				3751
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the workbench on the 2nd floor of the warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "216",
+			"position": [
+				-1050,
+				1600
+			],
+			"popup": {
+				"title": "Sticky Bombs",
+				"description": "Location: [[Vice City]]<br/>Crate in the parking garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "217",
+			"position": [
+				-3262,
+				4057
+			],
+			"popup": {
+				"title": "Mason & Keen Longshot",
+				"description": "Location: [[Ambrosia]]<br/>In one of the bedrooms.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "218",
+			"position": [
+				-5270,
+				3595
+			],
+			"popup": {
+				"title": "Jerry Can",
+				"description": "Location: [[Port Gellhorn]]<br/>Behind the Alpha Convenience Store - Gellhorn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "219",
+			"position": [
+				-5626,
+				6302
+			],
+			"popup": {
+				"title": "SM-69 Sniper Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the porch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "220",
+			"position": [
+				-1170,
+				7132
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "221",
+			"position": [
+				-9704,
+				3328
+			],
+			"popup": {
+				"title": "Knife",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the left counter inside the vessel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "222",
+			"position": [
+				-2351,
+				-5631
+			],
+			"popup": {
+				"title": "Wortham WCR-1",
+				"description": "Location: [[Key Lento]]<br/>On the blue loveseat on the north side of the mobile home.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "223",
+			"position": [
+				-2632,
+				676
+			],
+			"popup": {
+				"title": "SM-69 Sniper Rifle",
+				"description": "Location: [[Vice City]]<br/>In the bedroom, behind the door, leaning against a dresser. Easy to miss.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "224",
+			"position": [
+				-2235,
+				-5382
+			],
+			"popup": {
+				"title": "Hauners H-AT",
+				"description": "Location: [[Key Lento]]<br/>In the bathtub of the Gun Nut's house. You can't grab it where it lies, so throw bottles at it to knock it down first.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "225",
+			"position": [
+				-4965,
+				-2912
+			],
+			"popup": {
+				"title": "Golf Club",
+				"description": "Location: [[Watson Bay]]<br/>A full set of golf clubs in the bedroom with a skull on one of the dressers, behind the last door on the right.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "226",
+			"position": [
+				-7400,
+				535
+			],
+			"popup": {
+				"title": "Pipe Wrench",
+				"description": "Location: [[Capri]]<br/>Second floor, in one of the tiny rooms.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "227",
+			"position": [
+				-3115,
+				-2044
+			],
+			"popup": {
+				"title": "Weapon Stash (armoury room)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Body armour and a cache of weapons with sights, pistols and a weapon bench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "228",
+			"position": [
+				-3363,
+				1479
+			],
+			"popup": {
+				"title": "Hammer & Club Hammer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two kinds of hammer here: a claw hammer and a club hammer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "229",
+			"position": [
+				-2954,
+				-1699
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Molotov Cocktails and Adrenaline inside the shed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "230",
+			"position": [
+				-689,
+				1515
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Vice City]]<br/>In the trailer under the bridge, on the bed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "231",
+			"position": [
+				152,
+				3555
+			],
+			"popup": {
+				"title": "Tennis Racket",
+				"description": "Location: [[Waning Sands]]<br/>On the right wall of the garage, next to the Comet S2 convertible, with some tennis balls.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

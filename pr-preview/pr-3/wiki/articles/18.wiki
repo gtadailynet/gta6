@@ -1,0 +1,52 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-2355, y:-5533, title:Jason's House, description:Key Lento
+|x:-474, y:1219, title:Bayside Apartments, 201, description:Vice City
+|x:-5354, y:3462, title:Starlet Motel, description:Port Gellhorn
+|x:2000, y:1584, title:Y Hotel, Room 701, description:Vice Beach
+|x:-19, y:-932, title:Pegassi Residences, description:Vice City
+|x:-979, y:1377, title:Del Rio Boulevard Garage, description:Vice City
+}}
+
+==Locations==
+6 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|Jason's House
+|[[Key Lento]]
+|Jason's stilt house in Key Lento, lent to him by Brian. Jason and Lucia's first safehouse, in Chapter 1, until it goes up in flames in Home Sweet Home.
+|{{LeonidaDayMap|x:-2355, y:-5533|width=300|height=200|zoom=3}}
+|-
+|Bayside Apartments, 201
+|[[Vice City]]
+|Boobie's apartment in Bayside, near the Jack of Hearts. He lets Jason and Lucia stay in it from Welcome to Vice City (Chapter 3) until Valentina moves them out in Chapter 4.
+|{{LeonidaDayMap|x:-474, y:1219|width=300|height=200|zoom=3}}
+|-
+|Starlet Motel
+|[[Port Gellhorn]]
+|Jason and Lucia's motel room in Port Gellhorn, Kelly County: their safehouse in Chapter 2, until Checking Out moves them to Vice City for good.
+|{{LeonidaDayMap|x:-5354, y:3462|width=300|height=200|zoom=3}}
+|-
+|Y Hotel, Room 701
+|[[Vice Beach]]
+|A suite at the Y hotel on Vice Beach that Valentina arranges for Jason and Lucia in Ocean Beach (Chapter 4). Room 701 is on the 7th floor, at the far end of the hallway.
+|{{LeonidaDayMap|x:2000, y:1584|width=300|height=200|zoom=3}}
+|-
+|Pegassi Residences
+|[[Vice City]]
+|The Pegassi Residences safehouse from Chapter 5.
+|{{LeonidaDayMap|x:-19, y:-932|width=300|height=200|zoom=3}}
+|-
+|Del Rio Boulevard Garage
+|[[Vice City]]
+|Vanessa's Growler is inside. The door code is on the laptop.
+|{{LeonidaDayMap|x:-979, y:1377|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->

@@ -1,0 +1,80 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Gang Compound",
+			"color": "#9b2226",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-1715,
+				-1830
+			],
+			"popup": {
+				"title": "PTT Youngin$ Compound",
+				"description": "Location: [[Vice City]]<br/>The compound of one of Southside Vice City's loudest gangs. Raid it and get away to score special items and contraband. Part of the Ultimate Edition.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-835,
+				2778
+			],
+			"popup": {
+				"title": "Drumboyz",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Scouse gang",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-4573,
+				-2933
+			],
+			"popup": {
+				"title": "Gang Compound",
+				"description": "Location: [[Watson Bay]]<br/>Armed guards; can be robbed for a big payout.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

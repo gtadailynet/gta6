@@ -1,0 +1,288 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Collectible Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				2003,
+				400
+			],
+			"popup": {
+				"title": "Card basketball",
+				"description": "Location: [[Vice Beach]]<br/>Inside the container",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-5117,
+				4282
+			],
+			"popup": {
+				"title": "Collectible Card",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Anthony Herndon",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-3213,
+				-6525
+			],
+			"popup": {
+				"title": "Taylor Blanc card",
+				"description": "Location: [[Key Lento]]<br/>In yellow box",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-4944,
+				-2934
+			],
+			"popup": {
+				"title": "Football card",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2394,
+				-3376
+			],
+			"popup": {
+				"title": "Vaccerine card",
+				"description": "Location: [[Hamlet]]<br/>At the top of the Ammu-Nation Ad",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-6419,
+				3059
+			],
+			"popup": {
+				"title": "Demario Richardson Signed Card",
+				"description": "Location: [[Port Gellhorn]]<br/>Rob the Pawn shop will find it in the storage room in the back on the self",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-4080,
+				2038
+			],
+			"popup": {
+				"title": "Dunks Exclusive card: Quinton",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Enter the deserted house through the roof. The card is in the safe (code 23554).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-5296,
+				1178
+			],
+			"popup": {
+				"title": "Lob Dunks card: Angelou Miles",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a box up top, near the other card (there are two cards here).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-6769,
+				3896
+			],
+			"popup": {
+				"title": "Collectible Card",
+				"description": "Location: [[Port Gellhorn]]<br/>Hanging on the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-2478,
+				-6002
+			],
+			"popup": {
+				"title": "Sue Prettyman card (Standard)",
+				"description": "Location: [[Key Lento]]<br/>In a yellow box near the Nine1Nine Georgia card, in the same building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-2695,
+				7536
+			],
+			"popup": {
+				"title": "Collectible Card",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a yellow box on a bench on the porch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-3877,
+				7918
+			],
+			"popup": {
+				"title": "Player's Player of the Year card: Drake",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the building at the gold mine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				76,
+				3679
+			],
+			"popup": {
+				"title": "Collectible Card (Gold)",
+				"description": "Location: [[Waning Sands]]<br/>In the garage, on the couch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-260,
+				1774
+			],
+			"popup": {
+				"title": "Right Wing: America's Hero card: The Educated Woman",
+				"description": "Location: [[Vice City]]<br/>In the alley on the right, up the ladder.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-2583,
+				4248
+			],
+			"popup": {
+				"title": "Malik Rivers card",
+				"description": "Location: [[Ambrosia]]<br/>In the house, on a shelf in the trophy/sports room. Enter through the back door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-4911,
+				-3239
+			],
+			"popup": {
+				"title": "Collectible Card (water tower)",
+				"description": "Location: [[Watson Bay]]<br/>At the top of the water tower, in the bird's nest.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

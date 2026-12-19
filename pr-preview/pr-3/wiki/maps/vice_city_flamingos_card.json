@@ -1,0 +1,544 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Vice City Flamingos Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2515,
+				-3622
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Bill Norton (Standard)",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-5114,
+				-7370
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Angel Cienfuegos",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-2592,
+				-5939
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Jude Flores",
+				"description": "Location: [[Key Lento]]<br/>At the far end of the parking lot, on the right.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-6858,
+				3878
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Julian Cruz (Bronze)",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-1869,
+				-5421
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Julian Hall",
+				"description": "Location: [[Key Lento]]<br/>In a yellow box near an electrical box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-5027,
+				-3037
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Elias Delgado (Silver)",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-6483,
+				3622
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Sammy Woodsworth",
+				"description": "Location: [[Port Gellhorn]]<br/>On the shelf in the garage that can be broken into.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-1874,
+				-5424
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Jude Flores",
+				"description": "Location: [[Key Lento]]<br/>On top of the building, inside a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-5656,
+				6752
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Harold Toye (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In front of the house, close to the radio.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-6893,
+				289
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Ulysses Whitlock (Bronze)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-2214,
+				-5225
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Julian Hall",
+				"description": "Location: [[Key Lento]]<br/>In a yellow box beside the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-4454,
+				3904
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Mateo Caballero (Bronze)",
+				"description": "Location: [[Ambrosia]]<br/>Right next to the baseball bat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-7342,
+				3192
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Bill Norton",
+				"description": "Location: [[Port Gellhorn]]<br/>On the roof, in the yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-1249,
+				77
+			],
+			"popup": {
+				"title": "Julian Cruz",
+				"description": "Location: [[Vice City]]<br/>On a pinboard in an office. Enter through parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-1123,
+				1356
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Mateo Caballero",
+				"description": "Location: [[Vice City]]<br/>In a bedroom, on the window.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-2763,
+				910
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Julian Hall",
+				"description": "Location: [[Vice City]]<br/>Inside the office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				816,
+				3505
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Harold Toye",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the pink flamingo garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-3261,
+				4190
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Ulysses Whitlock (Gold)",
+				"description": "Location: [[Ambrosia]]<br/>At the top of the radio tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-1204,
+				2965
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Angel Cienfuegos",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the garage (the house has no interior): on the edge of the white desk, next to a black filing cabinet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-4396,
+				2499
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Elias Delgado",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the bench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-6560,
+				3677
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Jude Flores",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-1257,
+				21
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Charlie Spears",
+				"description": "Location: [[Vice City]]<br/>In the blue house, on the front of the fridge in the kitchen.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-1135,
+				2721
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Thunder Lee",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the edge of the bench in a dugout on the baseball field.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-3552,
+				831
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Angel Cienfuegos (Blue)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the back of the gas station, on top of the microwave in the staff break room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				1467,
+				604
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Elias Delgado (Pink)",
+				"description": "Location: [[Vice Beach]]<br/>On the ground next to a couch under an awning, on the side of a yellow condo building at the back of the complex.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-1963,
+				-2060
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Bill Norton",
+				"description": "Location: [[Vice City]]<br/>On a ledge of the arched opening at the end of the second-floor balcony above the E-Z Kwik.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-1236,
+				-1864
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Harold Toye (Blue)",
+				"description": "Location: [[Vice City]]<br/>On the ground under a folding chair, behind the Open Door Immigration Services building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-4857,
+				-3426
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Julian Cruz (Silver)",
+				"description": "Location: [[Watson Bay]]<br/>On the top-level left balcony of an apartment at the back of the large building full of stores.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-4912,
+				-3241
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Mateo Caballero (Gold)",
+				"description": "Location: [[Watson Bay]]<br/>Inside a large bird's nest on top of the Watson Bay water tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-732,
+				-1270
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Ulysses Whitlock (Silver)",
+				"description": "Location: [[Vice City]]<br/>Under a chair on a ledge at the top of the spiral staircase on the roof of the Penny Haus building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-2196,
+				-5240
+			],
+			"popup": {
+				"title": "Vice City Flamingos card: Julian Hall (Standard)",
+				"description": "Location: [[Key Lento]]<br/>In the garage. Second spot for this card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-3691,
+				6938
+			],
+			"popup": {
+				"title": "Charlie Spears",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside Scoops Container.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}
