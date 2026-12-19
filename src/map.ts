@@ -513,9 +513,9 @@ export async function createMap(o: MapOptions) {
   filtersBtn.onclick = () => o.openPanel();
   control(filtersBtn, "top-left");
   const focusBtn = document.createElement("button");
-  focusBtn.className = "ctl";
+  focusBtn.className = "ctl ctl-focus-reset";
   focusBtn.type = "button";
-  focusBtn.textContent = "Show all pins";
+  focusBtn.textContent = "← Show all pins";
   focusBtn.hidden = !filters.focusId;
   focusBtn.onclick = () => o.onExitFocus();
   control(focusBtn, "top-left");
