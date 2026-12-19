@@ -1,0 +1,208 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Meditation Spot",
+			"color": "#4cc9f0",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-3807,
+				1637
+			],
+			"popup": {
+				"title": "Swamp Meditation",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the wooden dock by the lookout tower in the middle of Buckskin Swamp. Meditate once as Jason and once as Lucia (2 of the 18 meditations). A boat or airboat is the easiest way to get there.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-2354,
+				-5532
+			],
+			"popup": {
+				"title": "Jason's House Meditation",
+				"description": "Location: [[Key Lento]]<br/>Chapter 1 only (missable): after a morning talk in the kitchen, follow Lucia to the balcony with the training equipment and accept her offer to meditate. Counts as 1 of the 18 meditations.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-8707,
+				1087
+			],
+			"popup": {
+				"title": "Smooth Sand Meditation",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a small sandbar off the west coast of Capri, north of Belpoint. Swim or take a boat. Meditate once as Jason and once as Lucia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-4301,
+				2060
+			],
+			"popup": {
+				"title": "Worn Stone Meditation",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the water's edge of the Emerald River at Camp Moonflower. Meditate once as Jason and once as Lucia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-5159,
+				5107
+			],
+			"popup": {
+				"title": "Red Rocks Meditation",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In Manifest Canyon, near where the railway crosses the highway. Meditate once as Jason and once as Lucia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-4064,
+				7410
+			],
+			"popup": {
+				"title": "Water Wheel Meditation",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>By the old water wheel on the river, next to the ruins of the Lawton Co. Paper Mill in south Moreau. Meditate once as Jason and once as Lucia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-3061,
+				7147
+			],
+			"popup": {
+				"title": "Jutting Cliff Meditation",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In Mount Kalaga National Park, on a cliff by a tower overlooking a mine, north of Kalaga Reservoir. Meditate once as Jason and once as Lucia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-2254,
+				7647
+			],
+			"popup": {
+				"title": "Waterfall Meditation",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Northwest of Tallaloko, on a river overlooking a waterfall. Meditate once as Jason and once as Lucia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				367,
+				5022
+			],
+			"popup": {
+				"title": "Seaside Meditation",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a rocky outcrop on the beach east of Waning Sands. Meditate once as Jason and once as Lucia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-3401,
+				6330
+			],
+			"popup": {
+				"title": "Ascent Meditation",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The final meditation, in the stone circle at the summit of Mount Kalaga. It only appears on the map after you have done all the other meditations, and needs both Jason and Lucia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-5925,
+				3397
+			],
+			"popup": {
+				"title": "Meditation Spot",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

@@ -1,0 +1,592 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Ed Comics Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-5334,
+				1098
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: The Fornicator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found on the grey trashcan to the left of the gumball machine next to the petrol station entrance",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-4365,
+				-6941
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Femi-Nemesis",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found on first raised platform / observation tower on road to Blimp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-6416,
+				2739
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: General Surgeon",
+				"description": "Location: [[Port Gellhorn]]<br/>In the trailer to far left",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-6374,
+				4557
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Funny Bones",
+				"description": "Location: [[Port Gellhorn]]<br/>At the top of the water tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-3274,
+				-2960
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: General Surgeon",
+				"description": "Location: [[Hamlet]]<br/>In the office behind the service station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-2563,
+				-3434
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: RatFace (Silver)",
+				"description": "Location: [[Hamlet]]<br/>Next to the chair, on the roof in between Sara's Unisex Salon and Layin' Ink",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-6518,
+				3805
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Side Effect",
+				"description": "Location: [[Port Gellhorn]]<br/>In the bedroom of the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-1181,
+				1188
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Dr. Placebo",
+				"description": "Location: [[Vice City]]<br/>On the shelf inside the building, through the back entrance.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-6262,
+				-706
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Vaccerine",
+				"description": "Location: [[Capri]]<br/>In the shed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-155,
+				2036
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Mr. I",
+				"description": "Location: [[Vice City]]<br/>On top of the wooden scaffolding/staircase.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-3062,
+				3863
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Capsule",
+				"description": "Location: [[Ambrosia]]<br/>On top of the toilet tank.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-1310,
+				1185
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Femi-Nemesis",
+				"description": "Location: [[Vice City]]<br/>On the roof: the ladder is on the east side of the building (broken barbed wire on the west side).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-1157,
+				1240
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: RatFace (Bronze)",
+				"description": "Location: [[Vice City]]<br/>Inside the abandoned shed, on the left near the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-1284,
+				993
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Side Effect",
+				"description": "Location: [[Vice City]]<br/>In the bathroom of the employee area.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-4496,
+				221
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: General Surgeon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the storage room, on the cork board.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-636,
+				1580
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Diagnosis",
+				"description": "Location: [[Vice City]]<br/>In the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-2455,
+				4225
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Great Uncle Sam",
+				"description": "Location: [[Ambrosia]]<br/>On the wooden porch of the bar (Anakala Sam's).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-1114,
+				-992
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Capsule (Light Blue)",
+				"description": "Location: [[Vice City]]<br/>On the chess table between the buildings.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-7432,
+				2189
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: The Fornicator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the couch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-56,
+				1925
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Dr. Placebo",
+				"description": "Location: [[Vice City]]<br/>On the shelf unit inside the gas station office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-4233,
+				-95
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Dr. Placebo",
+				"description": "Location: [[Vice City]]<br/>On a shelf in the buildings.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-3837,
+				709
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: The Fornicator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the tower by hole 17 (the snake pit): take the walkway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				186,
+				2879
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Capsule",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the parking lot with a bucket and a shovel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-2822,
+				-3422
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Funny Bones (Pink)",
+				"description": "Location: [[Hamlet]]<br/>On the toilet floor in the shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-1936,
+				-2643
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Diagnosis (Pink)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-2644,
+				-4725
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Diagnosis (Orange)",
+				"description": "Location: [[Key Lento]]<br/>On the roof, in a nest. Use a helicopter, or climb the three barrels to get onto the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-1230,
+				7075
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Side Effect (Pink)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-2680,
+				418
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Funny Bones (Light Blue)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				1491,
+				413
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Ratface (Gold)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-584,
+				472
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: MR.I (Orange)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-1240,
+				-1742
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Rightwing (Silver)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-4061,
+				1026
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: MR.I (Light Blue)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-1508,
+				-642
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Femi-Nemesis (Silver)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-1659,
+				-558
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Rightwing (Gold)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-6877,
+				145
+			],
+			"popup": {
+				"title": "Ed Comics Universe card: Vaccerine (Orange)",
+				"description": "Location: [[Capri]]<br/>Take the ladder to the roof: the card is on the edge of the roof directly across.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

@@ -1,0 +1,1856 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Ahol Street Art",
+			"color": "#06d6a0",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-855,
+				1378
+			],
+			"popup": {
+				"title": "Ahol Street Art",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-599,
+				1908
+			],
+			"popup": {
+				"title": "Ahol Street Art: Wheel",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a wheel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-592,
+				-70
+			],
+			"popup": {
+				"title": "Ahol Street Art: Wheel 379",
+				"description": "Location: [[Vice City]]<br/>A wheel cap at the entrance to the alleyway, between a yellow bollard and the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-490,
+				-171
+			],
+			"popup": {
+				"title": "Ahol Street Art: Chair 135",
+				"description": "Location: [[Vice City]]<br/>A chair painted with black and white stripes, next to the dumpster in the alley.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-699,
+				-280
+			],
+			"popup": {
+				"title": "Ahol Street Art: Pallet 353",
+				"description": "Location: [[Vice City]]<br/>A pallet with painted eyes, just at the start of the alleyway on the right.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-1186,
+				-1024
+			],
+			"popup": {
+				"title": "Ahol Street Art: Mattress 72",
+				"description": "Location: [[Vice City]]<br/>In front of the stairs up to the house, on the road side.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-442,
+				1459
+			],
+			"popup": {
+				"title": "Ahol Street Art: Mattress 168",
+				"description": "Location: [[Vice City]]<br/>On the corner where the road comes into the lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-1228,
+				-703
+			],
+			"popup": {
+				"title": "Ahol Street Art: Mattress 433",
+				"description": "Location: [[Vice City]]<br/>Along the short side of the red building, next to an AC unit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-1284,
+				327
+			],
+			"popup": {
+				"title": "Ahol Street Art: Mattress 292",
+				"description": "Location: [[Vice City]]<br/>Behind the fence, leaning against the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				1948,
+				798
+			],
+			"popup": {
+				"title": "Ahol Street Art: Mattress 74",
+				"description": "Location: [[Vice Beach]]<br/>Between a brown power pole and a window, leaning against the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				1856,
+				31
+			],
+			"popup": {
+				"title": "Ahol Street Art: Mattress 62",
+				"description": "Location: [[Vice Beach]]<br/>Tucked around a corner next to the green dustbin and proper aganced a short wall is a matriss painted with a face",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-1140,
+				1456
+			],
+			"popup": {
+				"title": "Ahol Street Art: Mattress 181",
+				"description": "Location: [[Vice City]]<br/>Just inside the gated area, next to a red skip.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-1890,
+				-2095
+			],
+			"popup": {
+				"title": "Ahol Street Art: Mattress 133",
+				"description": "Location: [[Vice City]]<br/>Inside the bin area, leaning against the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-1523,
+				-30
+			],
+			"popup": {
+				"title": "Ahol Street Art: Mattress 252",
+				"description": "Location: [[Vice City]]<br/>Next to a green bin at the end of a parking space.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-1384,
+				823
+			],
+			"popup": {
+				"title": "Ahol Street Art: Wheel 186",
+				"description": "Location: [[Vice City]]<br/>Behind the corner shops, in the back alley.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-770,
+				935
+			],
+			"popup": {
+				"title": "Ahol Street Art: Tires 262",
+				"description": "Location: [[Vice City]]<br/>Between an orange construction sign and a garage marked \"Keep Clear\".",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-893,
+				-291
+			],
+			"popup": {
+				"title": "Ahol Street Art: Wheel 311",
+				"description": "Location: [[Vice City]]<br/>Under the overpass, by a support pillar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-1054,
+				1179
+			],
+			"popup": {
+				"title": "Ahol Street Art: Wheel 296",
+				"description": "Location: [[Vice City]]<br/>Down the alley, by a red concrete bollard: a wheel rim with red decoration.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-569,
+				1169
+			],
+			"popup": {
+				"title": "Ahol Street Art: Containers",
+				"description": "Location: [[Vice City]]<br/>Under the steps, by the mailboxes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-1166,
+				1283
+			],
+			"popup": {
+				"title": "Ahol Street Art: Tires",
+				"description": "Location: [[Vice City]]<br/>Behind the red wall of Jeff's Discount Centre: a stack of tires.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-180,
+				2047
+			],
+			"popup": {
+				"title": "Ahol Street Art: Chair 337",
+				"description": "Location: [[Vice City]]<br/>In the front doorway of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-942,
+				1182
+			],
+			"popup": {
+				"title": "Ahol Street Art: Tires 460",
+				"description": "Location: [[Vice City]]<br/>Just inside the open gated area, in front of a red skip.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-1587,
+				-708
+			],
+			"popup": {
+				"title": "Ahol Street Art: Tires 140",
+				"description": "Location: [[Vice City]]<br/>In the grassy corner with the rubbish and green dumpsters.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-1463,
+				-1318
+			],
+			"popup": {
+				"title": "Ahol Street Art: Geographies of Trash",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-651,
+				-1244
+			],
+			"popup": {
+				"title": "Ahol Street Art: Tires 44",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				1388,
+				676
+			],
+			"popup": {
+				"title": "Ahol Street Art: Tires 188",
+				"description": "Location: [[Vice Beach]]<br/>In the corner of the car park, by the large red skip: a stack of tires painted green.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-1102,
+				-108
+			],
+			"popup": {
+				"title": "Ahol Street Art: Wheel 498",
+				"description": "Location: [[Vice City]]<br/>Behind the Euroform van, next to the silver shutters: a wheel painted with stripes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-1275,
+				1005
+			],
+			"popup": {
+				"title": "Ahol Street Art: Wheel 429",
+				"description": "Location: [[Vice City]]<br/>Behind the petrol station, under the \"GAS -\" sign on the wall: a painted wheel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-610,
+				1499
+			],
+			"popup": {
+				"title": "Ahol Street Art: Wheel 78",
+				"description": "Location: [[Vice City]]<br/>On the right-hand corner of the building, under the purple graffiti.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-886,
+				848
+			],
+			"popup": {
+				"title": "Ahol Street Art: Wheel 114",
+				"description": "Location: [[Vice City]]<br/>On the right side of the building, under the yellow graffiti.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-1230,
+				583
+			],
+			"popup": {
+				"title": "Ahol Street Art: Wheel 216",
+				"description": "Location: [[Vice City]]<br/>On the corner of VCA, propped up by a telephone pole.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-1061,
+				1565
+			],
+			"popup": {
+				"title": "Ahol Street Art: Buckets",
+				"description": "Location: [[Vice City]]<br/>Geographies of Trash: buckets on the corner, on a maintenance box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-726,
+				1217
+			],
+			"popup": {
+				"title": "Ahol Street Art: Chair",
+				"description": "Location: [[Vice City]]<br/>A striped black and white chair leaning against a wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-1317,
+				1212
+			],
+			"popup": {
+				"title": "Ahol Street Art: Chair 98",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-382,
+				2288
+			],
+			"popup": {
+				"title": "Ahol Street Art: TV 367",
+				"description": "Location: [[Vice City]]<br/>Decor District: next to the dumpster by the blue and black building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				0,
+				2255
+			],
+			"popup": {
+				"title": "Ahol Street Art: Cone 435",
+				"description": "Location: [[Vice City]]<br/>Decor District: at the construction site entrance, on the right.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-237,
+				2238
+			],
+			"popup": {
+				"title": "Ahol Street Art: Buckets 212",
+				"description": "Location: [[Vice City]]<br/>Decor District: buckets looking out of a dumpster like eyes, under the big \"Tetes\" lettering on the side of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				-455,
+				1664
+			],
+			"popup": {
+				"title": "Ahol Street Art: Cone 246",
+				"description": "Location: [[Vice City]]<br/>Crosstown: across the street from 247 - Bayside, by a wall that says \"SAUTE\".",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				-1218,
+				-47
+			],
+			"popup": {
+				"title": "Ahol Street Art: Wheel 468",
+				"description": "Location: [[Vice City]]<br/>Tucked in the alcove of the blue building next to the dirt mound: a wheel covered in striped paint.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				-941,
+				1647
+			],
+			"popup": {
+				"title": "Ahol Street Art: TV 137",
+				"description": "Location: [[Vice City]]<br/>On the ground outside the store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "41",
+			"position": [
+				-582,
+				1141
+			],
+			"popup": {
+				"title": "Ahol Street Art: Fridge 442",
+				"description": "Location: [[Vice City]]<br/>At the base of the Brian Bradley ad sign: a fridge with blue paint on its side.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "42",
+			"position": [
+				-1019,
+				1342
+			],
+			"popup": {
+				"title": "Ahol Street Art: Fridge 136",
+				"description": "Location: [[Vice City]]<br/>At the corner of the Tropical Thrift: a fridge painted blue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				-1316,
+				-467
+			],
+			"popup": {
+				"title": "Ahol Street Art: Fridge 207",
+				"description": "Location: [[Vice City]]<br/>Down the middle of an alleyway, between some old boxes and a green dumpster: a fridge painted blue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				-1194,
+				-711
+			],
+			"popup": {
+				"title": "Ahol Street Art: Pallet 108",
+				"description": "Location: [[Vice City]]<br/>A painted pallet with boxes on it, by the fence.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "45",
+			"position": [
+				1596,
+				1272
+			],
+			"popup": {
+				"title": "Ahol Street Art: Fridge 53",
+				"description": "Location: [[Vice Beach]]<br/>Just inside an alleyway by some rubbish: a fridge painted blue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "46",
+			"position": [
+				1820,
+				1271
+			],
+			"popup": {
+				"title": "Ahol Street Art: Fridge 25",
+				"description": "Location: [[Vice Beach]]<br/>Next to a green dumpster at the end of a parking spot: a fridge painted blue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "47",
+			"position": [
+				-1130,
+				-1586
+			],
+			"popup": {
+				"title": "Ahol Street Art: Fridge 187",
+				"description": "Location: [[Vice City]]<br/>Just inside an alleyway, next to a green cabinet and cardboard boxes: a fridge painted blue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "48",
+			"position": [
+				-1144,
+				-1778
+			],
+			"popup": {
+				"title": "Ahol Street Art: Fridge 199",
+				"description": "Location: [[Vice City]]<br/>Just under the overhang of some flats: a fridge painted blue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "49",
+			"position": [
+				-1706,
+				393
+			],
+			"popup": {
+				"title": "Ahol Street Art: Fridge 49",
+				"description": "Location: [[Vice City]]<br/>Under a telephone pole next to Logan's Machine Shop: a fridge painted blue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "50",
+			"position": [
+				-738,
+				449
+			],
+			"popup": {
+				"title": "Ahol Street Art: Fridge 319",
+				"description": "Location: [[Vice City]]<br/>On the sidewalk next to a staircase: a fridge painted blue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "51",
+			"position": [
+				1814,
+				188
+			],
+			"popup": {
+				"title": "Ahol Street Art: Armchair 11",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "52",
+			"position": [
+				1866,
+				320
+			],
+			"popup": {
+				"title": "Ahol Street Art: Container 290",
+				"description": "Location: [[Vice Beach]]<br/>Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "53",
+			"position": [
+				-1249,
+				-1726
+			],
+			"popup": {
+				"title": "Ahol Street Art: Pallet 432",
+				"description": "Location: [[Vice City]]<br/>On the road next to the bus pull-over.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "54",
+			"position": [
+				1692,
+				1380
+			],
+			"popup": {
+				"title": "Ahol Street Art",
+				"description": "Location: [[Vice Beach]]<br/>Between the bank and Ammu-Nation.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "55",
+			"position": [
+				1690,
+				805
+			],
+			"popup": {
+				"title": "Ahol Street Art: TV 458",
+				"description": "Location: [[Vice Beach]]<br/>By the dumpster.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "56",
+			"position": [
+				-1117,
+				-889
+			],
+			"popup": {
+				"title": "Ahol Street Art: Buckets 394",
+				"description": "Location: [[Vice City]]<br/>To the left of the Food Mart entrance, Tequesta.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "57",
+			"position": [
+				-436,
+				1845
+			],
+			"popup": {
+				"title": "Ahol Street Art: Stiffs Glue",
+				"description": "Location: [[Vice City]]<br/>By the bus stop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "58",
+			"position": [
+				-1088,
+				790
+			],
+			"popup": {
+				"title": "Ahol Street Art: Eye Cone",
+				"description": "Location: [[Vice City]]<br/>Next to the trash can.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "59",
+			"position": [
+				1823,
+				1086
+			],
+			"popup": {
+				"title": "Ahol Street Art: Buckets",
+				"description": "Location: [[Vice Beach]]<br/>Geographies of Trash: Buckets.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "60",
+			"position": [
+				1626,
+				388
+			],
+			"popup": {
+				"title": "Ahol Street Art: Safety Cone",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "61",
+			"position": [
+				1799,
+				773
+			],
+			"popup": {
+				"title": "Ahol Street Art: Containers",
+				"description": "Location: [[Vice Beach]]<br/>Geographies of Trash: under the metal garage door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "62",
+			"position": [
+				1652,
+				963
+			],
+			"popup": {
+				"title": "Ahol Street Art: Chair 145",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "63",
+			"position": [
+				1545,
+				1769
+			],
+			"popup": {
+				"title": "Ahol Street Art: Folding Chair",
+				"description": "Location: [[Vice Beach]]<br/>A folding chair under the stairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "64",
+			"position": [
+				-569,
+				1757
+			],
+			"popup": {
+				"title": "Ahol Street Art: Cone 183",
+				"description": "Location: [[Vice City]]<br/>La Perla.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "65",
+			"position": [
+				-498,
+				834
+			],
+			"popup": {
+				"title": "Ahol Street Art: Armchairs",
+				"description": "Location: [[Vice City]]<br/>Geographies of Trash: Armchairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "66",
+			"position": [
+				2011,
+				-490
+			],
+			"popup": {
+				"title": "Ahol Street Art: Pallet 434",
+				"description": "Location: [[Vice Beach]]<br/>On a pallet leaning on a shop door, Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "67",
+			"position": [
+				1964,
+				912
+			],
+			"popup": {
+				"title": "Ahol Street Art: Pallet 134",
+				"description": "Location: [[Vice Beach]]<br/>Ocean Beach. Against the white building, between the drain spout and the power pole.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "68",
+			"position": [
+				-1716,
+				-1759
+			],
+			"popup": {
+				"title": "Ahol Street Art: Pallet 154",
+				"description": "Location: [[Vice City]]<br/>Southside. Leaning on the side of the gas station store, next to the staff entrance.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "69",
+			"position": [
+				1530,
+				1075
+			],
+			"popup": {
+				"title": "Ahol Street Art: Palette 234",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "70",
+			"position": [
+				1353,
+				636
+			],
+			"popup": {
+				"title": "Ahol Street Art: TV 170",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "71",
+			"position": [
+				1483,
+				488
+			],
+			"popup": {
+				"title": "Ahol Street Art: Palette 253",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "72",
+			"position": [
+				1893,
+				-236
+			],
+			"popup": {
+				"title": "Ahol Street Art: Container 23",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "73",
+			"position": [
+				-1172,
+				-92
+			],
+			"popup": {
+				"title": "Ahol Street Art: Rim",
+				"description": "Location: [[Vice City]]<br/>A painted rim against the wall, near the garage door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "74",
+			"position": [
+				-1301,
+				-1481
+			],
+			"popup": {
+				"title": "Ahol Street Art (Peacock Bay, under the highway)",
+				"description": "Location: [[Vice City]]<br/>Under the highway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "75",
+			"position": [
+				-585,
+				648
+			],
+			"popup": {
+				"title": "Ahol Street Art: Transversal 346",
+				"description": "Location: [[Vice City]]<br/>Go inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "76",
+			"position": [
+				-1306,
+				667
+			],
+			"popup": {
+				"title": "Ahol Street Art: Armchair 487",
+				"description": "Location: [[Vice City]]<br/>At the corner of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "77",
+			"position": [
+				1547,
+				2078
+			],
+			"popup": {
+				"title": "Ahol Street Art: Geographies of Trash (TVs)",
+				"description": "Location: [[Vice Beach]]<br/>Corner of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "78",
+			"position": [
+				1379,
+				1443
+			],
+			"popup": {
+				"title": "Ahol Street Art: Geographies of Trash (pallets)",
+				"description": "Location: [[Vice Beach]]<br/>Leaning against a container.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "79",
+			"position": [
+				-814,
+				-129
+			],
+			"popup": {
+				"title": "Ahol Street Art: Pallet 353",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "80",
+			"position": [
+				-1817,
+				-2069
+			],
+			"popup": {
+				"title": "Ahol Street Art: Traffic Barrel",
+				"description": "Location: [[Vice City]]<br/>On an orange traffic barrel at a construction site in Southside, next to metal cages and blue portable toilets.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "81",
+			"position": [
+				-799,
+				476
+			],
+			"popup": {
+				"title": "Ahol Street Art: Chair (The Vault)",
+				"description": "Location: [[Vice City]]<br/>Up the stairs on the left side of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "82",
+			"position": [
+				-430,
+				2140
+			],
+			"popup": {
+				"title": "Ahol Street Art: Container 410",
+				"description": "Location: [[Vice City]]<br/>Across from the art museum.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "83",
+			"position": [
+				1750,
+				1743
+			],
+			"popup": {
+				"title": "Ahol Street Art: Can 211",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "84",
+			"position": [
+				1364,
+				425
+			],
+			"popup": {
+				"title": "Ahol Street Art: Geographies of Trash (buckets)",
+				"description": "Location: [[Vice Beach]]<br/>In a parking space at the side of the buildings.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "85",
+			"position": [
+				1685,
+				1090
+			],
+			"popup": {
+				"title": "Ahol Street Art: Bucket 313",
+				"description": "Location: [[Vice Beach]]<br/>Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "86",
+			"position": [
+				-1091,
+				107
+			],
+			"popup": {
+				"title": "Ahol Street Art: Container 415",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a container, in Little Cuba.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "87",
+			"position": [
+				-952,
+				-1430
+			],
+			"popup": {
+				"title": "Ahol Street Art: Cone 293",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a traffic cone, in Starfish Island. Near the road, on the plot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "88",
+			"position": [
+				-1359,
+				-1871
+			],
+			"popup": {
+				"title": "Ahol Street Art: Buckets 129",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing buckets, in Peacock Bay. Near the banana tree.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "89",
+			"position": [
+				-1770,
+				-2179
+			],
+			"popup": {
+				"title": "Ahol Street Art: Pallet 50",
+				"description": "Location: [[Vice City]]<br/>A wooden pallet painted with what look like eyes, in Southside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "90",
+			"position": [
+				-460,
+				1034
+			],
+			"popup": {
+				"title": "Ahol Street Art: TV 355",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a TV, in Bayside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "91",
+			"position": [
+				-682,
+				1683
+			],
+			"popup": {
+				"title": "Ahol Street Art: Container 97",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a container, in La Perle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "92",
+			"position": [
+				-1310,
+				-968
+			],
+			"popup": {
+				"title": "Ahol Street Art: Buckets 171",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing buckets, in Salton.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "93",
+			"position": [
+				1605,
+				-31
+			],
+			"popup": {
+				"title": "Ahol Street Art: Buckets 195",
+				"description": "Location: [[Vice Beach]]<br/>A piece of Ahol street art showing buckets, in Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "94",
+			"position": [
+				1369,
+				1245
+			],
+			"popup": {
+				"title": "Ahol Street Art: Armchair 205",
+				"description": "Location: [[Vice Beach]]<br/>A piece of Ahol street art showing an armchair, in Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "95",
+			"position": [
+				-700,
+				-542
+			],
+			"popup": {
+				"title": "Ahol Street Art: Cone 29",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a traffic cone, in Downtown.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "96",
+			"position": [
+				-341,
+				1369
+			],
+			"popup": {
+				"title": "Ahol Street Art: Armchair 489",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing an armchair, in Bayside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "97",
+			"position": [
+				1501,
+				2182
+			],
+			"popup": {
+				"title": "Ahol Street Art: Container 241",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A piece of Ahol street art showing a container, in Washington Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "98",
+			"position": [
+				2083,
+				1470
+			],
+			"popup": {
+				"title": "Ahol Street Art: Container 474",
+				"description": "Location: [[Vice Beach]]<br/>A piece of Ahol street art showing a container, in Washington Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "99",
+			"position": [
+				-1218,
+				412
+			],
+			"popup": {
+				"title": "Ahol Street Art: Armchair 215",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing an armchair, in Little Cuba.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "100",
+			"position": [
+				-1107,
+				-2243
+			],
+			"popup": {
+				"title": "Ahol Street Art: Chair 370",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a chair, in Peacock Bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "101",
+			"position": [
+				-862,
+				-986
+			],
+			"popup": {
+				"title": "Ahol Street Art: Chair 286",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a chair, in Tequesta.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "102",
+			"position": [
+				1808,
+				579
+			],
+			"popup": {
+				"title": "Ahol Street Art: Buckets 310",
+				"description": "Location: [[Vice Beach]]<br/>A piece of Ahol street art showing buckets, in Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "103",
+			"position": [
+				1922,
+				1703
+			],
+			"popup": {
+				"title": "Ahol Street Art: Buckets 437",
+				"description": "Location: [[Vice Beach]]<br/>A piece of Ahol street art showing buckets, in Washington Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "104",
+			"position": [
+				-847,
+				258
+			],
+			"popup": {
+				"title": "Ahol Street Art: Cone 492",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a traffic cone, in Downtown.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "105",
+			"position": [
+				1656,
+				87
+			],
+			"popup": {
+				"title": "Ahol Street Art: Cone 344",
+				"description": "Location: [[Vice Beach]]<br/>A piece of Ahol street art showing a traffic cone, in Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "106",
+			"position": [
+				-1025,
+				-367
+			],
+			"popup": {
+				"title": "Ahol Street Art: Cone 12",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a traffic cone, in Downtown.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "107",
+			"position": [
+				-553,
+				374
+			],
+			"popup": {
+				"title": "Ahol Street Art: Cone 200",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a traffic cone, in Downtown.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "108",
+			"position": [
+				-667,
+				303
+			],
+			"popup": {
+				"title": "Ahol Street Art: Container 451",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a container, in Downtown.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "109",
+			"position": [
+				1475,
+				320
+			],
+			"popup": {
+				"title": "Ahol Street Art: Pallet 113",
+				"description": "Location: [[Vice Beach]]<br/>A piece of Ahol street art showing a pallet, in Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "110",
+			"position": [
+				-1202,
+				-1289
+			],
+			"popup": {
+				"title": "Ahol Street Art: TV 422",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a TV, in Tequesta.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "111",
+			"position": [
+				-457,
+				-381
+			],
+			"popup": {
+				"title": "Ahol Street Art: Pallet 307",
+				"description": "Location: [[Vice City]]<br/>A piece of Ahol street art showing a pallet, in Downtown.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "112",
+			"position": [
+				-667,
+				-131
+			],
+			"popup": {
+				"title": "Ahol Street Art: Container 453",
+				"description": "Location: [[Vice City]]<br/>In the shopping centre.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "113",
+			"position": [
+				-1364,
+				-422
+			],
+			"popup": {
+				"title": "Cone 163",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "114",
+			"position": [
+				1685,
+				1142
+			],
+			"popup": {
+				"title": "Ahol Street Art: Armchair 251",
+				"description": "Location: [[Vice Beach]]<br/>In the alley, next to four trash cans.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}
