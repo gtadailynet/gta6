@@ -23,7 +23,7 @@ import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { Data, Item } from "./data";
 import type { Filters, View } from "./url";
 import { copy } from "./copy";
-import { LICENSE_URL, REPO_URL } from "./repo";
+import { LICENSE_URL, REPO_URL, SHARE_BASE } from "./repo";
 import { lngLatToUnits, tilePath, toLeafletZoom, toMapZoom, unitsToLngLat } from "./coords";
 import {
   districtAt,
@@ -611,7 +611,7 @@ export async function createMap(o: MapOptions) {
         else next.textContent = "All found here";
       };
     el.querySelector<HTMLButtonElement>("[data-copy]")!.onclick = (e) =>
-      copy(`${BASE}?id=${encodeURIComponent(it.id)}`, e.currentTarget as HTMLElement);
+      copy(`${SHARE_BASE}?id=${encodeURIComponent(it.id)}&focus=1`, e.currentTarget as HTMLElement);
     return el;
   }
 
