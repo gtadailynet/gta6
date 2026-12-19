@@ -3,7 +3,7 @@ import type { Data } from "./data";
 import type { MapController } from "./map";
 import { readUrl, writeUrl, type Filters, type Style } from "./url";
 import { decodeProgress, encodeProgress, trackableIds, type Decoded } from "./progress";
-import { SHARE_BASE } from "./repo";
+import { shareBase } from "./repo";
 
 /** Current map origin, used by embed URLs and internal map UI. */
 export const BASE = location.origin + location.pathname;
@@ -117,7 +117,7 @@ export function createAppState(data: Data) {
     moved: () => setMoves((n) => n + 1),
     progressOffer,
     /** A link that carries this device's found list. */
-    progressLink: () => `${SHARE_BASE}?progress=${encodeProgress(untrack(found), progressIds)}`,
+    progressLink: () => `${shareBase()}?progress=${encodeProgress(untrack(found), progressIds)}`,
     /** Applies the progress from the link we were opened with, replacing or adding to this device's. */
     takeProgress(mode: "replace" | "add") {
       const offer = untrack(progressOffer);
