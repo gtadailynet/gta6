@@ -1,0 +1,256 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Liquor Store",
+			"color": "#219ebc",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-6365,
+				3866
+			],
+			"popup": {
+				"title": "Uncle Jack’s Liquor - Port Gellhorn",
+				"description": "Location: [[Port Gellhorn]]<br/>A liquor store in Port Gellhorn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-3091,
+				-6522
+			],
+			"popup": {
+				"title": "One Stop Liquor - Key Lento",
+				"description": "Location: [[Key Lento]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-2477,
+				-5974
+			],
+			"popup": {
+				"title": "Three Sheets Liquor",
+				"description": "Location: [[Key Lento]]<br/>Pirate-themed liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-1981,
+				-2160
+			],
+			"popup": {
+				"title": "Discount Liquors",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-813,
+				-970
+			],
+			"popup": {
+				"title": "Uncle Jack’s Liquor - Tequesta",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $500 - $2,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-1296,
+				-397
+			],
+			"popup": {
+				"title": "Liquor Store",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-1066,
+				1270
+			],
+			"popup": {
+				"title": "Palmis Liquor",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-646,
+				1216
+			],
+			"popup": {
+				"title": "Dutch Courage",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-390,
+				1258
+			],
+			"popup": {
+				"title": "Uncle Jack’s Liquor - Bayside",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $500 - $2,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-749,
+				1789
+			],
+			"popup": {
+				"title": "Zak’s Liquor",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				1789,
+				1395
+			],
+			"popup": {
+				"title": "One Stop Liquor - Ocean Beach",
+				"description": "Location: [[Vice Beach]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $1,000 - $3,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				1744,
+				1014
+			],
+			"popup": {
+				"title": "Corked Wine Bank",
+				"description": "Location: [[Vice Beach]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $1,000 - $3,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				1696,
+				390
+			],
+			"popup": {
+				"title": "Ocean Beach Liquor",
+				"description": "Location: [[Vice Beach]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $1,000 - $3,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-3219,
+				4259
+			],
+			"popup": {
+				"title": "Ambrosia Liquors",
+				"description": "Location: [[Ambrosia]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $1,000 - $3,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

@@ -1,0 +1,5088 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Standout Vehicle",
+			"color": "#f72585",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-4006,
+				8298
+			],
+			"popup": {
+				"title": "Declasse Martha's Vamos",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-4128,
+				8144
+			],
+			"popup": {
+				"title": "Del Perro Midsummer Erode",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-3606,
+				8035
+			],
+			"popup": {
+				"title": "Vapid Grady's Slamvan",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-2502,
+				7930
+			],
+			"popup": {
+				"title": "Bravado Bison 1800",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2035,
+				7610
+			],
+			"popup": {
+				"title": "Del Perro Scorcher",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-4544,
+				7530
+			],
+			"popup": {
+				"title": "Canis Nancy's Crawler",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-4448,
+				7424
+			],
+			"popup": {
+				"title": "Maibatsu MyWays Manchez",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-2067,
+				7296
+			],
+			"popup": {
+				"title": "Annis '95 Hellion",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-1859,
+				7261
+			],
+			"popup": {
+				"title": "Buckingham Volatus",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-1376,
+				7120
+			],
+			"popup": {
+				"title": "Albany Verdant Buccaneer",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-1210,
+				7011
+			],
+			"popup": {
+				"title": "Vapid Finns Reclaimer",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-5549,
+				6826
+			],
+			"popup": {
+				"title": "Bravado Third Eye Youga",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-5610,
+				6790
+			],
+			"popup": {
+				"title": "Bravado Third Eye Youga",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-2435,
+				6486
+			],
+			"popup": {
+				"title": "Declasse Flower Powered Rancher",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-947,
+				6230
+			],
+			"popup": {
+				"title": "Declasse Truther Burrito",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-4746,
+				5984
+			],
+			"popup": {
+				"title": "Dinka Verus",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-2464,
+				5866
+			],
+			"popup": {
+				"title": "Albany Driveshaft Devanity",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-5814,
+				5344
+			],
+			"popup": {
+				"title": "Declasse Red Apple Orchard Rancher",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-3738,
+				5104
+			],
+			"popup": {
+				"title": "BF Sludge Wraith Injection",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-3850,
+				4976
+			],
+			"popup": {
+				"title": "Vapid Beer Monster Marshall",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				336,
+				4605
+			],
+			"popup": {
+				"title": "Brute Boxville",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-2739,
+				4554
+			],
+			"popup": {
+				"title": "Pegassi Gold Rope Infernus",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				470,
+				4422
+			],
+			"popup": {
+				"title": "Taci Ragno",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-6346,
+				4378
+			],
+			"popup": {
+				"title": "Bravado Circles of Hell Youga",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-6560,
+				4288
+			],
+			"popup": {
+				"title": "Vapid Smuggler Caracara",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-2573,
+				4237
+			],
+			"popup": {
+				"title": "Bravado Copperheads Gauntlet",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-2771,
+				4077
+			],
+			"popup": {
+				"title": "Bravado Devil's Rope Gauntlet",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-3587,
+				3990
+			],
+			"popup": {
+				"title": "Classique Emancipator Stallion",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-6842,
+				3971
+			],
+			"popup": {
+				"title": "Vapid Firebug Dominator",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-2022,
+				3930
+			],
+			"popup": {
+				"title": "LCC Monarch Avarus",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-1859,
+				3789
+			],
+			"popup": {
+				"title": "Nagasaki Hung Carbos RS",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-3178,
+				3754
+			],
+			"popup": {
+				"title": "Sirius Holdout Sungrazer",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-1174,
+				3741
+			],
+			"popup": {
+				"title": "Western Searing Zombie Bobber",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-6950,
+				3696
+			],
+			"popup": {
+				"title": "Karin Busted Cheater Rebel",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-6563,
+				3610
+			],
+			"popup": {
+				"title": "Declasse Fruit Outlet Walton",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-6477,
+				3558
+			],
+			"popup": {
+				"title": "Vapid Truth & Justice Caracara",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-6298,
+				3107
+			],
+			"popup": {
+				"title": "Walter Ghost Cruiser",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				-1395,
+				3046
+			],
+			"popup": {
+				"title": "Ocelot Bloodless Jugular",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				883,
+				2394
+			],
+			"popup": {
+				"title": "Vapid Brimstone Golfer",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				-403,
+				1930
+			],
+			"popup": {
+				"title": "Buckingham Bourbon Windsor",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "41",
+			"position": [
+				-758,
+				1709
+			],
+			"popup": {
+				"title": "Pegassi Charred Toros",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "42",
+			"position": [
+				1834,
+				1482
+			],
+			"popup": {
+				"title": "Pegassi Valiant Tempesta",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				-3776,
+				1306
+			],
+			"popup": {
+				"title": "Airgator Naughty Boy Airboat",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				509,
+				1213
+			],
+			"popup": {
+				"title": "Progen Royal Ruby Emerus",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "45",
+			"position": [
+				-1264,
+				1206
+			],
+			"popup": {
+				"title": "Declasse Pink Gin Tulip",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "46",
+			"position": [
+				-5613,
+				899
+			],
+			"popup": {
+				"title": "Vapid Smush! Ganado",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "47",
+			"position": [
+				-6774,
+				851
+			],
+			"popup": {
+				"title": "Bravado Elven Queen Youga",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "48",
+			"position": [
+				-2310,
+				678
+			],
+			"popup": {
+				"title": "Canis Gunrunner Kamacho",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "49",
+			"position": [
+				826,
+				429
+			],
+			"popup": {
+				"title": "Truffade Andrew Node's Thrax",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "50",
+			"position": [
+				-1120,
+				416
+			],
+			"popup": {
+				"title": "Benefactor Nightlight Schafer",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "51",
+			"position": [
+				102,
+				365
+			],
+			"popup": {
+				"title": "Progen Purple Drank Emerus",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "52",
+			"position": [
+				618,
+				336
+			],
+			"popup": {
+				"title": "Pfister Class Act Comet",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "53",
+			"position": [
+				-7043,
+				166
+			],
+			"popup": {
+				"title": "Invetero Enforcer Coquette",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "54",
+			"position": [
+				-1386,
+				160
+			],
+			"popup": {
+				"title": "Dundreary Cherry Bomb Chino",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "55",
+			"position": [
+				-6656,
+				42
+			],
+			"popup": {
+				"title": "Declasse Ghosts Exposed Parkland",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "56",
+			"position": [
+				-7136,
+				13
+			],
+			"popup": {
+				"title": "Vapid Red Hot Hustler",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "57",
+			"position": [
+				-5974,
+				-38
+			],
+			"popup": {
+				"title": "Mer-Can Blast",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "58",
+			"position": [
+				-1094,
+				-42
+			],
+			"popup": {
+				"title": "Maibatsu Speedy Boomazoom",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "59",
+			"position": [
+				-6563,
+				-45
+			],
+			"popup": {
+				"title": "Declasse Bugstars Burrito",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "60",
+			"position": [
+				-5363,
+				-1142
+			],
+			"popup": {
+				"title": "Vapid Cultivator Sandking",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "61",
+			"position": [
+				-6554,
+				-1216
+			],
+			"popup": {
+				"title": "Declasse Beach Candy Bobcat",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "62",
+			"position": [
+				-1424,
+				-1341
+			],
+			"popup": {
+				"title": "Imponte Bloodbath Phoenix",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "63",
+			"position": [
+				-5702,
+				-1629
+			],
+			"popup": {
+				"title": "Hauners Ridgway",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "64",
+			"position": [
+				-1696,
+				-1830
+			],
+			"popup": {
+				"title": "Maibatsu Tropical Manchez",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "65",
+			"position": [
+				-3936,
+				-2064
+			],
+			"popup": {
+				"title": "Declasse Caliente Picador",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "66",
+			"position": [
+				-5958,
+				-2368
+			],
+			"popup": {
+				"title": "Lapwing Stolen Valor 300-H",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "67",
+			"position": [
+				-4058,
+				-2531
+			],
+			"popup": {
+				"title": "Brute Cherry Popper Boxville",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "68",
+			"position": [
+				-1046,
+				-2675
+			],
+			"popup": {
+				"title": "Granforma Tsunami Zorrusso",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "69",
+			"position": [
+				-1837,
+				-2899
+			],
+			"popup": {
+				"title": "Vapid Rumpo",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "70",
+			"position": [
+				-5002,
+				-2925
+			],
+			"popup": {
+				"title": "Western Magma Cliffhanger",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "71",
+			"position": [
+				-4586,
+				-2941
+			],
+			"popup": {
+				"title": "Camus Black Moth Kamacho",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "72",
+			"position": [
+				-4710,
+				-3002
+			],
+			"popup": {
+				"title": "Sirius '61 Sungrazer",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "73",
+			"position": [
+				-3914,
+				-3043
+			],
+			"popup": {
+				"title": "Declasse Mountain Yosemite",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "74",
+			"position": [
+				-2589,
+				-3117
+			],
+			"popup": {
+				"title": "Tuff Immortal BMX",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "75",
+			"position": [
+				-2816,
+				-3334
+			],
+			"popup": {
+				"title": "LCC Midnight Sun Avarus",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "76",
+			"position": [
+				-2483,
+				-3414
+			],
+			"popup": {
+				"title": "Albany Teniente Manana",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "77",
+			"position": [
+				-3149,
+				-3517
+			],
+			"popup": {
+				"title": "BF Blood Moon Bandito",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "78",
+			"position": [
+				-3958,
+				-3920
+			],
+			"popup": {
+				"title": "Seashark Westbound Azure",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "79",
+			"position": [
+				-3923,
+				-4102
+			],
+			"popup": {
+				"title": "Airgator Dr Sheehan's Airboat",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "80",
+			"position": [
+				-3997,
+				-4134
+			],
+			"popup": {
+				"title": "Seashark Hydroblast",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "81",
+			"position": [
+				-3958,
+				-5453
+			],
+			"popup": {
+				"title": "Lure Predator Rainbow Ripple L20S",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "82",
+			"position": [
+				-2080,
+				-5680
+			],
+			"popup": {
+				"title": "Bravado Tropic Dawn Youga",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "83",
+			"position": [
+				-2755,
+				-6150
+			],
+			"popup": {
+				"title": "Nagasaki Rudolph Tao",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "84",
+			"position": [
+				-2803,
+				-6326
+			],
+			"popup": {
+				"title": "Vapid Shrimp and Save Shifter",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "85",
+			"position": [
+				-3027,
+				-6557
+			],
+			"popup": {
+				"title": "Declasse Cousin Carlo's Akane",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "86",
+			"position": [
+				560,
+				1280
+			],
+			"popup": {
+				"title": "Maibatsu Penumbra FF (Paul Walker tribute)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Paul Walker Maibatsu Penumbra FF",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "87",
+			"position": [
+				128,
+				5005
+			],
+			"popup": {
+				"title": "Invetero '64 Coquette",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At this location you can find a red 1964 Invetero Coquette.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "88",
+			"position": [
+				-3229,
+				-6554
+			],
+			"popup": {
+				"title": "Twinstripe Vigero",
+				"description": "Location: [[Key Lento]]<br/>Outside of Brian's Isla Tropical is a Twinstripe Vigero.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "89",
+			"position": [
+				1648,
+				2544
+			],
+			"popup": {
+				"title": "Pegassi Tempesta (Gold)",
+				"description": "Location: [[Vice Beach]]<br/>Located here is a gold Pegassi Tempesta.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "90",
+			"position": [
+				1978,
+				563
+			],
+			"popup": {
+				"title": "Pegassi Gold Rush Tempesta",
+				"description": "Location: [[Vice Beach]]<br/>Located here is a Pegassi Gold Rush Tempesta.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "91",
+			"position": [
+				-1936,
+				-5446
+			],
+			"popup": {
+				"title": "Declasse Akane (Anime wrap)",
+				"description": "Location: [[Key Lento]]<br/>Unique Declasse Akane in Anime wrap",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "92",
+			"position": [
+				-2525,
+				-6042
+			],
+			"popup": {
+				"title": "Karin Futo '85 (collector condition)",
+				"description": "Location: [[Key Lento]]<br/>Toyota AE 86 in colector condition",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "93",
+			"position": [
+				-2634,
+				-5920
+			],
+			"popup": {
+				"title": "Squalo \"Street Art\"",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "94",
+			"position": [
+				-7626,
+				3024
+			],
+			"popup": {
+				"title": "Maibatsu Pharaoh Sanchez",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "95",
+			"position": [
+				-2960,
+				-6509
+			],
+			"popup": {
+				"title": "Shyster Flower Child Woodland",
+				"description": "Location: [[Key Lento]]<br/>Shyster Flower Child Woodland",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "96",
+			"position": [
+				-3782,
+				4262
+			],
+			"popup": {
+				"title": "Bravado Revenant Gauntlet",
+				"description": "Location: [[Ambrosia]]<br/>Orange barn find Gauntlet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "97",
+			"position": [
+				-3994,
+				-3504
+			],
+			"popup": {
+				"title": "Bravado Swamp Blaster",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "98",
+			"position": [
+				-2227,
+				-5827
+			],
+			"popup": {
+				"title": "Imponte Ruiner Turbo",
+				"description": "Location: [[Key Lento]]<br/>Parked in Key Lento.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "99",
+			"position": [
+				-6918,
+				3811
+			],
+			"popup": {
+				"title": "Imponte Phoenix ('77)",
+				"description": "Location: [[Port Gellhorn]]<br/>Black Phoenix with a gold firebird on the hood.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "100",
+			"position": [
+				-6234,
+				-794
+			],
+			"popup": {
+				"title": "Peacock Sovereign (motorcycle)",
+				"description": "Location: [[Capri]]<br/>Parked inside the garage behind the gas station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "101",
+			"position": [
+				899,
+				643
+			],
+			"popup": {
+				"title": "Cheetah (POUNCE plate)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Cheetah with a custom livery and the POUNCE number plate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "102",
+			"position": [
+				608,
+				518
+			],
+			"popup": {
+				"title": "Pegassi Infernus (purple)",
+				"description": "Location: [[Vice City]]<br/>Purple Infernus around the side of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "103",
+			"position": [
+				-3043,
+				-3561
+			],
+			"popup": {
+				"title": "Bravado Driveshaft Banshee",
+				"description": "Location: [[Hamlet]]<br/>In the junkyard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "104",
+			"position": [
+				-6558,
+				3600
+			],
+			"popup": {
+				"title": "Partytime Caddy",
+				"description": "Location: [[Port Gellhorn]]<br/>Parked out front of the milk bar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "105",
+			"position": [
+				-5638,
+				4491
+			],
+			"popup": {
+				"title": "Karin Cheshire Rebel (Barn Find)",
+				"description": "Location: [[Port Gellhorn]]<br/>A racing-style Rebel found in the barn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "106",
+			"position": [
+				-1105,
+				719
+			],
+			"popup": {
+				"title": "Principe Emilio's Lectro",
+				"description": "Location: [[Vice City]]<br/>A variant of the Principe Lectro, in Emilio's garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "107",
+			"position": [
+				-1869,
+				-5340
+			],
+			"popup": {
+				"title": "Spiderweb Coquette",
+				"description": "Location: [[Key Lento]]<br/>In the garage downstairs. The code for the back door of the garage is on the photos upstairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "108",
+			"position": [
+				-2865,
+				-6279
+			],
+			"popup": {
+				"title": "Seashark Sedna (Graffiti)",
+				"description": "Location: [[Key Lento]]<br/>Graffiti version.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "109",
+			"position": [
+				-6289,
+				4497
+			],
+			"popup": {
+				"title": "MER-CAN Outlaw Love Buggy",
+				"description": "Location: [[Port Gellhorn]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "110",
+			"position": [
+				-5580,
+				-1418
+			],
+			"popup": {
+				"title": "Gator Shack Bison",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Parked at the Gator Shack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "111",
+			"position": [
+				-5905,
+				-2422
+			],
+			"popup": {
+				"title": "Blazing Mallard",
+				"description": "Location: [[Watson Bay]]<br/>Flame-painted Mallard plane in the hangar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "112",
+			"position": [
+				-980,
+				1376
+			],
+			"popup": {
+				"title": "Pfister Growler (Vanessa's)",
+				"description": "Location: [[Vice City]]<br/>Vanessa's pink Pfister Growler can be unlocked here, and the garage it is in becomes yours.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "113",
+			"position": [
+				-6361,
+				4350
+			],
+			"popup": {
+				"title": "Driveshaft Legends: Marshall",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "114",
+			"position": [
+				-276,
+				1764
+			],
+			"popup": {
+				"title": "Albany Sunrise Emperor",
+				"description": "Location: [[Vice City]]<br/>Parked in the alley with the murals.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "115",
+			"position": [
+				-7191,
+				596
+			],
+			"popup": {
+				"title": "Pegassi Splattered Vitello",
+				"description": "Location: [[Capri]]<br/>In front of the house covered in paint.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "116",
+			"position": [
+				-6740,
+				2499
+			],
+			"popup": {
+				"title": "Annis Elegy (Drift)",
+				"description": "Location: [[Port Gellhorn]]<br/>Drift-spec Elegy in the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "117",
+			"position": [
+				-6393,
+				4421
+			],
+			"popup": {
+				"title": "Declasse '86 Rancher (Stars and Stripes)",
+				"description": "Location: [[Port Gellhorn]]<br/>Off-road pickup with a US-flag paint job, a barbecue and camping gear in the bed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "118",
+			"position": [
+				-5530,
+				4600
+			],
+			"popup": {
+				"title": "Declasse Akane (Stripped)",
+				"description": "Location: [[Port Gellhorn]]<br/>Green hatchback stripped down to the body, drivable, off-road modified.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "119",
+			"position": [
+				-2002,
+				-5629
+			],
+			"popup": {
+				"title": "Vapid DriveShaft Hustler",
+				"description": "Location: [[Key Lento]]<br/>A unique teal vintage hot rod with black flame decals, from the DriveShaft Famous set.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "120",
+			"position": [
+				-6392,
+				2762
+			],
+			"popup": {
+				"title": "Maibatsu Yesteryear Boomazoom",
+				"description": "Location: [[Port Gellhorn]]<br/>A mobility scooter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "121",
+			"position": [
+				-6452,
+				2824
+			],
+			"popup": {
+				"title": "'95 Bison 900",
+				"description": "Location: [[Port Gellhorn]]<br/>Off-road 1990s classic on big wheels (like a mini monster truck), white with black stripes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "122",
+			"position": [
+				-1188,
+				2632
+			],
+			"popup": {
+				"title": "Pink Gallivanter Baller II",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "123",
+			"position": [
+				1914,
+				565
+			],
+			"popup": {
+				"title": "Pfister '88 Comet",
+				"description": "Location: [[Vice Beach]]<br/>In the garage in the alley.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "124",
+			"position": [
+				-6347,
+				3711
+			],
+			"popup": {
+				"title": "Benefactor Schafter V12",
+				"description": "Location: [[Port Gellhorn]]<br/>Parked here, and it looks far too good for the place.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "125",
+			"position": [
+				-317,
+				1503
+			],
+			"popup": {
+				"title": "Invetero Coquette D10 (Graffiti)",
+				"description": "Location: [[Vice City]]<br/>Pink and teal graffiti wrap, parked under the canopy.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "126",
+			"position": [
+				-7605,
+				3436
+			],
+			"popup": {
+				"title": "BF '77 Bandito (Stars and Stripes)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "127",
+			"position": [
+				-1194,
+				1239
+			],
+			"popup": {
+				"title": "Bravado '69 Gauntlet (HWL YEAH)",
+				"description": "Location: [[Vice City]]<br/>Black and purple, licence plate \"HWL YEAH\", in the warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "128",
+			"position": [
+				598,
+				467
+			],
+			"popup": {
+				"title": "Benefactor Gilded Dubsta",
+				"description": "Location: [[Vice City]]<br/>Solid gold, in the garage next to two gold jet skis. Needs the key cloner and has a standard tracker.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "129",
+			"position": [
+				712,
+				3692
+			],
+			"popup": {
+				"title": "Gold Scarab Windsor",
+				"description": "Location: [[Waning Sands]]<br/>Black and gold Windsor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "130",
+			"position": [
+				-798,
+				-2079
+			],
+			"popup": {
+				"title": "Pink Speedboat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A pink boat for the catalogue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "131",
+			"position": [
+				-6396,
+				3465
+			],
+			"popup": {
+				"title": "Dinka \"She's All That\" Blista",
+				"description": "Location: [[Port Gellhorn]]<br/>Pink car with eyelashes and lips.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "132",
+			"position": [
+				-6538,
+				11
+			],
+			"popup": {
+				"title": "Manga-Livery Hatchback",
+				"description": "Location: [[Capri]]<br/>Small car with a manga design, in the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "133",
+			"position": [
+				-3948,
+				-3924
+			],
+			"popup": {
+				"title": "Seashark (Leonida Man)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Jet ski.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "134",
+			"position": [
+				-7441,
+				666
+			],
+			"popup": {
+				"title": "Pfister Comet ('88)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "135",
+			"position": [
+				-5336,
+				1068
+			],
+			"popup": {
+				"title": "Maibatsu Manchez (Pink/Blue)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the back of the shop, with a unique pink and blue paint job: enter through the back, or through reception after threatening the clerk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "136",
+			"position": [
+				-7430,
+				567
+			],
+			"popup": {
+				"title": "Pegassi Vitello (Orange)",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "137",
+			"position": [
+				-7296,
+				470
+			],
+			"popup": {
+				"title": "Bravado Banshee",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "138",
+			"position": [
+				-7432,
+				603
+			],
+			"popup": {
+				"title": "Progen Seaspray Emerus",
+				"description": "Location: [[Capri]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "139",
+			"position": [
+				-6537,
+				3595
+			],
+			"popup": {
+				"title": "Candyman Scorcher",
+				"description": "Location: [[Port Gellhorn]]<br/>Pink bike parked in front of Sarena's Bargain Store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "140",
+			"position": [
+				886,
+				1283
+			],
+			"popup": {
+				"title": "Pegassi Lustrous Toros",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Gold Pegassi Toros.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "141",
+			"position": [
+				1639,
+				-210
+			],
+			"popup": {
+				"title": "Pfister Hornet Growler",
+				"description": "Location: [[Vice Beach]]<br/>On the second floor of the car park, in the middle section.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "142",
+			"position": [
+				644,
+				3786
+			],
+			"popup": {
+				"title": "Vapid Slamvan '56",
+				"description": "Location: [[Waning Sands]]<br/>In the last garage on the right: the car without a plate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "143",
+			"position": [
+				-3991,
+				8478
+			],
+			"popup": {
+				"title": "Tormentor Street Blazer (ATV)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>An ATV parked in the shed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "144",
+			"position": [
+				632,
+				1116
+			],
+			"popup": {
+				"title": "Vice Vinyl Coquette",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "145",
+			"position": [
+				296,
+				1267
+			],
+			"popup": {
+				"title": "Princess Jubilee",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "146",
+			"position": [
+				-6292,
+				4508
+			],
+			"popup": {
+				"title": "Declasse Beer Nuts Yosemite",
+				"description": "Location: [[Port Gellhorn]]<br/>Parked in the yard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "147",
+			"position": [
+				-8506,
+				2020
+			],
+			"popup": {
+				"title": "Buckingham Swift",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A helicopter on the helipad.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "148",
+			"position": [
+				-4130,
+				4085
+			],
+			"popup": {
+				"title": "Kyle's Mallard",
+				"description": "Location: [[Ambrosia]]<br/>A retro plane for the catalogue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "149",
+			"position": [
+				-5109,
+				478
+			],
+			"popup": {
+				"title": "Delaney Racing Car",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the building with the green doors.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "150",
+			"position": [
+				-998,
+				1328
+			],
+			"popup": {
+				"title": "Invetero Oubliette Coquette",
+				"description": "Location: [[Vice City]]<br/>Set: Retro; Invetero Coquette left to rust in a shipping container in La Perle. Modified at some point before being abandoned. Inside a SCOOP container: open it with the Cut-Off Tool.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "151",
+			"position": [
+				-7417,
+				545
+			],
+			"popup": {
+				"title": "Buckingham GILF Windsor",
+				"description": "Location: [[Capri]]<br/>Set: Girlypop; Buckingham Windsor Drop with a custom paint job. Discovered outside a luxury residence in Capri. A pink Windsor with whitewall tyres, on the driveway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "152",
+			"position": [
+				-5533,
+				2239
+			],
+			"popup": {
+				"title": "Grotti Status RSX",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: Stock Car; Track-ready Grotti Itali RSX with a racing livery. Found at Gellhorn International Raceway. A member found it on the back of a recovery truck here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "153",
+			"position": [
+				-3890,
+				8141
+			],
+			"popup": {
+				"title": "Willard Preacher's Moocher",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Leonida Man; Well-travelled '83 Willard Moocher, painted with slogans in defiance of the apocalypse. Parked on a mountain road in Moreau.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "154",
+			"position": [
+				-3310,
+				8002
+			],
+			"popup": {
+				"title": "Willard Thirsty Grouse",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Demolition Derby; '92 Willard Grouse given a new lease of life in demolition derbies. Found modified and reinforced at a gas station in Moreau.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "155",
+			"position": [
+				-2633,
+				7539
+			],
+			"popup": {
+				"title": "Classique Apocalypse Stallion",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Demolition Derby; '68 Classique Stallion modded for the roughest demolition races. Discovered in a garage near Mount Kalaga.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "156",
+			"position": [
+				-2946,
+				7470
+			],
+			"popup": {
+				"title": "Vapid Venomous Marshall",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Mudder; One-off Vapid Marshall with a vibrant custom livery, discovered in a barn in Mount Kalaga National Park.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "157",
+			"position": [
+				-4224,
+				7347
+			],
+			"popup": {
+				"title": "Maibatsu Tactical Caddy",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: All-Terrain; Maibatsu Caddy, uniquely modified to handle rough terrain with a custom finish. Discovered outside a motel in Moreau.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "158",
+			"position": [
+				-3817,
+				7063
+			],
+			"popup": {
+				"title": "Western Dirt Rocket Zombie Bobber",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: All-Terrain; One-of-a-kind Western Zombie Bobber found outside a cabin near Mount Kalaga. Customized with extra-thick tires for off-roading.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "159",
+			"position": [
+				-5386,
+				6977
+			],
+			"popup": {
+				"title": "Bravado DriveShaft Gauntlet",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: DriveShaft Famous; Severely rusted '69 Bravado Gauntlet Custom. A family heirloom discovered at the home of Sid Thompson in Grayson.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "160",
+			"position": [
+				-5659,
+				6760
+			],
+			"popup": {
+				"title": "Western Emerald Zombie Bobber",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Chopper; Western Zombie Bobber with a striking green finish. Found behind a residence in Grayson.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "161",
+			"position": [
+				-5574,
+				6757
+			],
+			"popup": {
+				"title": "Declasse Gravekeeper Walton",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Demolition Derby; '81 Declasse Walton with a ghoulish appearance. Found behind a house in Grayson.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "162",
+			"position": [
+				-1109,
+				6486
+			],
+			"popup": {
+				"title": "LCC Hellraiser Avarus",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Chopper; Striking, one-of-a-kind LCC Avarus with a custom finish. Discovered outside a bar in Millport.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "163",
+			"position": [
+				-1026,
+				6382
+			],
+			"popup": {
+				"title": "Bravado DriveShaft Youga",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: DriveShaft Famous; '79 Bravado Youga XL with a custom livery. Kept by Jillian Jones at her residence in Millport and has seen a lot of use.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "164",
+			"position": [
+				-1688,
+				5905
+			],
+			"popup": {
+				"title": "Declasse Broken Oak Bobcat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Hot Rods; One-off '55 Declasse Bobcat 500 with hot rod mods and a unique livery, discovered outside a ranch in North Leonard County.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "165",
+			"position": [
+				-4411,
+				5610
+			],
+			"popup": {
+				"title": "Bottcher Meteor Duster",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Retro; One-of-a-kind Bottcher Duster with a unique livery. Discovered at an airstrip in North Kelly County.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "166",
+			"position": [
+				-4737,
+				5466
+			],
+			"popup": {
+				"title": "Maibatsu Spec Ops Boomazoom",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Swamp Style; Maibatsu Boomazoom modified for jungle warfare. Discovered by a hiking trail in Manifest Canyon.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "167",
+			"position": [
+				-984,
+				5445
+			],
+			"popup": {
+				"title": "Maibatsu Celebration Caddy",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Leonida Man; Hard-to-miss Maibatsu Caddy festooned with large balloons. Found in a garage at Mount Hailes Country Club.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "168",
+			"position": [
+				-2441,
+				5426
+			],
+			"popup": {
+				"title": "Benefactor Freddie's Dubsta",
+				"description": "Location: [[Ambrosia]]<br/>Set: Blinged Up; Custom Benefactor Dubsta, stashed in Freddie's bunker in readiness for the collapse of society.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "169",
+			"position": [
+				-1158,
+				5357
+			],
+			"popup": {
+				"title": "Maibatsu Punk Putter Caddy",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Leonida Man; Flashy Maibatsu Caddy with a unique finish and XL wheels. Found at Mount Hailes Country Club.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "170",
+			"position": [
+				-3919,
+				5059
+			],
+			"popup": {
+				"title": "Vapid Venomous Marshall",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Mudder; One-off Vapid Marshall with a vibrant custom livery, discovered in a barn in Mount Kalaga National Park.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "171",
+			"position": [
+				-413,
+				5017
+			],
+			"popup": {
+				"title": "Maibatsu Jackals Sanchez",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Clout Chaser; Maibatsu Sanchez with a Capri City Jackals livery. Discovered at a motocross track in Waning Sands.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "172",
+			"position": [
+				-581,
+				4926
+			],
+			"popup": {
+				"title": "Maibatsu Glamor Caddy",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Blinged Up; One-off Maibatsu Caddy with a flashy gold finish. Discovered at Mount Hailes Country Club.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "173",
+			"position": [
+				-2873,
+				4828
+			],
+			"popup": {
+				"title": "Declasse Battler Picador",
+				"description": "Location: [[Ambrosia]]<br/>Set: Stock Car; Reinforced '72 Declasse Picador adapted for racing. Discovered in a barn in South Kelly County.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "174",
+			"position": [
+				-2862,
+				4821
+			],
+			"popup": {
+				"title": "Osprey Erotic Journey",
+				"description": "Location: [[Ambrosia]]<br/>Set: Leonida Man; Well-used '78 Osprey Journey showing signs of sexual adventure. Found at an RV park in Watson Bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "175",
+			"position": [
+				-3008,
+				4615
+			],
+			"popup": {
+				"title": "Maibatsu Blue Drake Penumbra",
+				"description": "Location: [[Ambrosia]]<br/>Set: Stock Car; Track-ready Maibatsu Penumbra with a custom finish, discovered at Ambrosia Raceway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "176",
+			"position": [
+				-3003,
+				4615
+			],
+			"popup": {
+				"title": "Vapid Murica Dominator",
+				"description": "Location: [[Ambrosia]]<br/>Set: Stock Car; Vapid Dominator ASP optimized for racing with a patriotic paint job. Discovered at Ambrosia Raceway Park.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "177",
+			"position": [
+				-2169,
+				4419
+			],
+			"popup": {
+				"title": "Rugger Henshaw Rhode",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Patriot; One-off Rugger Rhode endorsing Erin Henshaw for mayor of Ambrosia. Found at Lake Leonida.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "178",
+			"position": [
+				-810,
+				4409
+			],
+			"popup": {
+				"title": "Maibatsu Berserker Sanchez",
+				"description": "Location: [[Waning Sands]]<br/>Set: Leonida Man; Unique Maibatsu Sanchez, gifted by Berserker for completing stunt jumps and advertising their brand.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "179",
+			"position": [
+				-812,
+				4400
+			],
+			"popup": {
+				"title": "Buckingham Black Dragon Maverick",
+				"description": "Location: [[Waning Sands]]<br/>Set: Leonida Man; Buckingham Maverick with a one-off livery, awarded for completing under the bridge stunts.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "180",
+			"position": [
+				-802,
+				4390
+			],
+			"popup": {
+				"title": "Lapwing Black Dragon Mallard",
+				"description": "Location: [[Waning Sands]]<br/>Set: Leonida Man; Lapwing Mallard with a unique livery. Awarded for completing knife flight stunts.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "181",
+			"position": [
+				-2718,
+				4372
+			],
+			"popup": {
+				"title": "Willard Getaway Grouse",
+				"description": "Location: [[Ambrosia]]<br/>Set: Demolition Derby; '92 Willard Grouse converted for demolition races, found in a garage in Ambrosia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "182",
+			"position": [
+				-6562,
+				4370
+			],
+			"popup": {
+				"title": "Shitzu Shining Sea Squalo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Patriot; Uniquely patriotic Shitzu Squalo, kept at a dock in Port Gellhorn by Kolt & Associates.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "183",
+			"position": [
+				-2676,
+				4304
+			],
+			"popup": {
+				"title": "LCC Final Chapter Avarus",
+				"description": "Location: [[Ambrosia]]<br/>Set: Chopper; LCC Avarus bearing the flag of the Final Chapter. Parked outside a suburban home in Ambrosia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "184",
+			"position": [
+				-436,
+				4223
+			],
+			"popup": {
+				"title": "Classique Rampant Stallion",
+				"description": "Location: [[Waning Sands]]<br/>Set: Hot Rods; Converted '68 Classique Stallion, found in a garage in Waning Sands. Modified with an exposed engine and supercharger.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "185",
+			"position": [
+				-5158,
+				4094
+			],
+			"popup": {
+				"title": "Declasse Trippin' Picador",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Fine Art; '72 Declasse Picador painted with a psychedelic design, found at a farm in Frogswater.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "186",
+			"position": [
+				-2707,
+				4081
+			],
+			"popup": {
+				"title": "Bravado Allegiance Dorado",
+				"description": "Location: [[Ambrosia]]<br/>Set: Patriot; Custom Bravado Dorado with a unique roof livery, discovered at a car wash in Ambrosia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "187",
+			"position": [
+				-4038,
+				4064
+			],
+			"popup": {
+				"title": "Lapwing Kyle's Mallard",
+				"description": "Location: [[Ambrosia]]<br/>Set: Retro; Lapwing Mallard used by Kyle McKittrick for dusting his crops. Found at his farm in Frogswater.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "188",
+			"position": [
+				-3073,
+				4036
+			],
+			"popup": {
+				"title": "Karin Trash Rebel",
+				"description": "Location: [[Ambrosia]]<br/>Set: Demolition Derby; '84 Karin Rebel reinforced to withstand more punishment, discovered by a trailer in Ambrosia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "189",
+			"position": [
+				-2763,
+				4003
+			],
+			"popup": {
+				"title": "Vapid Old Glory Caracara",
+				"description": "Location: [[Ambrosia]]<br/>Set: Patriot; One-of-a-kind Vapid Caracara 4x4 with a vivid stars and stripes finish. Parked at Allied Crystal in Ambrosia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "190",
+			"position": [
+				552,
+				3945
+			],
+			"popup": {
+				"title": "Maibatsu Lowrider Boomazoom",
+				"description": "Location: [[Waning Sands]]<br/>Set: Leonida Man; Custom Maibatsu Boomazoom somewhat resembling a lowrider. Found parked at Dwindle Wood.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "191",
+			"position": [
+				-2475,
+				3924
+			],
+			"popup": {
+				"title": "JoBuilt 1776 Phantom",
+				"description": "Location: [[Ambrosia]]<br/>Set: Patriot; Iconic '81 JoBuilt Phantom Custom with a custom stars and stripes finish. Discovered at Allied Crystal in Ambrosia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "192",
+			"position": [
+				566,
+				3899
+			],
+			"popup": {
+				"title": "Maibatsu Donk Caddy",
+				"description": "Location: [[Waning Sands]]<br/>Set: Leonida Man; Tricked-out Maibatsu Caddy with raised suspension and XL wheels. Found at Dwindle Wood Retirement Community.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "193",
+			"position": [
+				-6383,
+				3887
+			],
+			"popup": {
+				"title": "Del Perro Glacier Erode",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: Pedal Power; Custom Del Perro Erode with a sparkling blue paint job. Found in the back of a store in Port Gellhorn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "194",
+			"position": [
+				608,
+				3848
+			],
+			"popup": {
+				"title": "Maibatsu Donk Boomazoom",
+				"description": "Location: [[Waning Sands]]<br/>Set: Leonida Man; One-of-a kind Maibatsu Boomazoom with a donk conversion. Discovered by the coast in Vice Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "195",
+			"position": [
+				608,
+				3838
+			],
+			"popup": {
+				"title": "Maibatsu Lowrider Caddy",
+				"description": "Location: [[Waning Sands]]<br/>Set: Leonida Man; Maibatsu Caddy resembling a lowrider, with a custom finish and swangaz. Found outside a home in Dwindle Wood.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "196",
+			"position": [
+				-2302,
+				3815
+			],
+			"popup": {
+				"title": "Maibatsu Sweet Land Caddy",
+				"description": "Location: [[Ambrosia]]<br/>Set: Patriot; Unusual Maibatsu Caddy with a vivid, patriotic finish. Found parked by a flea market in Ambrosia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "197",
+			"position": [
+				83,
+				3779
+			],
+			"popup": {
+				"title": "Maibatsu Pink Champagne Caddy",
+				"description": "Location: [[Waning Sands]]<br/>Set: Girlypop; Pink Maibatsu Caddy with custom wheels and a tinted windshield. Parked at a suburban home in Waning Sands.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "198",
+			"position": [
+				-74,
+				3599
+			],
+			"popup": {
+				"title": "Maibatsu Memorial Sanchez",
+				"description": "Location: [[Waning Sands]]<br/>Set: Race Bikes; Custom Maibatsu Sanchez modded for performance. Formerly belonged to a murder victim found in Waning Sands.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "199",
+			"position": [
+				777,
+				3553
+			],
+			"popup": {
+				"title": "Ascot Queen Bee Paragon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Blinged Up; Ascot Paragon with a striking rose gold finish. Discovered outside a huge property in Waning Sands.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "200",
+			"position": [
+				-1530,
+				3522
+			],
+			"popup": {
+				"title": "Buckingham Cellerica Shamal",
+				"description": "Location: [[Ambrosia]]<br/>Set: Ultra-Luxe; Buckingham Shamal owned by Cecilia, leader of the Cellerica organization. Tasteful and elegant.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "201",
+			"position": [
+				815,
+				3506
+			],
+			"popup": {
+				"title": "Albany Cotton Candy Devanity",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Girlypop; '59 Albany Devanity with a stylish custom finish. Parked in a garage at a large property in Waning Sands.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "202",
+			"position": [
+				-7211,
+				3481
+			],
+			"popup": {
+				"title": "Lapwing Silver Bullet Mallard",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: Retro; Custom Lapwing Mallard with a gleaming silver finish. Found in a hangar at Wild Hog Point.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "203",
+			"position": [
+				-6433,
+				3276
+			],
+			"popup": {
+				"title": "Emperor Moses' Sultan",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: Street Racer; Custom Emperor Sultan. Gifted by Moses Watkins in return for helping out with his auto business.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "204",
+			"position": [
+				585,
+				2850
+			],
+			"popup": {
+				"title": "Buckingham Diamond Jubilee",
+				"description": "Location: [[Vice Beach]]<br/>Set: Ultra-Luxe; Luxuriously appointed Buckingham Jubilee, found by a megamansion in Leaf Links.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "205",
+			"position": [
+				-1465,
+				2744
+			],
+			"popup": {
+				"title": "Übermacht Glitterbomb APOC",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Girlypop; Unique Übermacht APOC with a sparkling custom finish, found at a suburban residence in Belville.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "206",
+			"position": [
+				-6415,
+				2719
+			],
+			"popup": {
+				"title": "Dundreary Sal's Chino",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: Retro; Custom '65 Dundreary Chino owned by elderly vigilante Sal. Gifted in return for helping out with his war against the Kolts.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "207",
+			"position": [
+				-6775,
+				2353
+			],
+			"popup": {
+				"title": "Vapid Darkling Dominator",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: Stock Car; Vapid Dominator found at Gellhorn International Raceway. Customized for track racing with an iridescent finish.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "208",
+			"position": [
+				417,
+				2235
+			],
+			"popup": {
+				"title": "Benefactor Red Queen Dubsta",
+				"description": "Location: [[Vice Beach]]<br/>Set: Blinged Up; Opulent Benefactor Dubsta with a head-turning red and gold design. Found in a garage at a large property in Leaf Links.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "209",
+			"position": [
+				1678,
+				2215
+			],
+			"popup": {
+				"title": "Gallivanter Big Shot Baller-STD",
+				"description": "Location: [[Vice Beach]]<br/>Set: Blinged Up; Gallivanter Baller ST-D with XL gold wheels. Found by a luxury apartment building in Washington Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "210",
+			"position": [
+				-3791,
+				1956
+			],
+			"popup": {
+				"title": "Airgator Will O' The Wisp Airboat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Swamp Style; Customized Airgator Airboat 09 with eye-catching flame decals. Found at a dock in Buckskin Swamp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "211",
+			"position": [
+				-383,
+				1885
+			],
+			"popup": {
+				"title": "Dinka Crushed Velvet Double-T",
+				"description": "Location: [[Vice City]]<br/>Set: Race Bikes; Track-ready Dinka Double-T with a unique design, parked near the Sound4Sound recording studio in Stockyard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "212",
+			"position": [
+				1588,
+				1879
+			],
+			"popup": {
+				"title": "Western Oxygen Zombie Bobber",
+				"description": "Location: [[Vice Beach]]<br/>Set: Hot Rods; Retro-styled Western Zombie Bobber with twin exhausts, discovered in a parking lot in Washington Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "213",
+			"position": [
+				-462,
+				1741
+			],
+			"popup": {
+				"title": "Benefactor DWNPLY's Schutzen",
+				"description": "Location: [[Vice City]]<br/>Set: Clout Chaser; Benefactor Schutzen owned by Vice City rapper DWNPLY. Found outside a Pay 'n' Spray in Stockyard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "214",
+			"position": [
+				-804,
+				1721
+			],
+			"popup": {
+				"title": "Western Blood Fever Sovereign",
+				"description": "Location: [[Vice City]]<br/>Set: Hot Rods; Western Sovereign 107 augmented with hot rod mods and a bespoke livery. Found in a garage in La Perle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "215",
+			"position": [
+				1825,
+				1646
+			],
+			"popup": {
+				"title": "Shitzu Typhoon Squalo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Ultra-Luxe",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "216",
+			"position": [
+				-3814,
+				1645
+			],
+			"popup": {
+				"title": "Airgator Kowaachobee Airboat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Swamp Style; Airgator Airboat 09 advertising Kowaachobee Native American Village. Found at a viewing platform in Buckskin Swamp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "217",
+			"position": [
+				-958,
+				1583
+			],
+			"popup": {
+				"title": "Declasse Tap-Tap Walton",
+				"description": "Location: [[Vice City]]<br/>Set: Fine Art; Striking '81 Declasse Walton covered in Haitian folk art. Discovered at a gas station in La Perle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "218",
+			"position": [
+				2024,
+				1577
+			],
+			"popup": {
+				"title": "Piccia Dragon Gate Furia",
+				"description": "Location: [[Vice Beach]]<br/>Set: Ultra-Luxe; Unique Piccia Furia with a striking design, owned by a guest at the Y Hotel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "219",
+			"position": [
+				-446,
+				1572
+			],
+			"popup": {
+				"title": "Vapid Anarchist Dominator",
+				"description": "Location: [[Vice City]]<br/>Set: Ripped & Shredded; '65 Vapid Dominator with modern upgrades and a matte finish. Discovered in a Balsero parking garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "220",
+			"position": [
+				1837,
+				1569
+			],
+			"popup": {
+				"title": "Western Malibu Zombie Bobber",
+				"description": "Location: [[Vice Beach]]<br/>Set: Throwback; Western Zombie Bobber with a distinctly 1980s livery. Found after a strange experience at a power plant.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "221",
+			"position": [
+				-3306,
+				1506
+			],
+			"popup": {
+				"title": "Airgator Big Game Airboat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Swamp Style; Patriotic Airgator Airboat 09 loaded with alligator carcasses. Found in the waters outside Swampy Sal's",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "222",
+			"position": [
+				434,
+				1487
+			],
+			"popup": {
+				"title": "Calder Dot Matrix Dibnah",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Fine Art; Unique Calder Dibnah, customized with a colorful pop art finish. Found docked at Rialto Islands.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "223",
+			"position": [
+				-3570,
+				1465
+			],
+			"popup": {
+				"title": "Maibatsu Camo Caddy",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Swamp Style; Unique Maibatsu Caddy with a jungle camo finish, decorated with American flags. Found by a hut in Buckskin Swamp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "224",
+			"position": [
+				-828,
+				1459
+			],
+			"popup": {
+				"title": "Dinka DIY Chavos",
+				"description": "Location: [[Vice City]]<br/>Set: Leonida Man; One-off Dinka Chavos XS with a DIY paint job. Parked outside an apartment building in La Perle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "225",
+			"position": [
+				-3326,
+				1390
+			],
+			"popup": {
+				"title": "Maibatsu Swampy Sal's Caddy",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Swamp Style; Maibatsu Caddy used by staff at Swampy Sal's, customized for driving on rough terrain.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "226",
+			"position": [
+				-671,
+				1383
+			],
+			"popup": {
+				"title": "Annis Venturas BLVD Elegy",
+				"description": "Location: [[Vice City]]<br/>Set: Street Racer; Special GTA+ reward.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "227",
+			"position": [
+				455,
+				1375
+			],
+			"popup": {
+				"title": "Grotti Dolce Vita RSX",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Ultra-Luxe; Custom modded Grotti Itali RSX with a distinctly Italian design, found at a luxury villa on Rialto Islands.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "228",
+			"position": [
+				-1078,
+				1248
+			],
+			"popup": {
+				"title": "Vapid Peppermint Stanier",
+				"description": "Location: [[Vice City]]<br/>Set: Donks; Donk built out of a '98 Vapid Stanier, with XL wheels and a pearlescent finish. Found outside a store in La Perle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "229",
+			"position": [
+				208,
+				1248
+			],
+			"popup": {
+				"title": "Maibatsu Nugget Boomazoom",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Blinged Up; Unusual golden Maibatsu Boomazoom, found outside a mansion on Rialto Islands.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "230",
+			"position": [
+				-1537,
+				1238
+			],
+			"popup": {
+				"title": "Declasse Blue Silk Walton",
+				"description": "Location: [[Vice City]]<br/>Set: Donks; Donk made from an '81 Declasse Walton with a pearlescent finish and gold trim, discovered in a Rockridge parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "231",
+			"position": [
+				1786,
+				1223
+			],
+			"popup": {
+				"title": "Declasse Seafoam Picador",
+				"description": "Location: [[Vice Beach]]<br/>Set: Lowriders; Custom lowrider made from a '72 Declasse Picador, discovered in a parking garage in Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "232",
+			"position": [
+				515,
+				1162
+			],
+			"popup": {
+				"title": "Pfister Pink Licorice Astron",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Girlypop; Pfister Astron with hot pink accents. Discovered in a garage at a house in Belville.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "233",
+			"position": [
+				513,
+				1161
+			],
+			"popup": {
+				"title": "Pfister Bubblegum Growler",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Girlypop; Pfister Growler with a hot pink makeover. Parked in a garage at wealthy residence on Rialto Islands.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "234",
+			"position": [
+				1490,
+				1147
+			],
+			"popup": {
+				"title": "Annis Chameleon Elegy",
+				"description": "Location: [[Vice Beach]]<br/>Set: Street Racer; Iridescent '90 Annis Elegy prepped for racing, found behind some condos in Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "235",
+			"position": [
+				-818,
+				1146
+			],
+			"popup": {
+				"title": "Übermacht Bareback Cypher",
+				"description": "Location: [[Vice City]]<br/>Set: Street Racer; Unique Übermacht Cypher modded for street racing with an exposed engine. Discovered in a garage in Crosstown.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "236",
+			"position": [
+				-1185,
+				990
+			],
+			"popup": {
+				"title": "Vapid Kinetic Dominator",
+				"description": "Location: [[Vice City]]<br/>Set: Street Racer; Vapid Dominator with a custom paint job, modded to racing specifications. Found in a parking garage in Rockridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "237",
+			"position": [
+				-4228,
+				935
+			],
+			"popup": {
+				"title": "Nagasaki Bogskimmer Sea Sparrow",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Swamp Style; Nagasaki Sea Sparrow helicopter with a unique swamp-themed color scheme. Found at a dock in Buckskin Swamp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "238",
+			"position": [
+				-795,
+				871
+			],
+			"popup": {
+				"title": "Progen Honeycomb Emerus",
+				"description": "Location: [[Vice City]]<br/>Set: Ultra-Luxe; Modified Progen Emerus with a honeycomb design, found at Dolos Exotic Car Rental.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "239",
+			"position": [
+				-801,
+				870
+			],
+			"popup": {
+				"title": "Pegassi Lipgloss Vitello",
+				"description": "Location: [[Vice City]]<br/>Set: Girlypop; Pegassi Vitello with a flamboyant custom design. Discovered at Dolos Exotic Car Rental.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "240",
+			"position": [
+				-6770,
+				841
+			],
+			"popup": {
+				"title": "Western DriveShaft Sovereign",
+				"description": "Location: [[Capri]]<br/>Set: DriveShaft Famous; Stylish Western Sovereign 107, lovingly customized by Gellhorn resident Hunter Bradley.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "241",
+			"position": [
+				-429,
+				835
+			],
+			"popup": {
+				"title": "Brute Cherry Popper Boxville",
+				"description": "Location: [[Vice City]]<br/>Set: Topper; Brute Boxville used for deliveries by a Grassrivers dessert shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "242",
+			"position": [
+				-6774,
+				832
+			],
+			"popup": {
+				"title": "Bravado Acid Youga",
+				"description": "Location: [[Capri]]<br/>Set: Fine Art; Colorful, hand-painted '79 Bravado Youga XL belonging to a party house near Gellhorn Raceway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "243",
+			"position": [
+				2007,
+				813
+			],
+			"popup": {
+				"title": "Pegassi Gold Rush Tempesta",
+				"description": "Location: [[Vice Beach]]<br/>Set: Blinged Up; Eye-catching Pegassi Tempesta, discovered outside a restaurant in Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "244",
+			"position": [
+				-301,
+				718
+			],
+			"popup": {
+				"title": "Übermacht Pop Art Cypher",
+				"description": "Location: [[Vice City]]<br/>Set: Fine Art; One-off Übermacht Cypher with a vibrant, pop art-inspired design. Found in a parking garage in Bayside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "245",
+			"position": [
+				841,
+				464
+			],
+			"popup": {
+				"title": "Principe Burnished Alvino",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Race Bikes; One-of-a-kind Principe Alvino V1 found in a garage on Starfish Island. Comes with a gleaming metallic finish.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "246",
+			"position": [
+				-179,
+				461
+			],
+			"popup": {
+				"title": "Albany Narcos Cavalcade",
+				"description": "Location: [[Vice City]]<br/>Set: Clout Chaser; Albany Cavalcade XL used to promote the Vice City Narcos. Discovered in a parking garage in Downtown.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "247",
+			"position": [
+				-1295,
+				449
+			],
+			"popup": {
+				"title": "Tuff Millionaire BMX",
+				"description": "Location: [[Vice City]]<br/>Set: Pedal Power; Tuff BMX with a unique gold paint job. Found behind a payday loans store in Little Cuba.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "248",
+			"position": [
+				-1823,
+				442
+			],
+			"popup": {
+				"title": "Pegassi Raul's Tempesta",
+				"description": "Location: [[Vice City]]<br/>Set: Ultra-Luxe; Pegassi Tempesta stolen to order for Raul. Now fitted with custom mods and a hot new finish.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "249",
+			"position": [
+				1946,
+				429
+			],
+			"popup": {
+				"title": "Albany Cereza Manana",
+				"description": "Location: [[Vice Beach]]<br/>Set: Lowriders; Classic lowrider found at a crime scene in Ocean Beach. Built out of a '77 Albany Manana.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "250",
+			"position": [
+				315,
+				386
+			],
+			"popup": {
+				"title": "Maibatsu Seashell Boomazoom",
+				"description": "Location: [[Vice City]]<br/>Set: Girlypop; Custom Maibatsu Boomazoom, lifted and modified with large tires and an eye-catching paint job.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "251",
+			"position": [
+				606,
+				371
+			],
+			"popup": {
+				"title": "Pegassi Dante's Vitello",
+				"description": "Location: [[Vice City]]<br/>Set: Ultra-Luxe; Unique Pegassi Vitello with a custom finish, discovered at Dante Fresh's mansion on Starfish Island.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "252",
+			"position": [
+				-7437,
+				366
+			],
+			"popup": {
+				"title": "Pfister Buttermilk Comet Retro",
+				"description": "Location: [[Capri]]<br/>Set: Blinged Up; '88 Pfister Comet, customized with a flamboyant gold and cream design. Found at a mansion on the Capri coast.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "253",
+			"position": [
+				707,
+				337
+			],
+			"popup": {
+				"title": "Benefactor Fatstaks Dubsta",
+				"description": "Location: [[Vice City]]<br/>Set: Ultra-Luxe; Imposing, high-end Benefactor Dubsta discovered at a luxury residence on Starfish Island.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "254",
+			"position": [
+				-2014,
+				317
+			],
+			"popup": {
+				"title": "Western Cultist Nightblade",
+				"description": "Location: [[Vice City]]<br/>Set: Chopper; Custom Western Nightblade with a distinctive green finish, found in a Salton warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "255",
+			"position": [
+				-6637,
+				218
+			],
+			"popup": {
+				"title": "Maibatsu Party Girl Penumbra",
+				"description": "Location: [[Capri]]<br/>Set: Girlypop; Maibatsu Penumbra with hot pink accents and underglow. Found in a hotel parking lot in Capri.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "256",
+			"position": [
+				-6855,
+				196
+			],
+			"popup": {
+				"title": "Sirius Springtime Sungrazer",
+				"description": "Location: [[Capri]]<br/>Set: Retro; Lovingly restored '61 Sirius Sungrazer with an elegant custom finish. Found outside an antique store in Capri.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "257",
+			"position": [
+				-24,
+				-10
+			],
+			"popup": {
+				"title": "Maibatsu Speedy Boomazoom",
+				"description": "Location: [[Vice City]]<br/>Set: Leonida Man; Souped-up Maibatsu Boomazoom with extra speed for a competitive edge. Discovered in a garage in Little Cuba.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "258",
+			"position": [
+				-2603,
+				-61
+			],
+			"popup": {
+				"title": "Lapwing Booty Bang Nimbus",
+				"description": "Location: [[Vice City]]<br/>Set: Clout Chaser; Lapwing Nimbus owned by adult entertainment company Booty Bang. Found in a hangar at VCIA.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "259",
+			"position": [
+				-2488,
+				-92
+			],
+			"popup": {
+				"title": "Buckingham Love Fist Shamal",
+				"description": "Location: [[Vice City]]<br/>Set: Throwback; Buckingham Shamal covered in branding for legendary rockers Love Fist. Discovered in a hangar at VCIA.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "260",
+			"position": [
+				-5671,
+				-97
+			],
+			"popup": {
+				"title": "Vapid Citrus Ganado",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Ripped & Shredded; Modded '70 Vapid Ganado with a distinctive livery and exposed air filters. Found at a residence near Capri.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "261",
+			"position": [
+				-2477,
+				-100
+			],
+			"popup": {
+				"title": "Bravado Love Fist Youga",
+				"description": "Location: [[Vice City]]<br/>Set: Throwback; '74 Bravado Youga depicting a long-running Scottish heavy metal band. Found in a hangar at VCIA.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "262",
+			"position": [
+				-5984,
+				-170
+			],
+			"popup": {
+				"title": "Sirius Axanthic Transgressor",
+				"description": "Location: [[Capri]]<br/>Set: Ripped & Shredded",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "263",
+			"position": [
+				-5988,
+				-183
+			],
+			"popup": {
+				"title": "Schyster Born Free Deviant",
+				"description": "Location: [[Capri]]<br/>Set: Patriot",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "264",
+			"position": [
+				-6013,
+				-196
+			],
+			"popup": {
+				"title": "Declasse Endurance Mamba GT",
+				"description": "Location: [[Capri]]<br/>Set: Retro",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "265",
+			"position": [
+				-6013,
+				-197
+			],
+			"popup": {
+				"title": "Reynolds Revival Kit Car",
+				"description": "Location: [[Capri]]<br/>Set: Retro",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "266",
+			"position": [
+				-6013,
+				-197
+			],
+			"popup": {
+				"title": "Vapid Survivor Riata",
+				"description": "Location: [[Capri]]<br/>Set: All-Terrain",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "267",
+			"position": [
+				-6426,
+				-200
+			],
+			"popup": {
+				"title": "Vapid Jackals Caracara",
+				"description": "Location: [[Capri]]<br/>Set: Clout Chaser; Vapid Caracara 4x4 with a unique livery advertising the Capri City Jackals. Found in their hometown stadium.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "268",
+			"position": [
+				-470,
+				-239
+			],
+			"popup": {
+				"title": "Buckingham Dragonfly Volatus",
+				"description": "Location: [[Vice City]]<br/>Set: Ultra-Luxe; Unique Buckingham Volatus with a pearlescent finish, found atop New Quay Plaza in Downtown.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "269",
+			"position": [
+				-1915,
+				-345
+			],
+			"popup": {
+				"title": "Buckingham Atlantic Volatus",
+				"description": "Location: [[Vice City]]<br/>Set: Ultra-Luxe; One-of-a-kind Buckingham Volatus with a distinctive ocean camo finish, found in a VCIA hangar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "270",
+			"position": [
+				-7944,
+				-554
+			],
+			"popup": {
+				"title": "Declasse Flamingo Bobcat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Leonida Man; '84 Declasse Bobcat XL loaded with lawn flamingos. Found parked at a ranger station in Belpoint.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "271",
+			"position": [
+				-55,
+				-946
+			],
+			"popup": {
+				"title": "Grotti Preziosa Cheetah",
+				"description": "Location: [[Vice City]]<br/>Set: Ultra-Luxe",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "272",
+			"position": [
+				-1857,
+				-1012
+			],
+			"popup": {
+				"title": "Übermacht Booty FCR 1000",
+				"description": "Location: [[Vice City]]<br/>Set: Blinged Up; Übermacht FCR 1000 with an unusual gold frame and extra-thick tires. Discovered in a lockup at VCIA.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "273",
+			"position": [
+				-587,
+				-1157
+			],
+			"popup": {
+				"title": "Calder Ocean Pearl CB69",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Girlypop; Elegant Calder CB69 with a bespoke finish. Found at a dock in Tequesta.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "274",
+			"position": [
+				-359,
+				-1212
+			],
+			"popup": {
+				"title": "Pegassi Mojito Tempesta",
+				"description": "Location: [[Vice City]]<br/>Set: Street Racer; Pegassi Tempesta with a distinctive custom livery. Found outside a hotel in Tequesta Retreat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "275",
+			"position": [
+				-1458,
+				-1295
+			],
+			"popup": {
+				"title": "Pfister Gentrifier Comet",
+				"description": "Location: [[Vice City]]<br/>Set: Ultra-Luxe; Striking Pfister Comet S2 belonging to a real estate agent. Found outside a motel in Salton.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "276",
+			"position": [
+				1588,
+				-1668
+			],
+			"popup": {
+				"title": "Calder Mosaic Dibnah",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Ultra-Luxe; Striking Calder Dibnah with a unique design, found at a dock on Dalton Island.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "277",
+			"position": [
+				-1714,
+				-1764
+			],
+			"popup": {
+				"title": "Principe Thicc Esskey",
+				"description": "Location: [[Vice City]]<br/>Set: All-Terrain; Unusually rugged Principe Esskey, specially modded for off-roading with extra-thick tires. Found at a Southside convenience store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "278",
+			"position": [
+				-1024,
+				-2679
+			],
+			"popup": {
+				"title": "Albany Booty Bang Cavalcade",
+				"description": "Location: [[Vice City]]<br/>Set: Clout Chaser; Albany Cavalcade XL advertising America's #1 porn site. Parked at the home of the company's founder in Peacock Estates.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "279",
+			"position": [
+				-3987,
+				-3002
+			],
+			"popup": {
+				"title": "Vapid Wyman's '67 Dominator Buggy",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Mudder",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "280",
+			"position": [
+				-4104,
+				-3048
+			],
+			"popup": {
+				"title": "Osprey Erotic Journey",
+				"description": "Location: [[Watson Bay]]<br/>Set: Leonida Man; Well-used '78 Osprey Journey showing signs of sexual adventure. Found at an RV park in Watson Bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "281",
+			"position": [
+				-5014,
+				-3068
+			],
+			"popup": {
+				"title": "Imponte Soaring Phoenix",
+				"description": "Location: [[Watson Bay]]<br/>Set: Ripped & Shredded; '77 Imponte Phoenix, modified with a large supercharger and a custom finish. Discovered in a Watson Bay garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "282",
+			"position": [
+				-4354,
+				-3068
+			],
+			"popup": {
+				"title": "Nagasaki Azalea Street Blazer",
+				"description": "Location: [[Watson Bay]]<br/>Set: Girlypop; Unique Nagasaki Street Blazer with a one-off finish, found parked outside a house in Watson Bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "283",
+			"position": [
+				-4567,
+				-3109
+			],
+			"popup": {
+				"title": "Osprey DriveShaft Journey",
+				"description": "Location: [[Watson Bay]]<br/>Set: DriveShaft Famous; Unique '78 Osprey Journey with a lot of miles on the clock. Found at the residence of Antigone Robertson in Watson Bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "284",
+			"position": [
+				-4024,
+				-3144
+			],
+			"popup": {
+				"title": "Bravado King of Swing Youga",
+				"description": "Location: [[Watson Bay]]<br/>Set: Fine Art; '74 Bravado Youga sprayed in bright floral patterns. Found at an RV park in Watson Bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "285",
+			"position": [
+				-4580,
+				-3225
+			],
+			"popup": {
+				"title": "Vapid Rocket Slamvan",
+				"description": "Location: [[Watson Bay]]<br/>Set: Hot Rods; '56 Vapid Slamvan with a prominent supercharger and unique finish, found at a marina in Watson Bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "286",
+			"position": [
+				-3155,
+				-3486
+			],
+			"popup": {
+				"title": "Vapid Venomous Marshall",
+				"description": "Location: [[Hamlet]]<br/>Set: Mudder; One-off Vapid Marshall with a vibrant custom livery, discovered in a barn in Mount Kalaga National Park.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "287",
+			"position": [
+				-2939,
+				-3530
+			],
+			"popup": {
+				"title": "Bravado DriveShaft Banshee",
+				"description": "Location: [[Hamlet]]<br/>Set: DriveShaft Famous; Unusual Bravado Banshee, lifted and reinforced for dirt track racing by an Emma Gary. Discovered in a junkyard in Hamlet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "288",
+			"position": [
+				-4718,
+				-3940
+			],
+			"popup": {
+				"title": "Lure Predator Cold Case L35P",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Law & Order; Police Lure Predator L35P, lost to the swamps of Watson Bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "289",
+			"position": [
+				-2812,
+				-4498
+			],
+			"popup": {
+				"title": "Lapwing Pussycat Mammatus",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Girlypop; Head-turning Lapwing Mammatus with a custom design and plush interior. Found in a hangar in Grassrivers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "290",
+			"position": [
+				-3080,
+				-6636
+			],
+			"popup": {
+				"title": "Imponte Blazin' Phoenix",
+				"description": "Location: [[Key Lento]]<br/>Set: Ripped & Shredded; '77 Imponte Phoenix belonging to a weed dealer, stolen from a police impound by Jason and Cal.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "291",
+			"position": [
+				-2698,
+				-6087
+			],
+			"popup": {
+				"title": "Brute Tiny Frank's Boxville",
+				"description": "Location: [[Key Lento]]<br/>Brute Boxville belonging to Tiny Frank, used for transporting goods. Parked behind the clothing store in Key Lento.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "292",
+			"position": [
+				-6963,
+				-122
+			],
+			"popup": {
+				"title": "Annis Pixel Elegy",
+				"description": "Location: [[Capri]]<br/>Set: Street Racer; Custom '90 Annis Elegy with a unique design, recovered from a shipping container in Capri. Inside a yellow container at the back of the construction site: move the portable toilet and the crate with a vehicle, then use the Cut-Off Tool.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "293",
+			"position": [
+				-7311,
+				5185
+			],
+			"popup": {
+				"title": "Western Obsidian Sovereign",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: Retro; One-off Western Sovereign 107 discovered in a shipping container on Draper Island. Modded for a retro look with a custom finish. Inside the SCOOP container on top of the blue containers: climb up with a bigger truck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "294",
+			"position": [
+				-5883,
+				5238
+			],
+			"popup": {
+				"title": "Declasse Applesauce Bobcat",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: Retro; Unique Declasse Bobcat with a red and white finish. Found in a garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "295",
+			"position": [
+				499,
+				-727
+			],
+			"popup": {
+				"title": "Vapid Murica Dominator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Set: Stock Car; Additional spawn of the Murica Dominator, found inside a SCOOP Container.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "296",
+			"position": [
+				-5425,
+				3721
+			],
+			"popup": {
+				"title": "Nagasaki Chrome Street Blazer",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: All-Terrain; Found inside the SCOOP Container at the construction site.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "297",
+			"position": [
+				-7846,
+				4703
+			],
+			"popup": {
+				"title": "Albany Cuban Hermes",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: Throwback; Inside a yellow SCOOP Container, requires the cutter tool. Push the red container in front of it out of the way with a vehicle to get in.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "298",
+			"position": [
+				1222,
+				-426
+			],
+			"popup": {
+				"title": "Progen Black Widow Emerus",
+				"description": "Location: [[Vice Beach]]<br/>Set: Street Racer; Black Progen Emerus with a custom livery, found inside a SCOOP Container. Requires the cutter tool (Chapter 3).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "299",
+			"position": [
+				-394,
+				2245
+			],
+			"popup": {
+				"title": "Albany Sunrise Emperor",
+				"description": "Location: [[Vice City]]<br/>Set: Lowriders; Additional spawn of the Sunrise Emperor, an orange flake lowrider built from an '85 Albany Emperor. Parked indoors.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "300",
+			"position": [
+				-7404,
+				372
+			],
+			"popup": {
+				"title": "Buckingham Diamond Jubilee",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "301",
+			"position": [
+				-2432,
+				4176
+			],
+			"popup": {
+				"title": "Maibatsu Independence Boomazoom",
+				"description": "Location: [[Ambrosia]]<br/>A mobility scooter with a patriotic livery, parked outside the building, in the corner of the carpark.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "302",
+			"position": [
+				-4576,
+				6858
+			],
+			"popup": {
+				"title": "Dinka Flipside Enduro",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found inside the SCOOP container",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "303",
+			"position": [
+				-6639,
+				82
+			],
+			"popup": {
+				"title": "Declasse Akane (Anime wrap)",
+				"description": "Location: [[Capri]]<br/>In the garage of this house in Capri.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "304",
+			"position": [
+				371,
+				3148
+			],
+			"popup": {
+				"title": "Ambergris Torlan",
+				"description": "Location: [[Waning Sands]]<br/>Set: Blinged Up; Walk through the door: the boat is in the middle of the room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "305",
+			"position": [
+				-1890,
+				7012
+			],
+			"popup": {
+				"title": "Beast Chino",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the driveway of Evergreen Cabin. You must first complete the puzzle (screenshot both emails). If the car is not there, go inside and loot, then come back out.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "306",
+			"position": [
+				-6386,
+				3256
+			],
+			"popup": {
+				"title": "Monster Futo",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: Leonida Man; Inside the SCOOP shipping container. Dark turquoise Futo with yellow and black stripes, lift kit and off-road tyres.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "307",
+			"position": [
+				-2929,
+				-3539
+			],
+			"popup": {
+				"title": "BF Muckspreader Bandito",
+				"description": "Location: [[Hamlet]]<br/>Heavily customized all-terrain '77 BF Bandito with huge rear tyres and extra thrust, in a container in the Hamlet junkyard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "308",
+			"position": [
+				-1367,
+				-382
+			],
+			"popup": {
+				"title": "Dinka Ahol Blista",
+				"description": "Location: [[Vice City]]<br/>Unlocked after finding all the Ahol street art.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "309",
+			"position": [
+				-841,
+				7116
+			],
+			"popup": {
+				"title": "Bravado Bullion Gauntlet",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Open the SCOOP container to find it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "310",
+			"position": [
+				-4714,
+				5919
+			],
+			"popup": {
+				"title": "Interdimensional Youga",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Standout vehicle spot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "311",
+			"position": [
+				-866,
+				-833
+			],
+			"popup": {
+				"title": "Avalanche Supervolito",
+				"description": "Location: [[Vice City]]<br/>One-off Buckingham Supervolito with a custom design, found on the roof of the Neo Paloma apartments in Tequesta.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "312",
+			"position": [
+				-213,
+				2162
+			],
+			"popup": {
+				"title": "Declasse Bugstars Burrito",
+				"description": "Location: [[Vice City]]<br/>Drive into the parking garage via the ramp: it is in one of the first parking spaces.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "313",
+			"position": [
+				1867,
+				-35
+			],
+			"popup": {
+				"title": "Western Malibu Zombie Bobber",
+				"description": "Location: [[Vice Beach]]<br/>Bike with an 80s paint job, found after a strange experience at a power plant.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "314",
+			"position": [
+				1460,
+				-123
+			],
+			"popup": {
+				"title": "Invetero Coquette Classic (Raul's)",
+				"description": "Location: [[Vice Beach]]<br/>Parked in a space by the marina in Ocean Beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "315",
+			"position": [
+				-5688,
+				-2658
+			],
+			"popup": {
+				"title": "Lapwing Black Dragon Mallard",
+				"description": "Location: [[Watson Bay]]<br/>At night, at the beginning of the runway (from the east side). Registration BD2410.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "316",
+			"position": [
+				648,
+				3774
+			],
+			"popup": {
+				"title": "Vapid Grady's Slamvan",
+				"description": "Location: [[Waning Sands]]<br/>Blue, with a weathered \"Grady's Store\" livery, inside a garage of a house on the island.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

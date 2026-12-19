@@ -1,0 +1,624 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Delights Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2880,
+				6550
+			],
+			"popup": {
+				"title": "Delights card: Cleo (Standard)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found in a small warehouse besides a river in rural Leonida",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-3894,
+				8339
+			],
+			"popup": {
+				"title": "Delights card: Nevaeh (Standard)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-6381,
+				3587
+			],
+			"popup": {
+				"title": "Delights card: Jason (Standard)",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-6365,
+				3578
+			],
+			"popup": {
+				"title": "Delights card: Harley (Standard)",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-608,
+				1917
+			],
+			"popup": {
+				"title": "Delights card: Daisy (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-730,
+				1574
+			],
+			"popup": {
+				"title": "Delights card: Lucky (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-1856,
+				1565
+			],
+			"popup": {
+				"title": "Delights card: Amber (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-2330,
+				1472
+			],
+			"popup": {
+				"title": "Delights card: Perla (Standard)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-1203,
+				-42
+			],
+			"popup": {
+				"title": "Delights card: Kandi (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-477,
+				-163
+			],
+			"popup": {
+				"title": "Delights card: Crystal (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-1235,
+				-413
+			],
+			"popup": {
+				"title": "Delights card: Tracy (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				2189,
+				-499
+			],
+			"popup": {
+				"title": "Delights card: Lance (Standard)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-1638,
+				-582
+			],
+			"popup": {
+				"title": "Delights card: Cyrus (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-2154,
+				-1875
+			],
+			"popup": {
+				"title": "Delights card: Mario (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-1837,
+				-2045
+			],
+			"popup": {
+				"title": "Delights card: Vicki (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-4928,
+				-2995
+			],
+			"popup": {
+				"title": "Delights card: Chip (Standard)",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-2685,
+				-3178
+			],
+			"popup": {
+				"title": "Delights card: Nicole (Standard)",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-2643,
+				-6032
+			],
+			"popup": {
+				"title": "Delights card: Thelma (Standard)",
+				"description": "Location: [[Key Lento]]<br/>In the control room at the top of the Badger R&D Tower, beside the small TV.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-2186,
+				-5242
+			],
+			"popup": {
+				"title": "Delights card: Kandi (Standard)",
+				"description": "Location: [[Key Lento]]<br/>In the lower-level garage, in a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-5344,
+				3507
+			],
+			"popup": {
+				"title": "Delights card: Vicki (Standard)",
+				"description": "Location: [[Port Gellhorn]]<br/>On the floor of the office bathroom behind the Starlet Motel reception. Reported unreachable after Chapter 2.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-2477,
+				-6016
+			],
+			"popup": {
+				"title": "Delights card: Thelma",
+				"description": "Location: [[Key Lento]]<br/>in yellow box, back of building",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-838,
+				-3581
+			],
+			"popup": {
+				"title": "Delights card: Vicki",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-6406,
+				3910
+			],
+			"popup": {
+				"title": "Delights card: Cleo",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-6253,
+				-6490
+			],
+			"popup": {
+				"title": "Delights card: Kandi",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Up the stairs and all around behind the No access sign and inside a yellow toolbox",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-1885,
+				-5344
+			],
+			"popup": {
+				"title": "Delights card: Amber",
+				"description": "Location: [[Key Lento]]<br/>In the mailbox on the street outside the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-2954,
+				-6624
+			],
+			"popup": {
+				"title": "Delights card: Thelma (Standard)",
+				"description": "Location: [[Key Lento]]<br/>In front of the house, in the yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-6326,
+				4496
+			],
+			"popup": {
+				"title": "Delights card: Perla",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside building, yellow lock box",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-3600,
+				8018
+			],
+			"popup": {
+				"title": "Delights card: Perla",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a lockbox beside the vagrant on the porch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-5248,
+				5574
+			],
+			"popup": {
+				"title": "Delights card: Mario",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the phone box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-1252,
+				7454
+			],
+			"popup": {
+				"title": "Delights card",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the roof of the cabaret.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-2275,
+				-5919
+			],
+			"popup": {
+				"title": "Delights card: Nevaeh",
+				"description": "Location: [[Key Lento]]<br/>Open the garage: yellow box on top of the cabinet on the right.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-2426,
+				-6137
+			],
+			"popup": {
+				"title": "Delights card: Tracy",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-6567,
+				3979
+			],
+			"popup": {
+				"title": "Delights card: Mario",
+				"description": "Location: [[Port Gellhorn]]<br/>Upstairs, outdoors.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-7177,
+				448
+			],
+			"popup": {
+				"title": "Delights card: Cleo",
+				"description": "Location: [[Capri]]<br/>On a shelf in the garage of the 4th house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-2005,
+				-5618
+			],
+			"popup": {
+				"title": "Delights card: Daisy",
+				"description": "Location: [[Key Lento]]<br/>Kick the dolphin mailbox to get the card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-1102,
+				-317
+			],
+			"popup": {
+				"title": "Delights card: Lucky",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-2273,
+				-2163
+			],
+			"popup": {
+				"title": "Delights card: Harley",
+				"description": "Location: [[Vice City]]<br/>On the roof of the funeral home.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}
