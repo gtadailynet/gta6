@@ -1,0 +1,432 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Los Santos Pounders Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-3862,
+				-4960
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Laki Maivia",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the safe",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-2928,
+				8438
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Benjamin Guintana",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Up on the rocks: jump from a log across to another rock to reach the stash with the card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-2646,
+				-6032
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Tyson Brooks",
+				"description": "Location: [[Key Lento]]<br/>At the very top of the tower outside in a phone box beside the sniper rifle",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-2598,
+				-3894
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Dravy Mease",
+				"description": "Location: [[Hamlet]]<br/>A special red card featuering retired football legend Dravy Mease, a former player for the Los Santos Pounders",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-5825,
+				5261
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Randolph Topolski",
+				"description": "Location: [[Port Gellhorn]]<br/>In the room at the top of the barn: climb the tractor to get in. Same room as the magazine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-6773,
+				3896
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Bingo Johnson",
+				"description": "Location: [[Port Gellhorn]]<br/>In the kitchen.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-1864,
+				-5340
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Lionel Taber",
+				"description": "Location: [[Key Lento]]<br/>On the toilet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-994,
+				1078
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Sione Apa",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-3256,
+				4082
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Laki Maivia",
+				"description": "Location: [[Ambrosia]]<br/>Inside the blue house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-2262,
+				-5349
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Zander Paton",
+				"description": "Location: [[Key Lento]]<br/>Inside the bungalow, on top of the fridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				679,
+				3796
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Maximus Goldbart (Primo)",
+				"description": "Location: [[Waning Sands]]<br/>In the garage on the left side, by the tool rack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-6299,
+				-6380
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Maximus Goldbart",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the ground floor, outside on the TV console.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				811,
+				1411
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Laki Maivia",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the upstairs bedroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				1236,
+				2664
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Dravy Mease (Silver)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-602,
+				-930
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Randolph Topolski (Gold)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				284,
+				5111
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Zander Paton (Standard)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-2733,
+				-2598
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Randolph Topolski (Bronze)",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-1021,
+				-983
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Sione Apa (Deep Red)",
+				"description": "Location: [[Vice City]]<br/>In the gym locker room, on a bench next to the lockers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-745,
+				6199
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Rider Butler (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-2759,
+				4626
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Benjamin Quintana (Standard)",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				1477,
+				763
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Rider Butler (Gold)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-5667,
+				6832
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Sione Apa (Yellow)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-1421,
+				-1136
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Maximus Goldbart (Deep Red)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-986,
+				5988
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Tyson Brooks (Standard)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-2721,
+				487
+			],
+			"popup": {
+				"title": "Los Santos Pounders card: Rider Butler (Bronze)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

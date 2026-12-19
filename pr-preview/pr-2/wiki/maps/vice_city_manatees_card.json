@@ -1,0 +1,528 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Vice City Manatees Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2250,
+				-5914
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Georgie Macklerath",
+				"description": "Location: [[Key Lento]]<br/>Georgie Macklerath card on fridge inside house",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-4435,
+				-4035
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Anthony Ross",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the little house where someone lives alone, nearby the tent. NPC is defensive and will try to kill you upon approach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-6451,
+				4352
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Gouwan Marcus",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the white warehouse, in the box on the ground.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-179,
+				-3318
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Georgie Macklerath",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the terrace deck of the big house on the water, by the boat dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-6403,
+				-6374
+			],
+			"popup": {
+				"title": "Vice City Manatees card",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-3152,
+				1789
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Jacob Schneeman",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Top of the tower, in a yellow lockbox.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-2043,
+				3800
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Delord Nathan Alford",
+				"description": "Location: [[Ambrosia]]<br/>Enter from the roof (there is a barking dog).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-6429,
+				-43
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Gouwan Marcus",
+				"description": "Location: [[Capri]]<br/>On top of the round roof, by the chairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-3180,
+				3748
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Georgie Macklerath (Gold)",
+				"description": "Location: [[Ambrosia]]<br/>In the garage, by the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				1795,
+				310
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Dominic Brizzolato",
+				"description": "Location: [[Vice Beach]]<br/>In the back room of the shop, in the larger safe.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-2780,
+				-3064
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Jacob Schneeman",
+				"description": "Location: [[Hamlet]]<br/>In a yellow box outside the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-622,
+				1134
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Anthony Ross",
+				"description": "Location: [[Vice City]]<br/>On the second floor, on the fridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-855,
+				1515
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Ali Zeidan",
+				"description": "Location: [[Vice City]]<br/>Hanging on the wall inside the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-7164,
+				448
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Delord Nathan Alford",
+				"description": "Location: [[Capri]]<br/>On a shelf.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-1549,
+				1142
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Reggie Pierce",
+				"description": "Location: [[Vice City]]<br/>On a bench in the glass walkway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				512,
+				1155
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Anthony Ross (Dusty Pink)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage, behind the cars.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-1183,
+				7618
+			],
+			"popup": {
+				"title": "Tusi Taufua (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On corkboard at the entrance to the boatyard",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-2652,
+				-6036
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Jacob Snowman",
+				"description": "Location: [[Key Lento]]<br/>At the tower, in a box next to the sniper rifle. Climb the ladders.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-1030,
+				-1288
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Tusi Taufua",
+				"description": "Location: [[Vice City]]<br/>Near the pool table across from the gym.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				2027,
+				-495
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Maleek Rivers",
+				"description": "Location: [[Vice Beach]]<br/>Move the crates with the pallet jack to get into the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-7806,
+				5681
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Reggie Pierce",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				897,
+				1288
+			],
+			"popup": {
+				"title": "Vice City Manatees card: John Morgan (Green)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-2758,
+				4413
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Maleek Rivers (Silver)",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-5528,
+				-594
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Dominic Brizzolato (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-5371,
+				6978
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Junior Taufua (Green)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-4273,
+				-356
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Manniken Stills (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-1419,
+				1045
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Jacob Schneeman (Standard)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				896,
+				1288
+			],
+			"popup": {
+				"title": "Vice City Manatees card: John Morgan (Dusty Pink)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				69,
+				-1733
+			],
+			"popup": {
+				"title": "Vice City Manatees card: Dominic Brizzolato (Gold)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				21,
+				3787
+			],
+			"popup": {
+				"title": "Vice City Manatees card: John Morgan (Silver)",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-2485,
+				-6016
+			],
+			"popup": {
+				"title": "Jacob Schneeman (Standard) · Vice City Manatees card",
+				"description": "Location: [[Key Lento]]<br/>In the same room as the Nine1Nine card. The back door of the building is open.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}

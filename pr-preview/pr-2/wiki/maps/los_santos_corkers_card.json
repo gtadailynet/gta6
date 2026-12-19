@@ -1,0 +1,576 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/gtadailynet/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Los Santos Corkers Card",
+			"color": "#ffd166",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-5325,
+				3430
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Victor Maravilla",
+				"description": "Location: [[Port Gellhorn]]<br/>Victor maravilla Card",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-2157,
+				-5814
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Miguel Ayala",
+				"description": "Location: [[Key Lento]]<br/>In the yellow box on the table next to the barbecue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-2523,
+				-3296
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Jesus De Fuente",
+				"description": "Location: [[Hamlet]]<br/>On the second-floor balcony of the large yellow apartment complex on Galerina St, central Hamlet, at the end of the railing.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-6323,
+				4496
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Jesus de Fuente",
+				"description": "Location: [[Port Gellhorn]]<br/>In a yellow box in the shack on the right as you enter",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2227,
+				-5888
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Victor Maravilla",
+				"description": "Location: [[Key Lento]]<br/>In yellow box on the terrace",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-1018,
+				791
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Carlos Larios (Gold)",
+				"description": "Location: [[Vice City]]<br/>On the roof of the building, next to a chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-2149,
+				-5178
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Miguel Ayala",
+				"description": "Location: [[Key Lento]]<br/>At the top of the tower, inside the yellow box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-7085,
+				504
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Si Woo Chod",
+				"description": "Location: [[Capri]]<br/>In the yellow case in the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-3005,
+				-3245
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Xavier Gomez",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-3880,
+				2386
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Miguel Ayala",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the yellow box inside the barn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-6389,
+				-6380
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Xavier Gomez",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Yellow box in the wooden auto repair building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-7238,
+				3416
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Si-Woo Choo",
+				"description": "Location: [[Port Gellhorn]]<br/>In the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-4096,
+				4655
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Victor Maravilla",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a yellow box on the walkway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-3361,
+				4144
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Victor Maravilla",
+				"description": "Location: [[Ambrosia]]<br/>On the bench next to the Ambrosia baseball field.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-954,
+				-940
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Anthony Herndon",
+				"description": "Location: [[Vice City]]<br/>In the back of the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-7358,
+				296
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Franklin Turner (Gold)",
+				"description": "Location: [[Capri]]<br/>Upstairs, on the table under the flower painting.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-1324,
+				-1609
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Aoi Watanabe (Hotshot Rookie)",
+				"description": "Location: [[Vice City]]<br/>In the top cabana overlooking the shopping plaza.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				253,
+				3911
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Franklin Turner",
+				"description": "Location: [[Waning Sands]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-1673,
+				2874
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Franklin Turner",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage, on the desk to the right, next to a bat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-4002,
+				-2417
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Samuel Buono",
+				"description": "Location: [[Watson Bay]]<br/>At the top of the tall radio tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-2149,
+				447
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Carlos Larios",
+				"description": "Location: [[Vice City]]<br/>On the wall in the warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-4360,
+				-1903
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Terrence Jackson (Navy Blue)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the train station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-4432,
+				-3298
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Samuel Buono (Navy Blue)",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-1356,
+				-999
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Jonah Clemmons (Deep Red)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-4629,
+				-3181
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Jonah Clemmons (Silver)",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-1178,
+				7028
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Terrence Jackson (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				1710,
+				2576
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Si-Woo Choo (Standard)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-834,
+				-811
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Samuel Buono (Deep Red)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-2341,
+				-799
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Anthony Herndon (Silver)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-576,
+				2639
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Terrence Jackson (Deep Red)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				1446,
+				1011
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Carlos Larios (Bronze)",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-1926,
+				-2419
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Jonah Clemmons (Navy Blue)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-2802,
+				8017
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Miguel Ayala (Standard)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-5335,
+				3438
+			],
+			"popup": {
+				"title": "Los Santos Corkers card: Victor Maravilla (Standard)",
+				"description": "Location: [[Port Gellhorn]]<br/>Starlet Motel: on the fridge in the shared kitchen. Second spot for this card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}
