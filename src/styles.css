@@ -470,6 +470,13 @@ a {
 body:not(.closed) .ctl-filters {
   visibility: hidden;
 }
+.ctl-focus-reset[hidden] {
+  display: none !important;
+}
+.ctl-focus-reset {
+  border-color: var(--teal) !important;
+  font-weight: 650;
+}
 .maplibregl-ctrl-group {
   border: 1px solid var(--line) !important;
   border-radius: 12px !important;

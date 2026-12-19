@@ -104,7 +104,14 @@ export function createAppState(data: Data) {
     /** Shows every location again, not only one district's. */
     allDistricts: () => setDistrict(undefined),
     /** Leaves focused landmark mode and restores the regular category filters. */
-    clearFocus: () => setFocusId(undefined),
+    clearFocus() {
+      setFocusId(undefined);
+      // Remove focus parameters too, so refreshing restores all pins.
+      const url = new URL(location.href);
+      url.searchParams.delete("focus");
+      url.searchParams.delete("id");
+      history.replaceState(history.state, "", url.pathname + url.search + url.hash);
+    },
     found,
     foundByKind,
     panelOpen,
