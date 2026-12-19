@@ -518,7 +518,8 @@ export async function createMap(o: MapOptions) {
   focusBtn.textContent = "← Show all pins";
   focusBtn.hidden = !filters.focusId;
   focusBtn.onclick = () => o.onExitFocus();
-  control(focusBtn, "top-left");
+  // Keep the reset action on the opposite side from the filter panel, so it stays reachable while the panel is open.
+  control(focusBtn, "top-right");
   map.addControl(new NavigationControl({ showCompass: false }), "bottom-right");
 
   // --- Popups --------------------------------------------------------------------------------
