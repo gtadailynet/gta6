@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://gtadailynet.github.io/gta6/sitemap.xml
