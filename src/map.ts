@@ -262,7 +262,9 @@ export async function createMap(o: MapOptions) {
   const inDistrict = (it: Item, f: Filters) => !f.district || it.district === f.district;
   const visible = (it: Item) =>
     (!filters.focusId || it.id === filters.focusId) &&
-    filters.kinds.has(it.kind) && inDistrict(it, filters) && !(filters.hideFound && o.isFound(it.id));
+    filters.kinds.has(it.kind) &&
+    inDistrict(it, filters) &&
+    !(filters.hideFound && o.isFound(it.id));
 
   /** A cluster bubble: dark disc, ring of its top categories, count in the middle. */
   function clusterSprite(count: number, slices: [string, number][]): Sprite {
