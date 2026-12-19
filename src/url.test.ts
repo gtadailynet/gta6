@@ -24,6 +24,12 @@ describe("readUrl", () => {
     expect(r.embed).toBe(true);
   });
 
+  it("reads focus mode only when a location id is supplied", () => {
+    const r = readUrl("?id=landmark-001&focus=1", known, defaults);
+    expect(r.filters.focusId).toBe("landmark-001");
+    expect(readUrl("?focus=1", known, defaults).filters.focusId).toBeUndefined();
+  });
+
   it("drops unknown kinds and ignores a malformed view", () => {
     const r = readUrl("?kinds=card,nope&view=3/abc", known, defaults);
     expect(r.filters.kinds).toEqual(new Set(["card"]));
@@ -39,6 +45,12 @@ describe("writeUrl", () => {
   it("writes nothing for the default state", () => {
     const f = readUrl("", known, defaults).filters;
     expect(writeUrl(f, defaults).toString()).toBe("");
+  });
+
+  it("preserves a focused location in shareable URLs", () => {
+    const f = readUrl("?id=landmark-001&focus=1", known, defaults).filters;
+    const again = readUrl(`?${writeUrl(f, defaults)}`, known, defaults);
+    expect(again.filters.focusId).toBe("landmark-001");
   });
 
   it("round-trips through readUrl", () => {

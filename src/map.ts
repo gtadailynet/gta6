@@ -53,6 +53,8 @@ export type MapOptions = {
   onDistrict(name: string): void;
   /** Room the panel takes on the left, so fitted views centre in the space beside it. */
   panelWidth(): number;
+  /** Leave single-location focus mode. */
+  onExitFocus(): void;
 };
 export type MapController = Awaited<ReturnType<typeof createMap>>;
 
@@ -259,7 +261,10 @@ export async function createMap(o: MapOptions) {
 
   const inDistrict = (it: Item, f: Filters) => !f.district || it.district === f.district;
   const visible = (it: Item) =>
-    filters.kinds.has(it.kind) && inDistrict(it, filters) && !(filters.hideFound && o.isFound(it.id));
+    (!filters.focusId || it.id === filters.focusId) &&
+    filters.kinds.has(it.kind) &&
+    inDistrict(it, filters) &&
+    !(filters.hideFound && o.isFound(it.id));
 
   /** A cluster bubble: dark disc, ring of its top categories, count in the middle. */
   function clusterSprite(count: number, slices: [string, number][]): Sprite {
@@ -507,6 +512,13 @@ export async function createMap(o: MapOptions) {
     '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters';
   filtersBtn.onclick = () => o.openPanel();
   control(filtersBtn, "top-left");
+  const focusBtn = document.createElement("button");
+  focusBtn.className = "ctl";
+  focusBtn.type = "button";
+  focusBtn.textContent = "Show all pins";
+  focusBtn.hidden = !filters.focusId;
+  focusBtn.onclick = () => o.onExitFocus();
+  control(focusBtn, "top-left");
   map.addControl(new NavigationControl({ showCompass: false }), "bottom-right");
 
   // --- Popups --------------------------------------------------------------------------------
@@ -802,6 +814,7 @@ export async function createMap(o: MapOptions) {
     setFilters(f: Filters) {
       if (f.style !== filters.style) map.getSource<RasterTileSource>("base")!.setTiles([tileUrl(f.style)]);
       filters = f;
+      focusBtn.hidden = !f.focusId;
       render();
     },
     /** Call after the found set changes: repaints pins and re-applies "hide found". */

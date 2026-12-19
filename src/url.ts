@@ -2,7 +2,14 @@
 // README has the parameter table; keep the two in step.
 
 export type Style = "night" | "day";
-export type Filters = { style: Style; kinds: Set<string>; labels: boolean; hideFound: boolean; district?: string };
+export type Filters = {
+  style: Style;
+  kinds: Set<string>;
+  labels: boolean;
+  hideFound: boolean;
+  district?: string;
+  focusId?: string;
+};
 export type View = { zoom: number; x: number; y: number };
 
 export function readUrl(search: string, knownKinds: Set<string>, defaultKinds: string[]) {
@@ -14,6 +21,7 @@ export function readUrl(search: string, knownKinds: Set<string>, defaultKinds: s
     labels: p.get("labels") !== "0",
     hideFound: p.get("hidefound") === "1",
     district: p.get("district") ?? undefined,
+    ...(p.get("focus") === "1" && p.get("id") ? { focusId: p.get("id")! } : {}),
   };
   return {
     filters,
@@ -64,6 +72,10 @@ export function writeUrl(f: Filters, defaultKinds: string[], view?: View) {
   if (!f.labels) p.set("labels", "0");
   if (f.hideFound) p.set("hidefound", "1");
   if (f.district) p.set("district", f.district);
+  if (f.focusId) {
+    p.set("id", f.focusId);
+    p.set("focus", "1");
+  }
   if (view) p.set("view", `${view.zoom}/${view.x.toFixed(1)}/${view.y.toFixed(1)}`);
   return p;
 }

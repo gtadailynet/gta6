@@ -34,6 +34,7 @@ export function createAppState(data: Data) {
   const [hideFound, setHideFound] = createSignal(init.filters.hideFound);
   const known = (d?: string) => (data.districts.some((x) => x.name === d) ? d : undefined);
   const [district, setDistrict] = createSignal(known(init.filters.district));
+  const [focusId, setFocusId] = createSignal(init.filters.focusId);
   const [found, setFound] = createSignal(new Set(store.get<string[]>("found", [])));
   const [panelOpen, setPanelOpen] = createSignal(!init.embed && innerWidth >= 800);
   const [embedOpen, setEmbedOpen] = createSignal(false);
@@ -56,6 +57,7 @@ export function createAppState(data: Data) {
     labels: labels(),
     hideFound: hideFound(),
     district: district(),
+    focusId: focusId(),
   });
   const editKinds = (edit: (next: Set<string>) => void) =>
     setKinds((prev) => {
@@ -99,6 +101,8 @@ export function createAppState(data: Data) {
     },
     /** Shows every location again, not only one district's. */
     allDistricts: () => setDistrict(undefined),
+    /** Leaves focused landmark mode and restores the regular category filters. */
+    clearFocus: () => setFocusId(undefined),
     found,
     foundByKind,
     panelOpen,
