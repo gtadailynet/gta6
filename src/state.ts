@@ -5,6 +5,9 @@ import { readUrl, writeUrl, type Filters, type Style } from "./url";
 import { decodeProgress, encodeProgress, trackableIds, type Decoded } from "./progress";
 import { SHARE_BASE } from "./repo";
 
+/** Current map origin, used by embed URLs and internal map UI. */
+export const BASE = location.origin + location.pathname;
+
 const store = {
   get<T>(key: string, fallback: T): T {
     try {
